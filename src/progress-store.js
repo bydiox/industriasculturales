@@ -7,6 +7,8 @@ const emptyProgress = () => ({
   completedUnits: [],
   readUnits: [],
   readItems: [],
+  storyFailures: {},
+  deferredTests: {},
   activeSession: null,
   questionStats: {},
   savedQuestionIds: [],
@@ -32,6 +34,8 @@ function normalize(progress = {}) {
     completedUnits: Array.isArray(progress.completedUnits) ? [...new Set(progress.completedUnits)] : [],
     readUnits: Array.isArray(progress.readUnits) ? [...new Set(progress.readUnits)] : [],
     readItems: Array.isArray(progress.readItems) ? [...new Set(progress.readItems)] : [],
+    storyFailures: progress.storyFailures && typeof progress.storyFailures === 'object' ? progress.storyFailures : {},
+    deferredTests: progress.deferredTests && typeof progress.deferredTests === 'object' ? progress.deferredTests : {},
     activeSession: progress.activeSession && typeof progress.activeSession === 'object' ? progress.activeSession : null,
     questionStats: progress.questionStats && typeof progress.questionStats === 'object' ? progress.questionStats : {},
     savedQuestionIds: Array.isArray(progress.savedQuestionIds) ? [...new Set(progress.savedQuestionIds)] : [],
@@ -42,6 +46,10 @@ function normalize(progress = {}) {
   };
 }
 
+function notify() {
+  if (typeof window !== 'undefined') window.dispatchEvent(new Event('m3-progress-saved'));
+}
+
 export const progressStore = {
   setRemoteSync(sync) {
     remoteSync = typeof sync === 'function' ? sync : null;
@@ -50,19 +58,40 @@ export const progressStore = {
     try { return normalize(JSON.parse(localStorage.getItem(STORAGE_KEY) || '{}')); } catch { return emptyProgress(); }
   },
   save(progress) {
-    const next = { ...normalize(progress), updatedAt: new Date().toISOString() };
+    const next = { ...normalize(progress), updatedAt: new Date().toISOString(),
+      _localRevision: `${Date.now()}-${Math.random().toString(36).slice(2)}` };
     localStorage.setItem(STORAGE_KEY, JSON.stringify(next));
+    notify();
     if (remoteSync) {
       try { Promise.resolve(remoteSync(next)).catch(() => {}); } catch { /* local storage remains the fallback */ }
     }
     return next;
   },
+  isPending() {
+    const current = this.load();
+    return !!current._localRevision && current._localRevision !== current._syncedRevision;
+  },
+  markSynced(revision) {
+    const current = this.load();
+    // Una respuesta de red antigua no puede dar por enviados avances nuevos.
+    if (current._localRevision !== revision) return false;
+    current._syncedRevision = revision;
+    localStorage.setItem(STORAGE_KEY, JSON.stringify(current));
+    notify();
+    return true;
+  },
+  reconcile(remote) {
+    // Se lee DESPUÉS de la petición de red: puede haber nuevas respuestas
+    // mientras llega la copia remota. El móvil con cambios pendientes manda.
+    const local = this.load();
+    if (this.isPending() || !remote || (local.updatedAt && Date.parse(local.updatedAt) >= (Date.parse(remote.updatedAt) || 0))) return local;
+    const revision = `import-${Date.now()}-${Math.random().toString(36).slice(2)}`;
+    const restored = { ...normalize(remote), _localRevision: revision, _syncedRevision: revision };
+    localStorage.setItem(STORAGE_KEY, JSON.stringify(restored));
+    notify();
+    return restored;
+  },
   reset() {
-    const next = emptyProgress();
-    localStorage.setItem(STORAGE_KEY, JSON.stringify(next));
-    if (remoteSync) {
-      try { Promise.resolve(remoteSync(next)).catch(() => {}); } catch { /* local storage remains the fallback */ }
-    }
-    return next;
+    return this.save(emptyProgress());
   }
 };

@@ -140,12 +140,17 @@ function sampleProportionalExam(content) {
   return { questions: shuffled(selected), notice, blocked, coverage: selected.length / total };
 }
 
-function sampleAvoidingPrevious(candidates, limit, excludeQuestionIds = []) {
+function leastSeen(candidates, stats = {}) {
+  const count = question => Number(stats[question.id]?.attempts || 0);
+  return shuffled(candidates).sort((a, b) => count(a) - count(b));
+}
+
+function sampleAvoidingPrevious(candidates, limit, excludeQuestionIds = [], stats = {}) {
   const excluded = new Set(excludeQuestionIds);
-  const selected = shuffled(candidates.filter(question => !excluded.has(question.id))).slice(0, limit);
+  const selected = leastSeen(candidates.filter(question => !excluded.has(question.id)), stats).slice(0, limit);
   if (selected.length < Math.min(limit, candidates.length)) {
     const used = new Set(selected.map(question => question.id));
-    selected.push(...shuffled(candidates.filter(question => !used.has(question.id))).slice(0, limit - selected.length));
+    selected.push(...leastSeen(candidates.filter(question => !used.has(question.id)), stats).slice(0, limit - selected.length));
   }
   return shuffled(selected);
 }
@@ -182,7 +187,7 @@ function unitHistoryLimit(content, unit) {
   return boundedHistoryLimit(Number(unit.weight || 0) * Number(rules.unitWeightFactor || 1.5), Number(rules.unitQuestionMinimum || 3), maximum);
 }
 
-function sampleUnitQuestions(content, unitId, excludeQuestionIds = []) {
+function sampleUnitQuestions(content, unitId, excludeQuestionIds = [], stats = {}) {
   const unit = content.unitsById[unitId];
   if (!unit) return [];
   const limit = unitHistoryLimit(content, unit);
@@ -195,23 +200,23 @@ function sampleUnitQuestions(content, unitId, excludeQuestionIds = []) {
   const selected = [];
   for (const { topicId, quota } of quotas) {
     const candidates = currentQuestions(content.byTopic[topicId] || [], expectedOptions);
-    selected.push(...sampleAvoidingPrevious(candidates, Math.min(quota, candidates.length), excludeQuestionIds));
+    selected.push(...sampleAvoidingPrevious(candidates, Math.min(quota, candidates.length), excludeQuestionIds, stats));
   }
   if (selected.length < limit) {
     const used = new Set(selected.map(question => question.id));
     const allFallback = unit.topicIds.flatMap(topicId => currentQuestions(content.byTopic[topicId] || [], expectedOptions))
       .filter(question => !used.has(question.id));
     const freshFallback = allFallback.filter(question => !excluded.has(question.id));
-    selected.push(...shuffled(freshFallback).slice(0, limit - selected.length));
+    selected.push(...leastSeen(freshFallback, stats).slice(0, limit - selected.length));
     if (selected.length < limit) {
       const nowUsed = new Set(selected.map(question => question.id));
-      selected.push(...shuffled(allFallback.filter(question => !nowUsed.has(question.id))).slice(0, limit - selected.length));
+      selected.push(...leastSeen(allFallback.filter(question => !nowUsed.has(question.id)), stats).slice(0, limit - selected.length));
     }
   }
   return shuffled(selected);
 }
 
-export function sampleQuestions(content, mode, targetId = null, examType = 'aleatorio', excludeQuestionIds = []) {
+export function sampleQuestions(content, mode, targetId = null, examType = 'aleatorio', excludeQuestionIds = [], stats = {}) {
   if (mode === 'examen' && examType === 'historico') {
     return {
       questions: content.questions
@@ -224,11 +229,11 @@ export function sampleQuestions(content, mode, targetId = null, examType = 'alea
   if (mode === 'historia-tema') {
     const limit = topicHistoryLimit(content, targetId);
     const expectedOptions = content.examConfig?.firstExercise?.optionsPerQuestion || 4;
-    const questions = sampleAvoidingPrevious(currentQuestions(content.byTopic[targetId] || [], expectedOptions), limit, excludeQuestionIds);
+    const questions = sampleAvoidingPrevious(currentQuestions(content.byTopic[targetId] || [], expectedOptions), limit, excludeQuestionIds, stats);
     return { questions, notice: historyRetryNotice(questions, excludeQuestionIds) };
   }
   if (mode === 'historia-unidad') {
-    const questions = sampleUnitQuestions(content, targetId, excludeQuestionIds);
+    const questions = sampleUnitQuestions(content, targetId, excludeQuestionIds, stats);
     return { questions, notice: historyRetryNotice(questions, excludeQuestionIds) };
   }
   if (mode === 'examen') return sampleProportionalExam(content);

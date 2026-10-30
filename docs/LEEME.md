@@ -8,6 +8,18 @@
 4. Haz un **Modo examen** cuando quieras entrenar el formato completo.
 5. Reserva el **Supuesto práctico** para leer protocolos, planos y practicar respuestas escritas.
 
+## Para estudiar en el tren
+
+La tarjeta **Estudiar sin conexión**, en la portada, descarga Historia, sus
+lecturas y todo el banco de preguntas. Se prepara automáticamente con conexión;
+el botón permite descargar, reintentar o comprobar lo guardado. Antes de viajar,
+espera a **Disponible sin conexión** y prueba a reabrir M3 en modo avión.
+
+Puedes repetir los tests sin red. Después de tres suspensos, **Dejar pendiente
+y seguir** permite avanzar sin marcar ese test como aprobado. Tus respuestas
+se guardan en el móvil y la copia de seguridad se reintenta al recuperar cobertura.
+Los PDF originales y los enlaces externos no forman parte de esta descarga.
+
 ## Qué significa cada resultado
 
 - **Correcto**: la respuesta coincide con la solución del banco y aparece la explicación.

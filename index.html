@@ -58,6 +58,16 @@
     <section data-screen="home" hidden>
       <h2 class="sr-only">Inicio</h2>
       <section id="home-guidance" class="home-guidance" aria-live="polite"></section>
+      <aside id="offline-panel" class="offline-panel" aria-labelledby="offline-title">
+        <div class="offline-copy">
+          <span class="offline-kicker" id="offline-title">Estudiar sin conexión</span>
+          <strong id="offline-status" role="status">Comprobando la descarga…</strong>
+          <p id="offline-detail">Prepara Historia y sus cuestionarios para seguir estudiando en el tren.</p>
+          <progress id="offline-progress" max="1" value="0" aria-label="Progreso de la descarga offline" hidden></progress>
+          <small id="offline-sync">Progreso guardado en este móvil</small>
+        </div>
+        <button id="offline-download" class="secondary compact-action" type="button">Descargar para el viaje</button>
+      </aside>
       <nav id="home-menu" class="home-menu" aria-label="Secciones principales">
         <button class="home-menu-card" type="button" data-home-action="readme"><span class="home-menu-icon" aria-hidden="true">?</span><span class="home-menu-label">Guía</span><small>Antes de empezar: cómo usar la app y el recorrido.</small></button>
         <button class="home-menu-card" type="button" data-home-action="story"><span class="home-menu-icon" aria-hidden="true">H</span><span class="home-menu-label">Modo historia</span><small>Avanza por unidades y desbloquea cada cuestionario.</small></button>
@@ -183,7 +193,7 @@
       <article id="law-reference-body" class="law-reference-body"></article>
     </div>
   </div>
-  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="assets/vendor/supabase-2.118.0.js"></script>
   <script type="module" src="src/app.js"></script>
 </body>
 </html>

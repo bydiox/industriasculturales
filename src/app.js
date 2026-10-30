@@ -2,7 +2,9 @@
 import { countFreePracticeQuestions } from './questions.js';
 import { examScore, penaltyFraction } from './scoring.js';
 import { progressStore } from './progress-store.js';
-import { allowedEmail, getInitialSession, loadCloudProgress, onAuthStateChange, saveCloudProgress, sendMagicLink, signOut } from './supabase-client.js';
+import { allowedEmail, getInitialSession, loadCloudProgress, onAuthStateChange, saveCloudProgress, sendMagicLink, signOut, offlineUser, rememberOfflineUser } from './supabase-client.js';
+import { initOffline } from './offline-client.js';
+import { canDefer, deferStoryTest, recordStoryResult, storyKey, topicCleared, unitCleared } from './story-progress.js';
 
 const state = {
   content: null,
@@ -50,6 +52,16 @@ const READER_FONT_KEY = 'm3-reader-font-step';
 
 let cloudSaveTimer = null;
 let practicalTimer = null;
+let cloudSaveInFlight = null;
+let offlineController = null;
+
+function setupOffline() {
+  offlineController ||= initOffline({ progressStore, authorized: () => !!state.auth.user,
+    canReopen: () => !!offlineUser(), prepareAccess: rememberOfflineUser,
+    beforeUpdate: () => { if (state.questions.length && !document.querySelector('[data-screen="quiz"]').hidden) persistActiveSession(); }
+  });
+  offlineController.start();
+}
 
 function loadThemePreference() {
   try {
@@ -134,43 +146,54 @@ function renderSessionUser() {
 }
 
 function scheduleCloudSave(progress) {
-  if (!state.auth.user || !state.auth.cloudEnabled) return;
+  if (!state.auth.user) return;
   clearTimeout(cloudSaveTimer);
-  cloudSaveTimer = setTimeout(async () => {
-    try {
-      await saveCloudProgress(state.auth.user.id, progress);
-    } catch (error) {
-      state.auth.cloudEnabled = false;
-      progressStore.setRemoteSync(null);
-      state.auth.error = error;
-      announce('No se pudo sincronizar el progreso. Se mantiene guardado localmente.');
-    }
-  }, 350);
+  cloudSaveTimer = setTimeout(() => hydrateCloudProgress(state.auth.user, false), 350);
 }
 
-async function hydrateCloudProgress(user) {
-  if (!user) return;
-  progressStore.setRemoteSync(null);
-  try {
-    const remoteProgress = await loadCloudProgress(user.id);
-    if (remoteProgress) {
-      state.progress = progressStore.save(remoteProgress);
-    } else {
-      await saveCloudProgress(user.id, state.progress);
+async function hydrateCloudProgress(user, restore = true) {
+  if (!user || navigator.onLine === false || cloudSaveInFlight) return;
+  cloudSaveInFlight = (async () => {
+    try {
+      if (restore) {
+        const remoteProgress = await loadCloudProgress(user.id);
+        if (state.auth.user?.id !== user.id) return;
+        state.progress = progressStore.reconcile(remoteProgress);
+      }
+      let local = progressStore.load();
+      if (!local._localRevision) local = progressStore.save(local);
+      // Un único envío en vuelo; siempre se toma la copia local más reciente.
+      if (progressStore.isPending()) {
+        await saveCloudProgress(user.id, local);
+        progressStore.markSynced(local._localRevision);
+      }
+      state.auth.cloudEnabled = true;
+      state.auth.error = null;
+      state.progress = progressStore.load();
+      if (state.content) { renderProgress(); if (!document.querySelector('[data-screen="home"]').hidden) renderStory(); }
+    } catch (error) {
+      state.auth.cloudEnabled = false;
+      state.auth.error = error;
+      // Se conserva el callback: recuperar cobertura o volver a abrir reintenta.
     }
-    state.auth.cloudEnabled = true;
-    progressStore.setRemoteSync(scheduleCloudSave);
-  } catch (error) {
-    state.auth.cloudEnabled = false;
-    state.auth.error = error;
-    progressStore.setRemoteSync(null);
-  }
+  })();
+  await cloudSaveInFlight;
+  cloudSaveInFlight = null;
+  if (state.auth.cloudEnabled && progressStore.isPending()) scheduleCloudSave();
 }
 
 async function acceptAuthSession(session) {
-  state.auth.user = session?.user || null;
-  state.auth.email = session?.user?.email || '';
-  if (state.auth.user) await hydrateCloudProgress(state.auth.user);
+  const previousId = state.auth.user?.id;
+  const candidate = session?.user || offlineUser();
+  state.auth.user = candidate?.email === allowedEmail ? candidate : null;
+  state.auth.email = state.auth.user?.email || '';
+  if (state.auth.user) {
+    progressStore.setRemoteSync(scheduleCloudSave);
+    if (navigator.onLine !== false) {
+      hydrateCloudProgress(state.auth.user);
+      rememberOfflineUser().catch(() => {});
+    }
+  }
   else {
     state.auth.cloudEnabled = false;
     progressStore.setRemoteSync(null);
@@ -179,7 +202,8 @@ async function acceptAuthSession(session) {
   if (state.content && state.auth.user) {
     renderProgress();
     renderStory();
-    show('home');
+    if (!previousId) show('home');
+    setupOffline();
   }
 }
 
@@ -187,11 +211,21 @@ async function initAuth() {
   const { session, error } = await getInitialSession();
   state.auth.error = error || null;
   await acceptAuthSession(session);
-  onAuthStateChange(async (_event, nextSession) => {
-    await acceptAuthSession(nextSession);
-    if (!nextSession && state.content) show('auth');
+  onAuthStateChange((_event, nextSession) => {
+    // No esperamos llamadas Auth dentro de su propio callback (evita bloqueos).
+    setTimeout(() => {
+      acceptAuthSession(nextSession);
+      if (!state.auth.user && state.content) show('auth');
+    }, 0);
   });
 }
+
+window.addEventListener('online', () => { if (state.auth.user) hydrateCloudProgress(state.auth.user); });
+window.addEventListener('focus', () => { if (state.auth.user) hydrateCloudProgress(state.auth.user); });
+document.addEventListener('visibilitychange', () => {
+  if (!document.hidden && state.auth.user) hydrateCloudProgress(state.auth.user);
+});
+setInterval(() => { if (state.auth.user && progressStore.isPending()) hydrateCloudProgress(state.auth.user, false); }, 30000);
 
 function sessionLabel(session) {
   if (!session) return '';
@@ -392,7 +426,7 @@ function orderedUnits() {
 
 function unitIsUnlocked(index) {
   if (index === 0) return true;
-  return state.progress.completedUnits.includes(orderedUnits()[index - 1].id);
+  return unitCleared(state.progress, orderedUnits()[index - 1].id);
 }
 
 function unitReading(unit) {
@@ -447,13 +481,20 @@ function topicIsUnlocked(unit, unitIndex, topicIndex) {
   if (!unitIsUnlocked(unitIndex)) return false;
   if (!unitReadingGatePassed(unit)) return false;
   if (topicIndex === 0) return true;
-  return state.progress.completedTopics.includes(unit.topicIds[topicIndex - 1]);
+  return topicCleared(state.progress, unit.topicIds[topicIndex - 1]);
 }
 
 function topicQuestionCount(topicId) {
   return (state.content.byTopic[topicId] || [])
     .filter(question => question.active === true || (question.active !== false && question.origin?.historical !== true))
     .length;
+}
+
+function storyDeferControl(mode, id) {
+  const key = storyKey(mode, id);
+  if (state.progress.deferredTests?.[key]) return '<div class="story-defer-note">Pendiente de repaso · te permite avanzar, pero no cuenta como aprobado. Puedes repetirlo cuando quieras.</div>';
+  if (!canDefer(state.progress, mode, id)) return '';
+  return `<div class="story-defer-note">Tras tres intentos fallidos puedes cambiar de tema y volver más adelante.<button type="button" class="secondary compact-action" data-defer-mode="${escapeHtml(mode)}" data-defer-id="${escapeHtml(id)}">Dejar pendiente y seguir</button></div>`;
 }
 
 function unitQuestionCount(unit) {
@@ -497,7 +538,7 @@ function studyDocumentExamWeight(document) {
 }
 
 function unitTopicsCompleted(unit) {
-  return unit.topicIds.every(topicId => state.progress.completedTopics.includes(topicId));
+  return unit.topicIds.every(topicId => topicCleared(state.progress, topicId));
 }
 
 function unitStatus(unit, index) {
@@ -730,11 +771,11 @@ function nextHomeGuidance() {
   }
 
   const units = orderedUnits();
-  const unitIndex = units.findIndex((unit, index) => unitIsUnlocked(index) && !state.progress.completedUnits.includes(unit.id));
+  const unitIndex = units.findIndex((unit, index) => unitIsUnlocked(index) && !unitCleared(state.progress, unit.id));
   if (unitIndex === -1) {
     return {
       tone: 'complete',
-      kicker: 'Historia completa',
+      kicker: Object.keys(state.progress.deferredTests || {}).length ? 'Recorrido abierto · hay tests pendientes' : 'Historia completa',
       title: 'Ahora toca: consolidar y simular',
       body: 'Ya está abierto el camino completo. Lo útil ahora es repasar fallos y alternar con modo examen.',
       action: 'Ir a repaso',
@@ -758,7 +799,7 @@ function nextHomeGuidance() {
     };
   }
 
-  const topicId = unit.topicIds.find((id, topicIndex) => !state.progress.completedTopics.includes(id) && topicIsUnlocked(unit, unitIndex, topicIndex));
+  const topicId = unit.topicIds.find((id, topicIndex) => !topicCleared(state.progress, id) && topicIsUnlocked(unit, unitIndex, topicIndex));
   if (topicId) {
     const topic = state.content.topicsById[topicId];
     return {
@@ -1768,7 +1809,7 @@ function renderStory() {
   const storyIntro = document.querySelector('#home-story .story-heading p');
   if (storyIntro) storyIntro.textContent = 'Ruta secuencial de 19 mundos. En cada mundo: lee el material, supera sus temas y aprueba el cuestionario final para desbloquear el siguiente.';
   if (!state.storyExpansionInitialized) {
-    const activeUnit = units.find((unit, index) => unitIsUnlocked(index) && !state.progress.completedUnits.includes(unit.id));
+    const activeUnit = units.find((unit, index) => unitIsUnlocked(index) && !unitCleared(state.progress, unit.id));
     if (activeUnit) state.expandedUnits.add(activeUnit.id);
     state.storyExpansionInitialized = true;
   }
@@ -1805,6 +1846,7 @@ function renderStory() {
             <span>${escapeHtml(topicLabel(topic))} · ${escapeHtml(formatExamWeight(topicExamWeight(topicId)))} del examen</span>
             <strong>${escapeHtml(topic.title)}</strong>
             <small>${escapeHtml(stateLabel)}</small>
+            ${storyDeferControl('historia-tema', topicId)}
             ${editorialRules.map(rule => `
               <aside class="editorial-alert is-${escapeHtml(rule.severity)}">
                 <strong>${escapeHtml(rule.title)}</strong>
@@ -1897,7 +1939,7 @@ function renderStory() {
           <div class="unit-final">
             <div>
               <strong>Cuestionario final de la unidad</strong>
-              <small>${state.progress.completedUnits.includes(unit.id) ? 'Unidad superada; puedes repetirlo.' : finalAvailable ? 'Todos los temas superados; prueba final disponible.' : 'Se desbloquea al superar todos los temas.'}</small>
+              <small>${state.progress.completedUnits.includes(unit.id) ? 'Unidad superada; puedes repetirlo.' : finalAvailable ? 'Temas aprobados o aplazados; prueba final disponible.' : 'Se desbloquea al aprobar o dejar pendientes los temas.'}</small>
             </div>
             <button
               class="secondary"
@@ -1905,6 +1947,7 @@ function renderStory() {
               ${finalAvailable ? '' : 'disabled'}
             >${state.progress.completedUnits.includes(unit.id) ? 'Repetir final' : 'Hacer final'}</button>
           </div>
+          ${storyDeferControl('historia-unidad', unit.id)}
         </div>
       </article>`;
   }).join('');
@@ -2096,7 +2139,7 @@ function start(mode, targetId = null, examType = 'aleatorio', unitId = null, exc
   state.freeFilters = mode === 'libre' && targetId && typeof targetId === 'object' ? targetId : {};
   const sampled = mode === 'repaso'
     ? sampleReviewQuestions()
-    : sampleQuestions(state.content, mode, targetId, examType, excludeQuestionIds);
+    : sampleQuestions(state.content, mode, targetId, examType, excludeQuestionIds, state.progress.questionStats);
   state.questions = sampled.questions;
   state.responses = [];
   state.sessionNotice = sampled.notice || '';
@@ -2228,6 +2271,7 @@ function advanceQuestion() {
   if (state.index + 1 < state.questions.length) {
     state.index += 1;
     renderQuestion();
+    persistActiveSession();
   } else finish();
 }
 
@@ -2303,6 +2347,7 @@ function renderResultActions(passed) {
   back.textContent = isHistory ? 'Volver' : 'Volver al inicio';
   retry.hidden = !isHistory;
   next.hidden = !isHistory || !passed;
+  document.getElementById('story-result-defer')?.replaceChildren();
   if (!isHistory) return;
   const target = passed ? nextStoryTarget() : null;
   retry.disabled = false;
@@ -2315,6 +2360,13 @@ function renderResultActions(passed) {
   next.dataset.nextKind = target?.kind || '';
   next.dataset.nextUnit = target?.unitId || '';
   next.dataset.nextTopic = target?.topicId || '';
+  let deferred = document.getElementById('story-result-defer');
+  if (!deferred) {
+    deferred = document.createElement('div');
+    deferred.id = 'story-result-defer';
+    $('#result-detail').after(deferred);
+  }
+  deferred.innerHTML = !passed ? storyDeferControl(state.mode, state.topicId || state.unitId) : '';
 }
 
 function retryHistoryResult() {
@@ -2353,6 +2405,7 @@ function finish() {
     : isRandomExam
       ? !state.sessionNotice && state.answered === state.questions.length && points >= examConfig.minimumPoints
       : true;
+  if (state.mode.startsWith('historia')) recordStoryResult(state.progress, state.mode, state.topicId || state.unitId, passed);
   let detail = '';
 
   if (state.mode === 'historia-tema' && passed && state.topicId) {
@@ -2489,6 +2542,17 @@ $('#study-catalog-list').addEventListener('click', event => {
   if (button) openStudyDocument(button.dataset.studyDoc);
 });
 document.addEventListener('click', event => {
+  const deferButton = event.target.closest('[data-defer-mode]');
+  if (deferButton) {
+    if (deferStoryTest(state.progress, deferButton.dataset.deferMode, deferButton.dataset.deferId)) {
+      state.progress = progressStore.save(state.progress);
+      const unitId = deferButton.dataset.deferMode === 'historia-unidad'
+        ? deferButton.dataset.deferId : orderedUnits().find(unit => unit.topicIds.includes(deferButton.dataset.deferId))?.id;
+      announce('Queda pendiente de repaso, no aprobado. Ya puedes seguir con el siguiente bloque.');
+      openStoryAtUnit(unitId);
+    }
+    return;
+  }
   const fontButton = event.target.closest('[data-reader-font]');
   if (fontButton) {
     event.preventDefault();
@@ -2577,7 +2641,7 @@ Promise.all([loadContent(), initAuth()])
     renderStory();
     renderProgress();
     renderSessionUser();
-    if (state.auth.user) show('home');
+    if (state.auth.user) { show('home'); setupOffline(); }
     else {
       if (state.auth.error) $('#auth-message').textContent = 'Necesitas iniciar sesión para sincronizar tu progreso.';
       show('auth');
