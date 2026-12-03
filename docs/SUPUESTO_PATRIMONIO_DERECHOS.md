@@ -204,7 +204,19 @@ Un centro quiere reutilizar fotografías, traducir textos, crear un montaje con 
 
 Una comunidad solicita apoyo para proteger una manifestación compartida entre territorios. **Tareas:** memoria descriptiva y riesgos; mapa de competencias y antecedentes; participación; documentación y propuesta al órgano competente; información para el inventario. **Diferencia clave:** redactar la propuesta no permite al gestor declarar por sí mismo la manifestación ni confundir una declaración estatal con una lista UNESCO.
 
-## 5. Fuentes para contrastar las decisiones
+## 5. Ficha de revisión de derechos: plantilla para tu respuesta
+
+Utiliza una fila por recurso **y por uso**, sin inventar licencias ni dar por autorizada una difusión porque se trate de una institución pública. La ficha no sustituye el contrato: permite detectar lo que debes verificar antes de publicar.
+
+| Recurso y versión | Titular y evidencia | Uso solicitado | Condiciones a verificar | Decisión |
+| --- | --- | --- | --- | --- |
+| Texto, traducción, arreglo, actuación, fotografía o grabación concretos | Autor, herederos, intérpretes, productor o entidad legitimada; contrato o permiso | Directo, copia, adaptación, retransmisión, redes, vídeo a la carta o conservación | Plazo, territorio, canales, remuneración, créditos, modificaciones y derechos de terceros | Autorizado / condicionado / no utilizar de momento; responsable y fecha de revisión |
+
+**Ejemplo de razonamiento:** el texto de un poema de Miguel Hernández puede utilizarse desde el dominio público en España, respetando autoría e integridad. Una recitación y una grabación realizadas este año requieren revisión independiente. Si acompañas el vídeo de un arreglo musical actual, añade otra comprobación. El permiso para una actuación presencial no acredita por sí solo todos los usos posteriores.
+
+Añade imagen personal, datos, menores y acuerdos con comunidades portadoras cuando proceda. Una autorización sobre la obra no sustituye esos otros planos. En la guía de Historia tienes la ficha de duración, con la diferencia entre 70 y 80 años y las reglas de intérpretes y productores. **No existe en esa regla una condición de exilio o represión: importa la fecha de fallecimiento anterior al 7 de diciembre de 1987.**
+
+## 6. Fuentes para contrastar las decisiones
 
 - [Ley 10/2015, para la salvaguardia del Patrimonio Cultural Inmaterial](https://www.boe.es/buscar/act.php?id=BOE-A-2015-5794): artículos 1 a 14 y disposición transitoria única.
 - [Texto refundido de la Ley de Propiedad Intelectual](https://www.boe.es/buscar/act.php?id=BOE-A-1996-8930): creación y autoría; derechos morales y explotación; duración y límites; cesiones; artistas, productores y gestión colectiva.

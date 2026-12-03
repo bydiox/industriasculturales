@@ -107,6 +107,19 @@ function buildStudyHtml({ sourceHtml, law, scope, blocks }) {
 ${scope.note ? `<p>${htmlEscape(scope.note)}</p>` : ''}
 <p>La norma o fuente completa se conserva aparte para consulta.</p>
 </section>`;
+  let body = blocks.map(block => block.html).join('\n');
+  if (scope.readingGroups?.length) {
+    const remaining = new Set(blocks);
+    const groups = scope.readingGroups.map(group => {
+      const anchors = new Set(group.anchorIds);
+      const chosen = blocks.filter(block => anchors.has(block.id));
+      chosen.forEach(block => remaining.delete(block));
+      if (!chosen.length) return '';
+      return `<section id="${htmlEscape(group.id)}" data-ref="${htmlEscape(group.title)}"><h2>${htmlEscape(group.title)}</h2><p>${htmlEscape(group.note)}</p>${chosen.map(block => block.html).join('\n')}</section>`;
+    }).filter(Boolean);
+    const index = scope.readingGroups.map(group => `<li><a href="#${htmlEscape(group.id)}">${htmlEscape(group.title)}</a></li>`).join('');
+    body = `<section id="${law.lawId}-ruta-lectura"><h2>Ruta de lectura por bloques</h2><p>Primero trabaja la guía explicada de Historia. Después usa estos bloques para contrastar la regla legal. La prioridad es editorial: lo no incluido sigue disponible en la norma completa y no se considera excluido del examen.</p><ul>${index}</ul></section>\n${groups.join('\n')}\n${[...remaining].map(block => block.html).join('\n')}`;
+  }
   return `<!doctype html>
 <html lang="es">
 <head><meta charset="utf-8"><title>${htmlEscape(title)}</title></head>
@@ -114,7 +127,7 @@ ${scope.note ? `<p>${htmlEscape(scope.note)}</p>` : ''}
   <main ${mainAttrs}>
 ${header}
 ${note}
-${blocks.map(block => block.html).join('\n')}
+${body}
   </main>
 </body>
 </html>

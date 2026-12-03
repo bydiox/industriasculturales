@@ -89,7 +89,14 @@ try {
   await page.locator('#law-page-content').getByText('Cargando texto jurídico…', { exact: true }).waitFor({ state: 'hidden' });
   assert.ok((await page.locator('#law-page-content').innerText()).includes('Duración y cómputo'));
   assert.ok((await page.locator('#law-page-content').innerText()).includes('Requisitos de las entidades de gestión'));
+  assert.ok((await page.locator('#law-page-content').innerText()).includes('Ruta de lectura por bloques'));
+  assert.ok((await page.locator('#law-page-content [id="rdleg-1-1996-a74"]').innerText()).includes('representar o ejecutar públicamente'));
   await page.locator('#law-back-catalog').click();
+  await page.locator('[data-story-unit="U14"] [data-story-doc-open="src-estudio-financiacion-pi"]').click();
+  await page.locator('#study-page-content').getByText('Cargando documento…', { exact: true }).waitFor({ state: 'hidden' });
+  for (const id of ['pi-ficha-plazos', 'pi-ficha-derechos', 'pi-contratos-culturales']) assert.equal(await page.locator(`#study-page-content #${id}`).count(), 1);
+  assert.ok((await page.locator('#study-page-content').innerText()).includes('No depende de haber sufrido exilio'));
+  await page.locator('#back-home-study').click();
   const afterPriority = await page.evaluate(() => JSON.parse(localStorage.getItem('skeleton_progress_v1')));
   for (const key of ['completedTopics', 'completedUnits', 'readUnits', 'readItems']) assert.deepEqual(afterPriority[key], priorProgress[key]);
   await page.locator('#app-home-link').click();

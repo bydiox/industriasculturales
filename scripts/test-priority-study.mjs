@@ -26,9 +26,11 @@ const old = JSON.parse(execFileSync('git', ['show', 'HEAD:data/questions.json'],
 const byId = new Map(questions.map(q => [q.id, q]));
 for (const q of old) assert.deepEqual(byId.get(q.id), q, `pregunta anterior alterada: ${q.id}`);
 const added = questions.filter(q => /^m3-(?:pci|pi)-20261203-/.test(q.id));
+const secondPass = questions.filter(q => /^m3-pi-ampliacion-20261203-/.test(q.id));
+assert.equal(secondPass.length, 44);
 assert.equal(added.filter(q => q.topicId === 'especifico-11').length, 18);
 assert.equal(added.filter(q => q.topicId === 'especifico-28').length, 33);
-for (const q of added) {
+for (const q of [...added, ...secondPass]) {
   assert.equal(q.options.length, 4);
   assert.ok(q.options.some(o => o.id === q.correctOptionId));
   assert.ok(q.explanation.length >= 100);
@@ -42,7 +44,17 @@ for (const id of ['ley-10-2015', 'rdleg-1-1996']) {
   const html = await readFile(new URL(`../data/laws/${id}-B.html`, import.meta.url), 'utf8');
   for (const anchor of scopes[id].anchorIds) assert.ok(html.includes(`id="${anchor}"`), anchor);
 }
+const piHtml = await readFile(new URL('../data/laws/rdleg-1-1996-B.html', import.meta.url), 'utf8');
+const piIds = [...piHtml.matchAll(/\sid="([^"]+)"/g)].map(m => m[1]);
+assert.equal(new Set(piIds).size, piIds.length, 'sin anclas duplicadas al agrupar artículos');
+assert.equal(scopes['rdleg-1-1996'].readingGroups.length, 8);
+const previousScopes = JSON.parse(execFileSync('git', ['show', 'HEAD:data/law-scopes.json'], { encoding: 'utf8' }));
+for (const id of previousScopes.laws['rdleg-1-1996'].anchorIds) assert.ok(piIds.includes(id), `ancla antigua perdida: ${id}`);
+const guide = await readFile(new URL('../data/sources/fuente-financiacion-pi-B.html', import.meta.url), 'utf8');
+for (const id of ['pi-ficha-plazos', 'pi-ficha-derechos', 'pi-contratos-culturales', 'pi-defensa-digital']) assert.ok(guide.includes(`id="${id}"`));
+assert.ok(guide.includes('Accesibilidad · artículo 31 ter'));
+assert.ok(!guide.includes('Accesibilidad · artículo 31 bis'));
 const previousReading = JSON.parse(execFileSync('git', ['show', 'HEAD:data/history-reading.json'], { encoding: 'utf8' }));
 assert.deepEqual(reading.units, previousReading.units, 'mismos identificadores de lecturas, sin invalidar lecturas anteriores');
 assert.deepEqual(await json('data/study-units.json'), JSON.parse(execFileSync('git', ['show', 'HEAD:data/study-units.json'], { encoding: 'utf8' })), 'sin cambiar mundos, orden ni ponderaciones');
-console.log(JSON.stringify({ ok: true, newQuestions: added.length, oldQuestionsPreserved: old.length, priorityAccessWithoutFakeCompletion: true, readingIdsPreserved: true }));
+console.log(JSON.stringify({ ok: true, reviewedBatches: added.length + secondPass.length, secondPass: secondPass.length, oldQuestionsPreserved: old.length, priorityAccessWithoutFakeCompletion: true, readingIdsPreserved: true, groupedLegalAnchorsPreserved: true }));
