@@ -4,6 +4,7 @@ import { execFileSync } from 'node:child_process';
 import { unitAccessible, sequenceUnlocked, priorityTopics } from '../src/story-progress.js';
 const json = async name => JSON.parse(await readFile(new URL(`../${name}`, import.meta.url), 'utf8'));
 const reading = await json('data/history-reading.json');
+const sequentialReading = { ...reading, readingAccess: 'sequential' };
 const units = (await json('data/study-units.json')).units.slice().sort((a, b) => a.order - b.order);
 const empty = { completedTopics: [], completedUnits: [], readUnits: [], readItems: {} };
 const before = JSON.stringify(empty);
@@ -13,12 +14,16 @@ for (const id of ['U09', 'U14']) {
   assert.equal(unitAccessible(empty, units, index, reading), true);
   assert.ok(priorityTopics(reading, id).length);
 }
-assert.equal(unitAccessible(empty, units, 1, reading), false);
+assert.equal(unitAccessible(empty, units, 1, sequentialReading), false);
+assert.equal(reading.readingAccess, 'open');
+for (let index = 0; index < units.length; index += 1) assert.equal(unitAccessible(empty, units, index, reading), true);
+assert.equal(unitAccessible(empty, units, -1, reading), false);
+assert.equal(unitAccessible(empty, units, units.length, reading), false);
 assert.equal(JSON.stringify(empty), before, 'consultar acceso no modifica progreso');
 const exceptionalPass = { ...empty, completedUnits: ['U09', 'U14'] };
 for (const id of ['U09', 'U14']) {
   const next = units.findIndex(u => u.id === id) + 1;
-  assert.equal(unitAccessible(exceptionalPass, units, next, reading), false, 'no abrir en cadena por completar una excepción');
+  assert.equal(unitAccessible(exceptionalPass, units, next, sequentialReading), false, 'en modo secuencial aprobar una excepción no abre en cadena');
 }
 assert.deepEqual(priorityTopics(reading, 'U14'), ['especifico-28'], 'el acceso prioritario no afecta al tema de mecenazgo');
 const questions = await json('data/questions.json');

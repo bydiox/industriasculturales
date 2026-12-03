@@ -6,7 +6,17 @@ import vm from 'node:vm';
 import { preparePack, inspectPack, packCacheName, validResource, activatePack, activePack } from '../src/offline-pack.js';
 import { progressStore } from '../src/progress-store.js';
 import { sampleQuestions } from '../src/questions.js';
-import { canDefer, deferStoryTest, recordStoryResult, topicCleared, unitCleared } from '../src/story-progress.js';
+import { canDefer, deferStoryTest, recordStoryResult, topicCleared, unitCleared, unitAccessible, readingAccessOpen } from '../src/story-progress.js';
+
+test('lecturas de todos los mundos abiertas sin inventar lecturas ni aprobados', async () => {
+  const reading = JSON.parse(await readFile(new URL('../data/history-reading.json', import.meta.url), 'utf8'));
+  const { units } = JSON.parse(await readFile(new URL('../data/study-units.json', import.meta.url), 'utf8'));
+  const progress = { completedTopics: ['comun-01'], completedUnits: [], readUnits: ['U01'], readItems: ['U05:law:rdleg-5-2015'], deferredTests: {} };
+  const before = structuredClone(progress);
+  assert.equal(readingAccessOpen(reading), true);
+  units.forEach((unit, index) => assert.equal(unitAccessible(progress, units, index, reading), true, unit.id));
+  assert.deepEqual(progress, before);
+});
 
 const base = 'https://m3.test/';
 const storage = new Map();

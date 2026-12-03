@@ -4,7 +4,7 @@ import { examScore, penaltyFraction } from './scoring.js';
 import { progressStore } from './progress-store.js';
 import { allowedEmail, getInitialSession, loadCloudProgress, onAuthStateChange, saveCloudProgress, sendMagicLink, signOut, offlineUser, rememberOfflineUser } from './supabase-client.js';
 import { initOffline } from './offline-client.js';
-import { canDefer, deferStoryTest, recordStoryResult, storyKey, topicCleared, unitCleared, priorityTopics, sequenceUnlocked, unitAccessible } from './story-progress.js';
+import { canDefer, deferStoryTest, recordStoryResult, storyKey, topicCleared, unitCleared, priorityTopics, sequenceUnlocked, unitAccessible, readingAccessOpen } from './story-progress.js';
 
 const state = {
   content: null,
@@ -478,7 +478,7 @@ function allReadingProgress(units = orderedUnits()) {
 
 function topicIsUnlocked(unit, unitIndex, topicIndex) {
   if (priorityTopics(state.content.historyReading, unit.id).includes(unit.topicIds[topicIndex])) return true;
-  if (!sequenceUnlocked(state.progress, orderedUnits(), unitIndex)) return false;
+  if (!readingAccessOpen(state.content.historyReading) && !sequenceUnlocked(state.progress, orderedUnits(), unitIndex)) return false;
   if (!unitIsUnlocked(unitIndex)) return false;
   if (!unitReadingGatePassed(unit)) return false;
   if (topicIndex === 0) return true;
@@ -744,7 +744,7 @@ function lawNeedsDefaultStudyCut(lawId) {
 function renderHomeMenu() {
   $('#home-menu').innerHTML = `
     <button class="home-menu-card menu-guide" type="button" data-home-action="guide"><span class="home-menu-icon" aria-hidden="true">✦</span><span class="home-menu-label">Gu&#237;a</span><small>La ruta de estudio para preparar esta oposici&#243;n.</small></button>
-    <button class="home-menu-card menu-story" type="button" data-home-action="story"><span class="home-menu-icon" aria-hidden="true">◈</span><span class="home-menu-label">Modo historia</span><small>Avanza por unidades y desbloquea cada cuestionario.</small></button>
+    <button class="home-menu-card menu-story" type="button" data-home-action="story"><span class="home-menu-icon" aria-hidden="true">◈</span><span class="home-menu-label">Modo historia</span><small>Lee a tu ritmo y practica por unidades.</small></button>
     <button class="home-menu-card menu-free is-primary" id="start-free" type="button"><span class="home-menu-icon" aria-hidden="true">☷</span><span class="home-menu-label">Pr&#225;ctica libre</span><small>Preguntas del banco completo, sin orden obligatorio.</small></button>
     <button class="home-menu-card menu-exam" id="start-exam" type="button"><span class="home-menu-icon" aria-hidden="true">?</span><span class="home-menu-label">Modo examen</span><small>Simulacro proporcional con la configuraci&#243;n elegida.</small></button>
     <button class="home-menu-card menu-review" type="button" data-home-action="review"><span class="home-menu-icon" aria-hidden="true">↻</span><span class="home-menu-label">Repaso</span><small>Fallos, blancos y preguntas marcadas como dudosas.</small></button>
@@ -825,7 +825,7 @@ function nextHomeGuidance() {
     tone: 'final',
     kicker: `Mundo ${unitIndex + 1} de ${units.length} · ${unitWeight} del examen`,
     title: `Ahora toca: cerrar ${unit.title}`,
-    body: 'Ya has pasado los temas de este mundo. Falta el cuestionario final para desbloquear el siguiente.',
+    body: 'Ya has pasado los temas de este mundo. Te queda el cuestionario final para registrarlo como superado.',
     action: 'Hacer final',
     actionType: 'unit-final',
     unitId: unit.id
@@ -1839,7 +1839,9 @@ function renderStory() {
   const units = orderedUnits();
   renderPriorityStudy();
   const storyIntro = document.querySelector('#home-story .story-heading p');
-  if (storyIntro) storyIntro.textContent = 'Ruta secuencial de 19 mundos. Lee el material, supera los temas y el final. Excepción: patrimonio inmaterial y propiedad intelectual están abiertos como estudio prioritario, sin completar los mundos anteriores.';
+  if (storyIntro) storyIntro.textContent = readingAccessOpen(state.content.historyReading)
+    ? 'Lecturas abiertas en los 19 mundos: puedes abrir y marcar cualquier ley o ficha sin aprobar los mundos anteriores. El orden es una recomendación. Los tests conservan sus requisitos dentro de cada mundo; abrir una lectura no la marca como leída ni aprobada.'
+    : 'Ruta secuencial de 19 mundos. Lee el material, supera los temas y el final. Patrimonio inmaterial y propiedad intelectual tienen acceso prioritario.';
   if (!state.storyExpansionInitialized) {
     const activeUnit = units.find((unit, index) => unitIsUnlocked(index) && !unitCleared(state.progress, unit.id));
     if (activeUnit) state.expandedUnits.add(activeUnit.id);
@@ -1952,7 +1954,7 @@ function renderStory() {
         </div>`
       : `<div class="unit-reading is-reference"><div><strong>Material de estudio</strong><small>Esta unidad está pendiente de asociar a lecturas concretas.</small></div></div>`;
     const finalAvailable = unitTopicsCompleted(unit) && unitQuestionCount(unit) > 0;
-    const statusLabel = status === 'completed' ? 'Superada' : status === 'active' ? 'En curso' : 'Bloqueada';
+    const statusLabel = status === 'completed' ? 'Superada' : status === 'active' ? readingAccessOpen(state.content.historyReading) ? 'Disponible' : 'En curso' : 'Bloqueada';
     return `
       <article class="story-unit is-${status}" data-story-unit="${escapeHtml(unit.id)}">
         <button class="unit-toggle" data-toggle-unit="${escapeHtml(unit.id)}" aria-expanded="${expanded}">
@@ -1990,7 +1992,7 @@ function renderStory() {
   document.querySelectorAll('#unit-list .story-unit').forEach((node, unitIndex) => {
     const unit = units[unitIndex];
     const label = node.querySelector('.unit-title > small');
-    if (label && unit) label.textContent = `Mundo ${unitIndex + 1} de ${units.length} \u00b7 ${formatExamWeight(unitExamWeight(unit))} del examen \u00b7 ${unitStatus(unit, unitIndex) === 'completed' ? 'Superada' : unitStatus(unit, unitIndex) === 'active' ? 'En curso' : 'Bloqueada'}`;
+    if (label && unit) label.textContent = `Mundo ${unitIndex + 1} de ${units.length} \u00b7 ${formatExamWeight(unitExamWeight(unit))} del examen \u00b7 ${unitStatus(unit, unitIndex) === 'completed' ? 'Superada' : unitStatus(unit, unitIndex) === 'active' ? readingAccessOpen(state.content.historyReading) ? 'Disponible' : 'En curso' : 'Bloqueada'}`;
     node.querySelectorAll('.story-topic').forEach((topicNode, topicIndex) => {
       const topicId = unit?.topicIds?.[topicIndex];
       const topicLabel = topicNode.querySelector('small');
@@ -2453,9 +2455,13 @@ function finish() {
       state.progress.completedUnits.push(state.unitId);
     }
     const unitIndex = orderedUnits().findIndex(unit => unit.id === state.unitId);
-    detail = unitIndex + 1 < orderedUnits().length
-      ? `Has desbloqueado la unidad ${unitIndex + 2}.`
-      : 'Has completado todo el modo Historia.';
+    detail = readingAccessOpen(state.content.historyReading)
+      ? orderedUnits().every(unit => state.progress.completedUnits.includes(unit.id))
+        ? 'Has completado todo el modo Historia.'
+        : 'Unidad superada. Puedes elegir otra lectura o volver a los temas pendientes.'
+      : unitIndex + 1 < orderedUnits().length
+        ? `Has desbloqueado la unidad ${unitIndex + 2}.`
+        : 'Has completado todo el modo Historia.';
   } else if (state.mode.startsWith('historia')) {
     detail = `Necesitas al menos ${Math.ceil(state.questions.length * threshold)} aciertos de ${state.questions.length} y responder todas las preguntas para avanzar.`;
   }

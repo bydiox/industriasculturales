@@ -77,6 +77,9 @@ try {
   // Acceso excepcional con un usuario sin mundos aprobados: solo lectura y test prioritarios.
   const priorProgress = await page.evaluate(() => JSON.parse(localStorage.getItem('skeleton_progress_v1')));
   await page.locator('[data-priority-unit="U09"]').click();
+  assert.equal(await page.locator('#unit-list .story-unit').count(), 19);
+  assert.equal(await page.locator('#unit-list .story-unit.is-locked').count(), 0);
+  assert.equal(await page.locator('#unit-list [data-mark-reading-item]:disabled').count(), 0);
   assert.equal(await page.locator('[data-story-topic="especifico-11"]').isEnabled(), true);
   await page.locator('[data-story-unit="U09"] [data-story-law-open="ley-10-2015"]').click();
   await page.locator('#law-page-content').getByText('Cargando texto jurídico…', { exact: true }).waitFor({ state: 'hidden' });
@@ -99,6 +102,17 @@ try {
   await page.locator('#back-home-study').click();
   const afterPriority = await page.evaluate(() => JSON.parse(localStorage.getItem('skeleton_progress_v1')));
   for (const key of ['completedTopics', 'completedUnits', 'readUnits', 'readItems']) assert.deepEqual(afterPriority[key], priorProgress[key]);
+  // Elegir otro mundo y registrar sus lecturas no aprueba los anteriores ni sus tests.
+  await page.locator('[data-home-action="story"]').first().click();
+  await page.locator('[data-toggle-unit="U05"]').click();
+  assert.equal(await page.locator('[data-story-topic="comun-11"]').isEnabled(), false);
+  const pendingReading = page.locator('[data-story-unit="U05"] [data-mark-reading-item][aria-pressed="false"]');
+  while (await pendingReading.count()) await pendingReading.first().click();
+  assert.equal(await page.locator('[data-story-topic="comun-11"]').isEnabled(), true);
+  assert.equal(await page.locator('[data-story-topic="comun-12"]').isEnabled(), false);
+  const afterReading = await page.evaluate(() => JSON.parse(localStorage.getItem('skeleton_progress_v1')));
+  for (const key of ['completedTopics', 'completedUnits', 'answered', 'correct']) assert.deepEqual(afterReading[key], priorProgress[key]);
+  assert.ok(afterReading.readItems.some(id => id.startsWith('U05:')));
   await page.locator('#app-home-link').click();
   await page.locator('[data-priority-practical]').click();
   await page.locator('#study-page-content').getByText('Cargando documento…', { exact: true }).waitFor({ state: 'hidden' });
@@ -153,6 +167,12 @@ try {
   await page.locator('[data-screen="home"]').waitFor({ state: 'visible' });
   await page.getByText('Disponible sin conexión', { exact: true }).waitFor();
   await page.locator('[data-home-action="story"]').first().click();
+  await page.locator('[data-toggle-unit="U05"]').click();
+  assert.equal(await page.locator('[data-story-topic="comun-11"]').isEnabled(), true);
+  await page.locator('[data-story-unit="U05"] [data-story-law-open="rdleg-5-2015"]').click();
+  await page.locator('#law-page-content').getByText('Cargando texto jurídico…', { exact: true }).waitFor({ state: 'hidden' });
+  assert.ok((await page.locator('#law-page-content').innerText()).length > 1000);
+  await page.locator('#law-back-catalog').click();
   await page.locator('[data-story-unit="U01"] [data-story-law-open="ce-1978"]').click();
   await page.locator('#law-page-content').getByText('Cargando texto jurídico…', { exact: true }).waitFor({ state: 'hidden' });
   assert.ok((await page.locator('#law-page-content').innerText()).length > 1000);
@@ -228,7 +248,7 @@ try {
   await page.locator('#resume-session').click();
   assert.equal(await page.locator('[data-screen="quiz"]').isVisible(), true);
   assert.deepEqual(errors, []);
-  console.log(JSON.stringify({ ok: true, checked: ['panel contraído de menos de 100px', 'desplegar y comprobar integridad', 'ocultar hasta recargar sin borrar descarga', 'portada móvil sin desbordamiento a 320 y 390px', 'descarga completa', 'cerrar y reabrir sin red', 'leer legislación offline', 'tres tests y reintentos distintos', 'continuar test offline tras cerrar', 'aplazar sin aprobar y desbloquear siguiente', 'sincronizar sin perder avances', 'actualizar desde portada sin interrumpir el test ni perderlo', 'reabrir offline la actualización'], answersPreserved: remote.answered }));
+  console.log(JSON.stringify({ ok: true, checked: ['19 mundos con lecturas abiertas sin aprobados ficticios', 'leer otro mundo sin superar anteriores y conservar requisitos internos de tests', 'lecturas y acceso conservados offline', 'panel contraído de menos de 100px', 'desplegar y comprobar integridad', 'ocultar hasta recargar sin borrar descarga', 'portada móvil sin desbordamiento a 320 y 390px', 'descarga completa', 'cerrar y reabrir sin red', 'leer legislación offline', 'tres tests y reintentos distintos', 'continuar test offline tras cerrar', 'aplazar sin aprobar y desbloquear siguiente', 'sincronizar sin perder avances', 'actualizar desde portada sin interrumpir el test ni perderlo', 'reabrir offline la actualización'], answersPreserved: remote.answered }));
 } catch (error) {
   console.error(await page?.evaluate(async () => {
     const response = await fetch('styles/app.css', { cache: 'no-store' });
