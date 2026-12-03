@@ -540,12 +540,12 @@
       "title": "Real Decreto Legislativo 1/1996, de 12 de abril, TRLPI",
       "legalReference": "Real Decreto Legislativo 1/1996, de 12 de abril, TRLPI",
       "officialUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-8930",
-      "versionDate": "20260713",
+      "versionDate": "20220330",
       "file": "rdleg-1-1996.html",
       "sourceType": "boe-consolidado",
       "fullFile": "rdleg-1-1996.html",
       "studyFile": "rdleg-1-1996-B.html",
-      "studyScope": "active-question-anchors"
+      "studyScope": "selected"
     },
     {
       "lawId": "rdl-24-2021",
@@ -602,12 +602,12 @@
       "title": "Ley 10/2015, de 26 de mayo, para la salvaguardia del Patrimonio Cultural Inmaterial",
       "legalReference": "Ley 10/2015, de 26 de mayo, para la salvaguardia del Patrimonio Cultural Inmaterial",
       "officialUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-5794",
-      "versionDate": "20251219",
+      "versionDate": "20190302",
       "file": "ley-10-2015.html",
       "sourceType": "boe-consolidado",
       "fullFile": "ley-10-2015.html",
       "studyFile": "ley-10-2015-B.html",
-      "studyScope": "active-question-anchors"
+      "studyScope": "selected"
     },
     {
       "lawId": "rd-620-1987",

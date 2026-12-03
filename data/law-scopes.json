@@ -8,6 +8,20 @@
     "note": "La convocatoria no ha delimitado epígrafes concretos para esta norma en los datos importados. No se oculta contenido hasta verificar el alcance exacto."
   },
   "laws": {
+    "ley-10-2015": {
+      "mode": "selected",
+      "scopeStatus": "editorial-essential-coverage",
+      "label": "Lectura esencial ampliada",
+      "note": "Artículos 1 a 14: definición, manifestaciones, salvaguardia, transmisión, competencias, declaración, Plan e Inventario. Selección editorial de preparación; no predice las preguntas del examen. Se conserva aunque todavía no haya preguntas sobre algún artículo.",
+      "anchorIds": ["ley-10-2015-a1", "ley-10-2015-a2", "ley-10-2015-a3", "ley-10-2015-a4", "ley-10-2015-a5", "ley-10-2015-a6", "ley-10-2015-a7", "ley-10-2015-a8", "ley-10-2015-a9", "ley-10-2015-a10", "ley-10-2015-a11", "ley-10-2015-a12", "ley-10-2015-a13", "ley-10-2015-a14", "ley-10-2015-dtunica"]
+    },
+    "rdleg-1-1996": {
+      "mode": "selected",
+      "scopeStatus": "editorial-essential-coverage",
+      "label": "Lectura esencial ampliada",
+      "note": "Núcleo para gestión cultural: creación y autoría; obras; derechos morales y de explotación; duración y límites; cesión; soporte; intérpretes y productores; gestión colectiva. La selección incluye las reglas necesarias para entender las excepciones, no solo las anclas del banco. No es una delimitación oficial ni exige memorizar toda la ley.",
+      "anchorIds": ["rdleg-1-1996-a1", "rdleg-1-1996-a2", "rdleg-1-1996-a3", "rdleg-1-1996-a4", "rdleg-1-1996-a5", "rdleg-1-1996-a6", "rdleg-1-1996-a7", "rdleg-1-1996-a8", "rdleg-1-1996-a10", "rdleg-1-1996-a11", "rdleg-1-1996-a12", "rdleg-1-1996-a13", "rdleg-1-1996-a14", "rdleg-1-1996-a15", "rdleg-1-1996-a16", "rdleg-1-1996-a17", "rdleg-1-1996-a18", "rdleg-1-1996-a19", "rdleg-1-1996-a20", "rdleg-1-1996-a21", "rdleg-1-1996-a23", "rdleg-1-1996-a26", "rdleg-1-1996-a27", "rdleg-1-1996-a28", "rdleg-1-1996-a30", "rdleg-1-1996-a31", "rdleg-1-1996-a31bis", "rdleg-1-1996-a32", "rdleg-1-1996-a37", "rdleg-1-1996-a40bis", "rdleg-1-1996-a41", "rdleg-1-1996-a43", "rdleg-1-1996-a45", "rdleg-1-1996-a48", "rdleg-1-1996-a56", "rdleg-1-1996-a105", "rdleg-1-1996-a106", "rdleg-1-1996-a107", "rdleg-1-1996-a108", "rdleg-1-1996-a109", "rdleg-1-1996-a110", "rdleg-1-1996-a114", "rdleg-1-1996-a120", "rdleg-1-1996-a147", "rdleg-1-1996-a157", "rdleg-1-1996-a158", "rdleg-1-1996-a163", "rdleg-1-1996-a164", "rdleg-1-1996-dtcuarta"]
+    },
     "rd-314-2006": {
       "mode": "selected",
       "scopeStatus": "verified-from-question-anchors",

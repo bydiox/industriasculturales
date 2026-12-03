@@ -3,6 +3,10 @@ export const DEFER_AFTER_FAILURES = 3;
 export const storyKey = (mode, id) => `${mode}:${id}`;
 export const topicCleared = (progress, id) => progress.completedTopics.includes(id) || !!progress.deferredTests?.[storyKey('historia-tema', id)];
 export const unitCleared = (progress, id) => progress.completedUnits.includes(id) || !!progress.deferredTests?.[storyKey('historia-unidad', id)];
+// La excepción abre solo el contenido prioritario; aprobarlo no salta la cadena normal.
+export const priorityTopics = (reading, unitId) => reading?.priorityStudy?.unitTopics?.[unitId] || [];
+export const sequenceUnlocked = (progress, units, index) => index >= 0 && index < units.length && units.slice(0, index).every(unit => unitCleared(progress, unit.id));
+export const unitAccessible = (progress, units, index, reading) => !!units[index] && (sequenceUnlocked(progress, units, index) || priorityTopics(reading, units[index].id).length > 0);
 export function canDefer(progress, mode, id) {
   const passed = mode === 'historia-tema' ? progress.completedTopics.includes(id) : progress.completedUnits.includes(id);
   return mode?.startsWith('historia-') && !!id && !passed && Number(progress.storyFailures?.[storyKey(mode, id)] || 0) >= DEFER_AFTER_FAILURES;

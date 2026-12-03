@@ -59,15 +59,25 @@
       <h2 class="sr-only">Inicio</h2>
       <section id="home-guidance" class="home-guidance" aria-live="polite"></section>
       <aside id="offline-panel" class="offline-panel" aria-labelledby="offline-title">
-        <div class="offline-copy">
-          <span class="offline-kicker" id="offline-title">Estudiar sin conexión</span>
-          <strong id="offline-status" role="status">Comprobando la descarga…</strong>
+        <div class="offline-heading">
+          <button id="offline-toggle" class="offline-toggle" type="button" aria-expanded="false" aria-controls="offline-details">
+            <span class="offline-copy">
+              <span class="offline-kicker" id="offline-title">Estudiar sin conexión</span>
+              <strong id="offline-status" role="status">Comprobando la descarga…</strong>
+            </span>
+            <span class="offline-chevron" aria-hidden="true">⌄</span>
+          </button>
+          <button id="offline-dismiss" class="offline-dismiss" type="button" aria-label="Ocultar estudio sin conexión hasta recargar" title="Ocultar hasta recargar">×</button>
+        </div>
+        <div id="offline-details" class="offline-details" hidden>
           <p id="offline-detail">Prepara Historia y sus cuestionarios para seguir estudiando en el tren.</p>
           <progress id="offline-progress" max="1" value="0" aria-label="Progreso de la descarga offline" hidden></progress>
+          <small id="offline-check" role="status" hidden></small>
           <small id="offline-sync">Progreso guardado en este móvil</small>
+          <button id="offline-download" class="secondary compact-action" type="button">Descargar para el viaje</button>
         </div>
-        <button id="offline-download" class="secondary compact-action" type="button">Descargar para el viaje</button>
       </aside>
+      <aside id="priority-study" class="priority-study" aria-label="Estudio prioritario" hidden></aside>
       <nav id="home-menu" class="home-menu" aria-label="Secciones principales">
         <button class="home-menu-card" type="button" data-home-action="readme"><span class="home-menu-icon" aria-hidden="true">?</span><span class="home-menu-label">Guía</span><small>Antes de empezar: cómo usar la app y el recorrido.</small></button>
         <button class="home-menu-card" type="button" data-home-action="story"><span class="home-menu-icon" aria-hidden="true">H</span><span class="home-menu-label">Modo historia</span><small>Avanza por unidades y desbloquea cada cuestionario.</small></button>

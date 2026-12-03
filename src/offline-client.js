@@ -7,6 +7,18 @@ export function initOffline({ progressStore, beforeUpdate = () => {}, authorized
   const button = document.getElementById('offline-download');
   const meter = document.getElementById('offline-progress');
   const sync = document.getElementById('offline-sync');
+  const toggle = document.getElementById('offline-toggle');
+  const details = document.getElementById('offline-details');
+  const check = document.getElementById('offline-check');
+  toggle.addEventListener('click', () => {
+    const expanded = toggle.getAttribute('aria-expanded') !== 'true';
+    toggle.setAttribute('aria-expanded', String(expanded));
+    details.hidden = !expanded;
+  });
+  document.getElementById('offline-dismiss').addEventListener('click', () => {
+    // Solo esta página: al recargar reaparece, sin tocar descarga ni progreso.
+    panel.hidden = true;
+  });
   let registration, manifest, worker, busy = false, ready = false, persistent = false, initialized = false;
   const supported = 'serviceWorker' in navigator && 'caches' in window && !!window.crypto?.subtle;
   const updateSync = () => {
@@ -73,6 +85,7 @@ export function initOffline({ progressStore, beforeUpdate = () => {}, authorized
   async function download(manual = true) {
     if (busy || !authorized()) return;
     busy = true;
+    check.hidden = true;
     button.disabled = true;
     meter.hidden = false;
     try {
@@ -106,6 +119,8 @@ export function initOffline({ progressStore, beforeUpdate = () => {}, authorized
       });
       ready = result.ready;
       if (!ready) throw new Error(`Quedan ${result.total - result.completed} archivos por descargar${result.failures[0] ? ` (${result.failures[0].path})` : ''}. Lo ya descargado se conserva; vuelve a intentarlo con conexión.`);
+      check.textContent = `Integridad verificada: ${result.completed}/${result.total} archivos · ${new Date().toLocaleTimeString('es-ES', { hour: '2-digit', minute: '2-digit' })}.`;
+      check.hidden = false;
       const previous = await activePack(caches, registration.scope);
       await activatePack(manifest, caches, registration.scope);
       if (worker === registration.waiting) {

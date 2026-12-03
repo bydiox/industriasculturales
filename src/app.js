@@ -4,7 +4,7 @@ import { examScore, penaltyFraction } from './scoring.js';
 import { progressStore } from './progress-store.js';
 import { allowedEmail, getInitialSession, loadCloudProgress, onAuthStateChange, saveCloudProgress, sendMagicLink, signOut, offlineUser, rememberOfflineUser } from './supabase-client.js';
 import { initOffline } from './offline-client.js';
-import { canDefer, deferStoryTest, recordStoryResult, storyKey, topicCleared, unitCleared } from './story-progress.js';
+import { canDefer, deferStoryTest, recordStoryResult, storyKey, topicCleared, unitCleared, priorityTopics, sequenceUnlocked, unitAccessible } from './story-progress.js';
 
 const state = {
   content: null,
@@ -425,8 +425,7 @@ function orderedUnits() {
 }
 
 function unitIsUnlocked(index) {
-  if (index === 0) return true;
-  return unitCleared(state.progress, orderedUnits()[index - 1].id);
+  return unitAccessible(state.progress, orderedUnits(), index, state.content.historyReading);
 }
 
 function unitReading(unit) {
@@ -478,6 +477,8 @@ function allReadingProgress(units = orderedUnits()) {
 }
 
 function topicIsUnlocked(unit, unitIndex, topicIndex) {
+  if (priorityTopics(state.content.historyReading, unit.id).includes(unit.topicIds[topicIndex])) return true;
+  if (!sequenceUnlocked(state.progress, orderedUnits(), unitIndex)) return false;
   if (!unitIsUnlocked(unitIndex)) return false;
   if (!unitReadingGatePassed(unit)) return false;
   if (topicIndex === 0) return true;
@@ -598,6 +599,7 @@ const studyDocuments = [
   { id: 'mapa-historia', title: 'Mapa de estudio del modo Historia', summary: 'Documento interno de apoyo: qué se estudia en cada mundo y qué parte es legislación, técnica o editorial.', file: 'docs/MAPA_ESTUDIO_MODO_HISTORIA.md', showInStudyCatalog: false },
   { id: 'readme', title: 'Léeme antes de empezar', summary: 'Qué contiene la app, cómo avanzar y cómo interpretar los resultados.', file: 'docs/LEEME.md', showInStudyCatalog: true },
   { id: 'practico', title: 'Supuesto práctico', summary: 'Qué pidió el tribunal en supuestos reales y cómo entrenar respuestas escritas.', file: 'docs/practico_dossier_estudio.md', showInStudyCatalog: true },
+  { id: 'practico-patrimonio-derechos', title: 'Nuevo · Patrimonio y derechos', summary: 'Supuesto completo de entrenamiento: ocho tareas, resolución razonada y ocho variantes.', file: 'docs/SUPUESTO_PATRIMONIO_DERECHOS.md', showInStudyCatalog: true },
   { id: 'practico-zarzuela-2022', title: 'Zarzuela 2022 · análisis del supuesto real', summary: 'El caso de La Gatita, los planos, los dos incidentes y cómo responderlos.', file: 'docs/supuesto_real_2022_analisis.md', showInStudyCatalog: true },
   { id: 'formato', title: 'Cómo es el examen', summary: 'Formato, puntuación, penalización y estrategia de respuesta.', file: 'docs/FORMATO_EXAMEN.md', showInStudyCatalog: true },
   { id: 'fuentes', title: 'Guía de fuentes no legislativas', summary: 'Documento interno de criterio: cómo usar fuentes largas sin convertirlas en deberes de lectura.', file: 'docs/FUENTES_SIN_CORPUS.md', showInStudyCatalog: false },
@@ -612,7 +614,7 @@ const studyCategories = [
   { id: 'fuentes', icon: '▤', title: 'Fuentes y temario', summary: 'Fichas breves para estudiar lo que no procede de una ley.' }
 ];
 let activeStudyCategory = 'practico';
-const documentCategory = documentId => ({ 'guia-maria': 'readme', readme: 'readme', practico: 'practico', 'practico-zarzuela-2022': 'practico', formato: 'examen', fuentes: 'fuentes', 'auditoria-fuentes': 'fuentes', tecnico: 'fuentes', delimitacion: 'fuentes', 'mapa-historia': 'fuentes', 'm1-cuestionarios': 'oficial' }[documentId] || 'fuentes');
+const documentCategory = documentId => ({ 'guia-maria': 'readme', readme: 'readme', practico: 'practico', 'practico-patrimonio-derechos': 'practico', 'practico-zarzuela-2022': 'practico', formato: 'examen', fuentes: 'fuentes', 'auditoria-fuentes': 'fuentes', tecnico: 'fuentes', delimitacion: 'fuentes', 'mapa-historia': 'fuentes', 'm1-cuestionarios': 'oficial' }[documentId] || 'fuentes');
 studyDocuments.push({ id: 'm1-cuestionarios', title: 'Cuestionarios técnicos M1 Cultura', summary: 'Documento interno de calibración técnica. No sustituye el temario M3.', file: 'docs/CUESTIONARIOS_M1_CULTURA.md', showInStudyCatalog: false });
 let activeLawId = null;
 let activeLawAnchorId = null;
@@ -715,6 +717,11 @@ function unitStudyPlainGuide(unit, reading) {
 
 function renderUnitStudyBrief(unit, reading) {
   const guide = unitStudyPlainGuide(unit, reading);
+  if (priorityTopics(state.content.historyReading, unit.id).length) {
+    guide.study = unit.id === 'U09' ? 'Definición de patrimonio inmaterial, manifestaciones, salvaguardia, transmisión, competencias e instrumentos.' : 'Propiedad intelectual: autoría, obras, derechos, duración, límites, cesiones, intérpretes, productores y gestión.';
+    guide.avoidText = 'Prioridad especial de estudio: la ponderación estimada no debe llevarte a omitir este refuerzo.';
+    guide.trainText = 'Lee la ficha ampliada y la ley, repite el test prioritario y aplica lo aprendido al supuesto Patrimonio y derechos. El acceso excepcional no marca otros temas como aprobados.';
+  }
   return `
     <aside class="unit-study-brief" aria-label="Qué estudiar en este mundo">
       <div><strong>Estudia</strong><span>${escapeHtml(guide.study)}</span></div>
@@ -1004,6 +1011,7 @@ function renderPracticalPanel() {
       <button class="practical-subcase-card" type="button" data-practical-doc="practico-zarzuela-2022"><span class="practical-subcase-icon">3</span><strong>Zarzuela 2022</strong><small>El caso real de La Gatita con planos.</small></button>
       <button class="practical-subcase-card" type="button" data-practical-trainer><span class="practical-subcase-icon">4</span><strong>Entrenamiento</strong><small>Escribe a reloj, guarda el borrador y revísalo con una lista de control.</small></button>
       <button class="practical-subcase-card" type="button" data-practical-anchor="study-9-supuestos-originales-incorporados"><span class="practical-subcase-icon">5</span><strong>PDF reales</strong><small>Siete supuestos originales para leer en contexto.</small></button>
+      <button class="practical-subcase-card" type="button" data-practical-doc="practico-patrimonio-derechos"><span class="practical-subcase-icon">N</span><strong>Nuevo · Patrimonio y derechos</strong><small>Supuesto completo, ocho tareas, resolución y variantes.</small></button>
     </div>
     <h3 class="practical-subtitle">Material visual</h3>
     <p>Planos y esquemas para reconocer el espacio esc&#233;nico y leer un supuesto.</p>
@@ -1047,12 +1055,14 @@ function renderPracticalTrainer() {
     <span class="guide-kicker">Entrenamiento escrito</span>
     <h2>Simula las dos horas</h2>
     <p>Elige un encargo, escribe una respuesta completa y compru&#233;bala al terminar. El borrador se guarda en este dispositivo.</p>
+    <p><button class="secondary compact-action" type="button" data-open-priority-practical>Leer supuesto completo: Patrimonio y derechos</button></p>
     <section class="practical-trainer">
       <label for="practical-prompt"><strong>Enunciado de entrenamiento</strong></label>
       <select id="practical-prompt">
         <option ${promptIndex === 0 ? 'selected' : ''}>Planifica la presentación de una temporada cultural: objetivos, públicos, calendario, recursos, comunicación e indicadores.</option>
         <option ${promptIndex === 1 ? 'selected' : ''}>Redacta el protocolo de actuación ante una incidencia durante una función, utilizando los recursos y espacios descritos.</option>
         <option ${promptIndex === 2 ? 'selected' : ''}>Prepara un proyecto de mediación y desarrollo de públicos para un centro cultural público.</option>
+        <option ${promptIndex === 3 ? 'selected' : ''}>Voces del Río: resuelve las ocho tareas del supuesto Patrimonio y derechos. Dispones de doce semanas, 36.000 euros, doce portadores y ocho aprendices; debes entregar informe, ficha, plan de salvaguardia, matriz de derechos, comunicación, calendario y presupuesto, indicadores e incidencias. Consulta el enunciado completo antes de iniciar el reloj.</option>
       </select>
       <div class="practical-clock" aria-live="polite"><strong id="practical-time">02:00:00</strong><div><button class="primary compact-action" type="button" data-timer-start>Iniciar</button><button class="secondary compact-action" type="button" data-timer-pause>Pausar</button><button class="secondary compact-action" type="button" data-timer-reset>Reiniciar</button></div></div>
       <label for="practical-answer"><strong>Respuesta</strong><span id="practical-word-count">0 palabras</span></label>
@@ -1072,6 +1082,7 @@ function renderPracticalTrainer() {
     practicalTimer = null;
   };
   $('#home-practical').querySelector('[data-practical-menu]').addEventListener('click', renderPracticalPanel);
+  $('#home-practical').querySelector('[data-open-priority-practical]').addEventListener('click', () => openStudyDocument('practico-patrimonio-derechos'));
   $('#home-practical').querySelector('[data-timer-start]').addEventListener('click', () => {
     if (practicalTimer || remaining <= 0) return;
     practicalTimer = setInterval(() => {
@@ -1804,10 +1815,31 @@ function renderStoryGeneralGuides() {
     </div>`;
 }
 
+function renderPriorityStudy() {
+  const panel = $('#priority-study');
+  const priority = state.content.historyReading?.priorityStudy;
+  if (!panel) return;
+  panel.hidden = !priority;
+  if (!priority) return;
+  panel.innerHTML = `<span class="priority-badge">${escapeHtml(priority.label)}</span>
+    <strong>Patrimonio inmaterial y propiedad intelectual</strong>
+    <p>${escapeHtml(priority.description)}</p>
+    <div class="priority-actions"><button class="secondary compact-action" type="button" data-priority-unit="U09">Patrimonio inmaterial</button><button class="secondary compact-action" type="button" data-priority-unit="U14">Propiedad intelectual</button><button class="secondary compact-action" type="button" data-priority-practical>Supuesto y resolución</button></div>`;
+  panel.querySelectorAll('[data-priority-unit]').forEach(button => button.addEventListener('click', () => {
+    const id = button.dataset.priorityUnit;
+    state.expandedUnits.add(id);
+    openHomePanel('home-story');
+    renderStory();
+    document.querySelector(`[data-story-unit="${id}"]`)?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }));
+  panel.querySelector('[data-priority-practical]').addEventListener('click', () => openStudyDocument('practico-patrimonio-derechos'));
+}
+
 function renderStory() {
   const units = orderedUnits();
+  renderPriorityStudy();
   const storyIntro = document.querySelector('#home-story .story-heading p');
-  if (storyIntro) storyIntro.textContent = 'Ruta secuencial de 19 mundos. En cada mundo: lee el material, supera sus temas y aprueba el cuestionario final para desbloquear el siguiente.';
+  if (storyIntro) storyIntro.textContent = 'Ruta secuencial de 19 mundos. Lee el material, supera los temas y el final. Excepción: patrimonio inmaterial y propiedad intelectual están abiertos como estudio prioritario, sin completar los mundos anteriores.';
   if (!state.storyExpansionInitialized) {
     const activeUnit = units.find((unit, index) => unitIsUnlocked(index) && !unitCleared(state.progress, unit.id));
     if (activeUnit) state.expandedUnits.add(activeUnit.id);
@@ -1833,6 +1865,8 @@ function renderStory() {
       const available = unlocked && questionCount > 0;
       const stateLabel = completed
         ? 'Superado'
+        : priorityTopics(state.content.historyReading, unit.id).includes(topicId)
+          ? `Prioritario · acceso abierto · ${questionCount} preguntas`
         : unitIsUnlocked(unitIndex) && !unitReadingGatePassed(unit)
           ? 'Lee el material primero'
         : !unlocked
@@ -1926,6 +1960,7 @@ function renderStory() {
           <span class="unit-title">
             <small>${escapeHtml(formatExamWeight(unitExamWeight(unit)))} del examen · ${statusLabel}</small>
             <strong>${escapeHtml(world.title || unit.title)}</strong>
+            ${priorityTopics(state.content.historyReading, unit.id).length ? '<span class="priority-badge">Nuevo · estudio prioritario · acceso abierto</span>' : ''}
             <span>${escapeHtml(world.description || unit.description)}</span>
             <span class="unit-study-scope">${studyScopeBadge(unitScope)} ${escapeHtml(unitScope.study)}</span>
             <small class="unit-focus">${escapeHtml(world.focus || '')}</small>
@@ -1963,7 +1998,7 @@ function renderStory() {
       const completed = state.progress.completedTopics.includes(topicId);
       const unlocked = topicIsUnlocked(unit, unitIndex, topicIndex);
       const available = unlocked && topicQuestionCount(topicId) > 0;
-      topicLabel.textContent = completed ? 'Superado' : !unlocked ? 'Bloqueado' : !unitReadingGatePassed(unit) && unitIsUnlocked(unitIndex) ? 'Lee el material primero' : available ? `${topicQuestionCount(topicId)} preguntas disponibles` : 'Contenido y preguntas pendientes';
+      topicLabel.textContent = completed ? 'Superado' : priorityTopics(state.content.historyReading, unit.id).includes(topicId) ? `Prioritario · acceso abierto · ${topicQuestionCount(topicId)} preguntas` : !unlocked ? 'Bloqueado' : !unitReadingGatePassed(unit) && unitIsUnlocked(unitIndex) ? 'Lee el material primero' : available ? `${topicQuestionCount(topicId)} preguntas disponibles` : 'Contenido y preguntas pendientes';
     });
   });
   document.querySelectorAll('[data-toggle-unit]').forEach(button => button.addEventListener('click', () => {

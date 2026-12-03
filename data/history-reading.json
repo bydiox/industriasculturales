@@ -2,6 +2,11 @@
   "schemaVersion": 2,
   "description": "Lecturas previas al test de cada unidad de Historia: legislación cuando procede y documentos de estudio cuando el tema es técnico, bibliográfico o editorial. Las guías generales del modo Historia se muestran arriba y no se repiten dentro de cada unidad.",
   "generalDocumentIds": ["guia-maria"],
+  "priorityStudy": {
+    "label": "Nuevo · estudio prioritario",
+    "description": "Patrimonio inmaterial y propiedad intelectual: lecturas ampliadas, nuevas preguntas y un supuesto práctico con resolución. Acceso excepcional sin completar los mundos anteriores; no modifica tus aprobados ni tus lecturas guardadas.",
+    "unitTopics": { "U09": ["especifico-11"], "U14": ["especifico-28"] }
+  },
   "units": {
     "U01": {
       "lawIds": ["ce-1978", "ley-50-1997"],

@@ -134,6 +134,9 @@ for (const question of questions) {
   activeAnchorsByLaw.set(question.source.lawId, anchorIds);
 }
 const report = [];
+// Permite regenerar solo las normas revisadas sin reescribir otros materiales.
+const requestedLawIds = process.argv.filter(arg => arg.startsWith('--law=')).map(arg => arg.slice(6));
+for (const lawId of requestedLawIds) if (!lawById.has(lawId)) throw new Error(`Norma solicitada inexistente: ${lawId}`);
 
 const candidateLawIds = new Set([
   ...Object.entries(scopes.laws || {})
@@ -143,6 +146,7 @@ const candidateLawIds = new Set([
 ]);
 
 for (const lawId of [...candidateLawIds].sort()) {
+  if (requestedLawIds.length && !requestedLawIds.includes(lawId)) continue;
   const scope = scopes.laws?.[lawId];
   const explicitAnchorIds = scope?.mode === 'selected' && Array.isArray(scope.anchorIds) ? scope.anchorIds : [];
   const activeAnchorIds = [...(activeAnchorsByLaw.get(lawId) || [])];

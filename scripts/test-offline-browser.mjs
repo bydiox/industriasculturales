@@ -38,6 +38,9 @@ const server = createServer(async (request, response) => {
 });
 const origin = 'http://localhost:4187';
 let browser, page;
+async function expandOffline() {
+  if (await page.locator('#offline-toggle').getAttribute('aria-expanded') === 'false') await page.locator('#offline-toggle').click();
+}
 try {
   await new Promise((resolve, reject) => { server.listen(4187, resolve); server.once('error', reject); });
   browser = await chromium.launch({ channel: 'chrome', headless: true });
@@ -70,6 +73,46 @@ try {
   await page.goto(origin);
   await page.locator('[data-screen="home"]').waitFor({ state: 'visible' });
   await page.getByText('Disponible sin conexión', { exact: true }).waitFor({ timeout: 90000 });
+  assert.equal(await page.locator('#offline-toggle').getAttribute('aria-expanded'), 'false');
+  // Acceso excepcional con un usuario sin mundos aprobados: solo lectura y test prioritarios.
+  const priorProgress = await page.evaluate(() => JSON.parse(localStorage.getItem('skeleton_progress_v1')));
+  await page.locator('[data-priority-unit="U09"]').click();
+  assert.equal(await page.locator('[data-story-topic="especifico-11"]').isEnabled(), true);
+  await page.locator('[data-story-unit="U09"] [data-story-law-open="ley-10-2015"]').click();
+  await page.locator('#law-page-content').getByText('Cargando texto jurídico…', { exact: true }).waitFor({ state: 'hidden' });
+  assert.ok((await page.locator('#law-page-content').innerText()).includes('Concepto de patrimonio cultural inmaterial'));
+  await page.locator('#law-back-catalog').click();
+  await page.locator('[data-priority-unit="U14"]').click();
+  assert.equal(await page.locator('[data-story-topic="especifico-28"]').isEnabled(), true);
+  assert.equal(await page.locator('[data-story-topic="especifico-26"]').isEnabled(), false);
+  await page.locator('[data-story-unit="U14"] [data-story-law-open="rdleg-1-1996"]').click();
+  await page.locator('#law-page-content').getByText('Cargando texto jurídico…', { exact: true }).waitFor({ state: 'hidden' });
+  assert.ok((await page.locator('#law-page-content').innerText()).includes('Duración y cómputo'));
+  assert.ok((await page.locator('#law-page-content').innerText()).includes('Requisitos de las entidades de gestión'));
+  await page.locator('#law-back-catalog').click();
+  const afterPriority = await page.evaluate(() => JSON.parse(localStorage.getItem('skeleton_progress_v1')));
+  for (const key of ['completedTopics', 'completedUnits', 'readUnits', 'readItems']) assert.deepEqual(afterPriority[key], priorProgress[key]);
+  await page.locator('#app-home-link').click();
+  await page.locator('[data-priority-practical]').click();
+  await page.locator('#study-page-content').getByText('Cargando documento…', { exact: true }).waitFor({ state: 'hidden' });
+  assert.ok((await page.locator('#study-page-content').innerText()).includes('Ocho tareas'));
+  assert.ok((await page.locator('#study-page-content').innerText()).includes('Propuesta de resolución razonada'));
+  await page.locator('#back-home-study').click();
+  assert.equal(await page.locator('#offline-details').isVisible(), false);
+  assert.ok((await page.locator('#offline-panel').boundingBox()).height <= 100);
+  await expandOffline();
+  await page.getByRole('button', { name: 'Comprobar descarga', exact: true }).click();
+  await page.locator('#offline-download').waitFor({ state: 'visible' });
+  await page.waitForFunction(() => !document.getElementById('offline-download').disabled);
+  assert.match(await page.locator('#offline-check').innerText(), /Integridad verificada: (\d+)\/\1 archivos/);
+  await page.locator('#offline-toggle').click();
+  assert.equal(await page.locator('#offline-details').isVisible(), false);
+  await page.locator('#offline-dismiss').click();
+  assert.equal(await page.locator('#offline-panel').isVisible(), false);
+  await page.reload();
+  await page.getByText('Disponible sin conexión', { exact: true }).waitFor();
+  assert.equal(await page.locator('#offline-panel').isVisible(), true);
+  assert.equal(await page.locator('#offline-toggle').getAttribute('aria-expanded'), 'false');
   if (process.env.M3_QA_UPDATE_ONLY || process.env.M3_QA_CLOSE_BEFORE_UPDATE) {
     nextRelease = true;
     await page.evaluate(async () => { const reg = await navigator.serviceWorker.getRegistration(); await reg.update(); });
@@ -83,12 +126,16 @@ try {
       await page.getByText('Disponible sin conexión · actualización pendiente', { exact: true }).waitFor();
       await context.setOffline(false);
     }
+    await expandOffline();
     await page.getByRole('button', { name: 'Actualizar descarga', exact: true }).click();
     await page.getByText('Disponible sin conexión', { exact: true }).waitFor({ timeout: 25000 });
     console.log(process.env.M3_QA_CLOSE_BEFORE_UPDATE ? 'QA cerrar con actualización pendiente, reabrir offline y actualizar después: OK' : 'QA actualización rápida: OK');
     await browser.close(); server.closeAllConnections(); server.close(); process.exit(0);
   }
   assert.equal(await page.evaluate(() => document.documentElement.scrollWidth > innerWidth), false);
+  await page.setViewportSize({ width: 320, height: 844 });
+  assert.equal(await page.evaluate(() => document.documentElement.scrollWidth > innerWidth), false);
+  await page.setViewportSize({ width: 390, height: 844 });
   await mkdir(path.join(root, 'tmp/offline-qa'), { recursive: true });
   await page.screenshot({ path: path.join(root, 'tmp/offline-qa/portada-movil.png'), fullPage: false });
   await context.setOffline(true);
@@ -161,6 +208,7 @@ try {
   assert.equal(await page.locator('[data-screen="quiz"]').isVisible(), true);
   await page.locator('[data-start-history-test]').click();
   await page.locator('#pause-session').click();
+  await expandOffline();
   await page.getByRole('button', { name: 'Actualizar descarga', exact: true }).waitFor();
   await page.getByRole('button', { name: 'Actualizar descarga', exact: true }).click();
   await page.waitForFunction(async () => { const reg = await navigator.serviceWorker.getRegistration(); return !reg.waiting; });
@@ -173,7 +221,7 @@ try {
   await page.locator('#resume-session').click();
   assert.equal(await page.locator('[data-screen="quiz"]').isVisible(), true);
   assert.deepEqual(errors, []);
-  console.log(JSON.stringify({ ok: true, checked: ['portada móvil sin desbordamiento', 'descarga completa', 'cerrar y reabrir sin red', 'leer legislación offline', 'tres tests y reintentos distintos', 'continuar test offline tras cerrar', 'aplazar sin aprobar y desbloquear siguiente', 'sincronizar sin perder avances', 'actualizar desde portada sin interrumpir el test ni perderlo', 'reabrir offline la actualización'], answersPreserved: remote.answered }));
+  console.log(JSON.stringify({ ok: true, checked: ['panel contraído de menos de 100px', 'desplegar y comprobar integridad', 'ocultar hasta recargar sin borrar descarga', 'portada móvil sin desbordamiento a 320 y 390px', 'descarga completa', 'cerrar y reabrir sin red', 'leer legislación offline', 'tres tests y reintentos distintos', 'continuar test offline tras cerrar', 'aplazar sin aprobar y desbloquear siguiente', 'sincronizar sin perder avances', 'actualizar desde portada sin interrumpir el test ni perderlo', 'reabrir offline la actualización'], answersPreserved: remote.answered }));
 } catch (error) {
   console.error(await page?.evaluate(async () => {
     const response = await fetch('styles/app.css', { cache: 'no-store' });

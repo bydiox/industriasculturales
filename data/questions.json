@@ -86842,5 +86842,2300 @@
       "reviewer": "codex",
       "note": "Pregunta definicional de nivel M3, con cuatro distractores homogéneos y fuente local."
     }
+  },
+  {
+    "id": "m3-pci-20261203-01",
+    "topicId": "especifico-11",
+    "prompt": "¿Qué conjunto de elementos forma parte de la definición de patrimonio cultural inmaterial del artículo 2 de la Ley 10/2015?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Usos, representaciones, expresiones, conocimientos y técnicas reconocidos como patrimonio cultural."
+      },
+      {
+        "id": "b",
+        "text": "Edificios, yacimientos, objetos arqueológicos y colecciones reconocidos por su valor histórico."
+      },
+      {
+        "id": "c",
+        "text": "Obras originales, derechos de explotación y prestaciones protegidas por la propiedad intelectual."
+      },
+      {
+        "id": "d",
+        "text": "Fondos, documentos, expedientes y registros custodiados por las instituciones de archivo."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "El artículo 2 se refiere a usos, representaciones, expresiones, conocimientos y técnicas que comunidades, grupos y, en algunos casos, individuos reconocen como su patrimonio cultural. No lo define por objetos, derechos de autor o fondos documentales.",
+    "source": {
+      "lawId": "ley-10-2015",
+      "anchorId": "ley-10-2015-a2",
+      "reference": "Ley 10/2015 · artículo 2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-5794#a2"
+    },
+    "origin": {
+      "type": "generated_legislation",
+      "label": "Refuerzo M3 · patrimonio inmaterial y propiedad intelectual",
+      "historical": false
+    },
+    "active": true,
+    "optionCount": 4,
+    "createdAt": "2026-12-03",
+    "editorialReview": {
+      "status": "reviewed-for-current-m3-bank",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "codex",
+      "note": "Pregunta original de entrenamiento. Fuente legal y ancla comprobadas. No es una pregunta oficial."
+    }
+  },
+  {
+    "id": "m3-pci-20261203-02",
+    "topicId": "especifico-11",
+    "prompt": "Según la Ley 10/2015, ¿quiénes reconocen las manifestaciones inmateriales como parte integrante de su patrimonio cultural?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Los museos estatales y las comisiones que adquieren sus colecciones."
+      },
+      {
+        "id": "b",
+        "text": "Las comunidades, los grupos y, en algunos casos, los individuos."
+      },
+      {
+        "id": "c",
+        "text": "Los autores y las entidades que gestionan sus derechos de explotación."
+      },
+      {
+        "id": "d",
+        "text": "Los órganos de la UNESCO mediante la inscripción en su lista mundial."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "La definición legal sitúa el reconocimiento en comunidades, grupos y en algunos casos individuos. No exige una inscripción UNESCO previa ni lo reserva a museos o titulares de derechos de autor.",
+    "source": {
+      "lawId": "ley-10-2015",
+      "anchorId": "ley-10-2015-a2",
+      "reference": "Ley 10/2015 · artículo 2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-5794#a2"
+    },
+    "origin": {
+      "type": "generated_legislation",
+      "label": "Refuerzo M3 · patrimonio inmaterial y propiedad intelectual",
+      "historical": false
+    },
+    "active": true,
+    "optionCount": 4,
+    "createdAt": "2026-12-03",
+    "editorialReview": {
+      "status": "reviewed-for-current-m3-bank",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "codex",
+      "note": "Pregunta original de entrenamiento. Fuente legal y ancla comprobadas. No es una pregunta oficial."
+    }
+  },
+  {
+    "id": "m3-pci-20261203-03",
+    "topicId": "especifico-11",
+    "prompt": "¿Cuál de estas manifestaciones está expresamente incluida en la enumeración de patrimonio cultural inmaterial de la Ley 10/2015?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Los edificios históricos que albergan colecciones permanentes de arte."
+      },
+      {
+        "id": "b",
+        "text": "Los derechos de reproducción de una colección de fotografías originales."
+      },
+      {
+        "id": "c",
+        "text": "Los conocimientos y usos relacionados con la naturaleza y el universo."
+      },
+      {
+        "id": "d",
+        "text": "Los fondos documentales de los órganos de la Administración estatal."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "El artículo 2.d incluye los conocimientos y usos relacionados con la naturaleza y el universo. Los otros supuestos pertenecen a planos materiales, documentales o de propiedad intelectual; no sustituyen esa categoría legal.",
+    "source": {
+      "lawId": "ley-10-2015",
+      "anchorId": "ley-10-2015-a2",
+      "reference": "Ley 10/2015 · artículo 2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-5794#a2"
+    },
+    "origin": {
+      "type": "generated_legislation",
+      "label": "Refuerzo M3 · patrimonio inmaterial y propiedad intelectual",
+      "historical": false
+    },
+    "active": true,
+    "optionCount": 4,
+    "createdAt": "2026-12-03",
+    "editorialReview": {
+      "status": "reviewed-for-current-m3-bank",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "codex",
+      "note": "Pregunta original de entrenamiento. Fuente legal y ancla comprobadas. No es una pregunta oficial."
+    }
+  },
+  {
+    "id": "m3-pci-20261203-04",
+    "topicId": "especifico-11",
+    "prompt": "Una comunidad mantiene una elaboración culinaria transmitida entre generaciones. ¿Qué contempla expresamente la Ley 10/2015?",
+    "options": [
+      {
+        "id": "a",
+        "text": "La receta únicamente cuando haya sido registrada como patente."
+      },
+      {
+        "id": "b",
+        "text": "El establecimiento hostelero como categoría de bien inmaterial."
+      },
+      {
+        "id": "c",
+        "text": "La comercialización de alimentos como criterio suficiente de protección."
+      },
+      {
+        "id": "d",
+        "text": "La gastronomía, las elaboraciones culinarias y la alimentación."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "El artículo 2.f incluye gastronomía, elaboraciones culinarias y alimentación. No exige patente ni identifica la práctica cultural con el inmueble del restaurante o con la mera actividad comercial.",
+    "source": {
+      "lawId": "ley-10-2015",
+      "anchorId": "ley-10-2015-a2",
+      "reference": "Ley 10/2015 · artículo 2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-5794#a2"
+    },
+    "origin": {
+      "type": "generated_legislation",
+      "label": "Refuerzo M3 · patrimonio inmaterial y propiedad intelectual",
+      "historical": false
+    },
+    "active": true,
+    "optionCount": 4,
+    "createdAt": "2026-12-03",
+    "editorialReview": {
+      "status": "reviewed-for-current-m3-bank",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "codex",
+      "note": "Pregunta original de entrenamiento. Fuente legal y ancla comprobadas. No es una pregunta oficial."
+    }
+  },
+  {
+    "id": "m3-pci-20261203-05",
+    "topicId": "especifico-11",
+    "prompt": "¿Qué tratamiento da el artículo 2 de la Ley 10/2015 a la toponimia tradicional?",
+    "options": [
+      {
+        "id": "a",
+        "text": "La incluye en las tradiciones y expresiones orales como instrumento de denominación geográfica."
+      },
+      {
+        "id": "b",
+        "text": "La limita a los nombres comerciales inscritos en el Registro Mercantil."
+      },
+      {
+        "id": "c",
+        "text": "La incorpora únicamente al régimen de protección de bienes inmuebles."
+      },
+      {
+        "id": "d",
+        "text": "La excluye de las expresiones orales por carecer de autor identificado."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "La letra a menciona expresamente la toponimia tradicional para concretar la denominación geográfica de los territorios. No requiere autor identificado ni se confunde con un nombre comercial.",
+    "source": {
+      "lawId": "ley-10-2015",
+      "anchorId": "ley-10-2015-a2",
+      "reference": "Ley 10/2015 · artículo 2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-5794#a2"
+    },
+    "origin": {
+      "type": "generated_legislation",
+      "label": "Refuerzo M3 · patrimonio inmaterial y propiedad intelectual",
+      "historical": false
+    },
+    "active": true,
+    "optionCount": 4,
+    "createdAt": "2026-12-03",
+    "editorialReview": {
+      "status": "reviewed-for-current-m3-bank",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "codex",
+      "note": "Pregunta original de entrenamiento. Fuente legal y ancla comprobadas. No es una pregunta oficial."
+    }
+  },
+  {
+    "id": "m3-pci-20261203-06",
+    "topicId": "especifico-11",
+    "prompt": "Un proyecto documenta cantos y danzas tradicionales y su transmisión comunitaria. ¿Cómo encaja en el artículo 2 de la Ley 10/2015?",
+    "options": [
+      {
+        "id": "a",
+        "text": "En las colecciones museográficas, por el solo hecho de realizar grabaciones."
+      },
+      {
+        "id": "b",
+        "text": "En las manifestaciones sonoras, música y danza tradicional, expresamente enumeradas."
+      },
+      {
+        "id": "c",
+        "text": "En la propiedad industrial, por tratarse de una técnica transmitida socialmente."
+      },
+      {
+        "id": "d",
+        "text": "En las obras de autor, excluyendo por ello su dimensión de patrimonio inmaterial."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "La letra i incluye manifestaciones sonoras, música y danza tradicional; la letra b incluye las artes del espectáculo. La grabación es un soporte documental: no transforma la práctica viva en una colección ni elimina posibles derechos concurrentes.",
+    "source": {
+      "lawId": "ley-10-2015",
+      "anchorId": "ley-10-2015-a2",
+      "reference": "Ley 10/2015 · artículo 2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-5794#a2"
+    },
+    "origin": {
+      "type": "generated_legislation",
+      "label": "Refuerzo M3 · patrimonio inmaterial y propiedad intelectual",
+      "historical": false
+    },
+    "active": true,
+    "optionCount": 4,
+    "createdAt": "2026-12-03",
+    "editorialReview": {
+      "status": "reviewed-for-current-m3-bank",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "codex",
+      "note": "Pregunta original de entrenamiento. Fuente legal y ancla comprobadas. No es una pregunta oficial."
+    }
+  },
+  {
+    "id": "m3-pci-20261203-07",
+    "topicId": "especifico-11",
+    "prompt": "Una comunidad modifica con el tiempo una celebración tradicional. ¿Qué principio de salvaguardia resulta relevante?",
+    "options": [
+      {
+        "id": "a",
+        "text": "La fijación de una versión histórica que impida posteriores cambios comunitarios."
+      },
+      {
+        "id": "b",
+        "text": "La sustitución de la práctica por su documentación audiovisual en un archivo."
+      },
+      {
+        "id": "c",
+        "text": "El dinamismo propio de un patrimonio vivo, recreado y practicado en el presente."
+      },
+      {
+        "id": "d",
+        "text": "La atribución de la recreación de la práctica a los equipos técnicos del museo."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "El artículo 3.g reconoce el dinamismo del patrimonio vivo y en cambio continuo. Salvaguardar no es congelar una versión ni sustituir a sus portadores por una grabación o una institución.",
+    "source": {
+      "lawId": "ley-10-2015",
+      "anchorId": "ley-10-2015-a3",
+      "reference": "Ley 10/2015 · artículo 3",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-5794#a3"
+    },
+    "origin": {
+      "type": "generated_legislation",
+      "label": "Refuerzo M3 · patrimonio inmaterial y propiedad intelectual",
+      "historical": false
+    },
+    "active": true,
+    "optionCount": 4,
+    "createdAt": "2026-12-03",
+    "editorialReview": {
+      "status": "reviewed-for-current-m3-bank",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "codex",
+      "note": "Pregunta original de entrenamiento. Fuente legal y ancla comprobadas. No es una pregunta oficial."
+    }
+  },
+  {
+    "id": "m3-pci-20261203-08",
+    "topicId": "especifico-11",
+    "prompt": "Una organización invoca la tradición para mantener una actuación discriminatoria por razón de género. Según la Ley 10/2015:",
+    "options": [
+      {
+        "id": "a",
+        "text": "La inscripción patrimonial permite mantener la práctica sin aplicar ese principio."
+      },
+      {
+        "id": "b",
+        "text": "La costumbre prevalece mientras la comunidad portadora no acuerde modificarla."
+      },
+      {
+        "id": "c",
+        "text": "La discriminación queda legitimada si la manifestación tiene interés turístico."
+      },
+      {
+        "id": "d",
+        "text": "El carácter tradicional no ampara vulneraciones del principio de igualdad de género."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "El artículo 3.b exige igualdad y no discriminación y niega expresamente que la tradición ampare acciones contrarias a la igualdad de género. Ni una declaración ni el turismo dispensan de esa regla.",
+    "source": {
+      "lawId": "ley-10-2015",
+      "anchorId": "ley-10-2015-a3",
+      "reference": "Ley 10/2015 · artículo 3",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-5794#a3"
+    },
+    "origin": {
+      "type": "generated_legislation",
+      "label": "Refuerzo M3 · patrimonio inmaterial y propiedad intelectual",
+      "historical": false
+    },
+    "active": true,
+    "optionCount": 4,
+    "createdAt": "2026-12-03",
+    "editorialReview": {
+      "status": "reviewed-for-current-m3-bank",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "codex",
+      "note": "Pregunta original de entrenamiento. Fuente legal y ancla comprobadas. No es una pregunta oficial."
+    }
+  },
+  {
+    "id": "m3-pci-20261203-09",
+    "topicId": "especifico-11",
+    "prompt": "Una danza requiere una plaza y determinados instrumentos tradicionales. ¿Qué actuación responde al artículo 4 de la Ley 10/2015?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Velar por los espacios y soportes materiales asociados, permitiendo su mantenimiento, evolución y uso."
+      },
+      {
+        "id": "b",
+        "text": "Separar los instrumentos de la práctica para que dejen de utilizarse en las celebraciones."
+      },
+      {
+        "id": "c",
+        "text": "Considerar la plaza y los instrumentos ajenos a la salvaguardia por ser bienes materiales."
+      },
+      {
+        "id": "d",
+        "text": "Sustituir la práctica por una exposición permanente de los instrumentos y sus fotografías."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "El artículo 4 conecta la protección de lugares, espacios, itinerarios y soportes con la continuidad del bien inmaterial. La protección debe permitir su mantenimiento, evolución y uso habitual, sin prescindir de la normativa patrimonial aplicable.",
+    "source": {
+      "lawId": "ley-10-2015",
+      "anchorId": "ley-10-2015-a4",
+      "reference": "Ley 10/2015 · artículo 4",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-5794#a4"
+    },
+    "origin": {
+      "type": "generated_legislation",
+      "label": "Refuerzo M3 · patrimonio inmaterial y propiedad intelectual",
+      "historical": false
+    },
+    "active": true,
+    "optionCount": 4,
+    "createdAt": "2026-12-03",
+    "editorialReview": {
+      "status": "reviewed-for-current-m3-bank",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "codex",
+      "note": "Pregunta original de entrenamiento. Fuente legal y ancla comprobadas. No es una pregunta oficial."
+    }
+  },
+  {
+    "id": "m3-pci-20261203-10",
+    "topicId": "especifico-11",
+    "prompt": "¿Cuándo circunscribe la Ley 10/2015 la defensa frente a la exportación de un soporte material asociado a un bien inmaterial?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Cuando el soporte pueda ser reproducido mediante fotografías o grabaciones digitales."
+      },
+      {
+        "id": "b",
+        "text": "Cuando su salida impida o desnaturalice la práctica cultural o sus valores para la comunidad de origen."
+      },
+      {
+        "id": "c",
+        "text": "Cuando el destino se encuentre fuera de la comunidad autónoma que lo conserva."
+      },
+      {
+        "id": "d",
+        "text": "Cuando el objeto tenga un propietario privado y no pertenezca a una institución pública."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "El artículo 5.3 atiende a si la salida al exterior del soporte impide o desnaturaliza la práctica o sus valores comunitarios. No basta la posibilidad de digitalizarlo, su propiedad privada o el cambio de comunidad autónoma.",
+    "source": {
+      "lawId": "ley-10-2015",
+      "anchorId": "ley-10-2015-a5",
+      "reference": "Ley 10/2015 · artículo 5",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-5794#a5"
+    },
+    "origin": {
+      "type": "generated_legislation",
+      "label": "Refuerzo M3 · patrimonio inmaterial y propiedad intelectual",
+      "historical": false
+    },
+    "active": true,
+    "optionCount": 4,
+    "createdAt": "2026-12-03",
+    "editorialReview": {
+      "status": "reviewed-for-current-m3-bank",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "codex",
+      "note": "Pregunta original de entrenamiento. Fuente legal y ancla comprobadas. No es una pregunta oficial."
+    }
+  },
+  {
+    "id": "m3-pci-20261203-11",
+    "topicId": "especifico-11",
+    "prompt": "Quedan pocos artesanos que conocen una técnica tradicional. ¿Qué medida encaja especialmente en el artículo 6 de la Ley 10/2015?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Limitar el conocimiento de la técnica a los técnicos que elaboran su documentación."
+      },
+      {
+        "id": "b",
+        "text": "Reemplazar la enseñanza de la técnica por la venta de reproducciones industriales."
+      },
+      {
+        "id": "c",
+        "text": "Apoyar iniciativas para transmitir a nuevas generaciones conocimientos, oficios y técnicas en peligro."
+      },
+      {
+        "id": "d",
+        "text": "Suspender su práctica mientras no sea declarada patrimonio de la humanidad."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "El artículo 6.2 contempla transmisión a nuevas generaciones y apoyo coordinado a iniciativas públicas y privadas. Documentar ayuda, pero no sustituye la continuidad del oficio; no hace falta esperar una declaración UNESCO.",
+    "source": {
+      "lawId": "ley-10-2015",
+      "anchorId": "ley-10-2015-a6",
+      "reference": "Ley 10/2015 · artículo 6",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-5794#a6"
+    },
+    "origin": {
+      "type": "generated_legislation",
+      "label": "Refuerzo M3 · patrimonio inmaterial y propiedad intelectual",
+      "historical": false
+    },
+    "active": true,
+    "optionCount": 4,
+    "createdAt": "2026-12-03",
+    "editorialReview": {
+      "status": "reviewed-for-current-m3-bank",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "codex",
+      "note": "Pregunta original de entrenamiento. Fuente legal y ancla comprobadas. No es una pregunta oficial."
+    }
+  },
+  {
+    "id": "m3-pci-20261203-12",
+    "topicId": "especifico-11",
+    "prompt": "¿Qué prevé la Ley 10/2015 respecto a educación y patrimonio cultural inmaterial?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Reservar su estudio a titulaciones universitarias de conservación y restauración."
+      },
+      {
+        "id": "b",
+        "text": "Condicionar la enseñanza escolar a una previa inscripción en una lista UNESCO."
+      },
+      {
+        "id": "c",
+        "text": "Sustituir la transmisión comunitaria por una formación impartida exclusivamente por museos."
+      },
+      {
+        "id": "d",
+        "text": "Procurar su conocimiento y respeto en las enseñanzas y en la formación permanente del profesorado."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "El artículo 7.1 se dirige a administraciones educativas y universidades e incluye enseñanzas y formación permanente del profesorado. No elimina la transmisión comunitaria ni exige inscripción internacional.",
+    "source": {
+      "lawId": "ley-10-2015",
+      "anchorId": "ley-10-2015-a7",
+      "reference": "Ley 10/2015 · artículo 7",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-5794#a7"
+    },
+    "origin": {
+      "type": "generated_legislation",
+      "label": "Refuerzo M3 · patrimonio inmaterial y propiedad intelectual",
+      "historical": false
+    },
+    "active": true,
+    "optionCount": 4,
+    "createdAt": "2026-12-03",
+    "editorialReview": {
+      "status": "reviewed-for-current-m3-bank",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "codex",
+      "note": "Pregunta original de entrenamiento. Fuente legal y ancla comprobadas. No es una pregunta oficial."
+    }
+  },
+  {
+    "id": "m3-pci-20261203-13",
+    "topicId": "especifico-11",
+    "prompt": "Un centro propone difundir íntegramente una manifestación patrimonial sin revisar derechos de terceros. ¿Qué exige el artículo 9 de la Ley 10/2015?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Compatibilizar el acceso público con la esencia del bien, los derechos de terceros y los usos consuetudinarios."
+      },
+      {
+        "id": "b",
+        "text": "Dar prioridad al acceso público sobre cualquier derecho que recaiga en grabaciones o actuaciones."
+      },
+      {
+        "id": "c",
+        "text": "Permitir la difusión únicamente cuando el centro sea titular de todos los soportes materiales."
+      },
+      {
+        "id": "d",
+        "text": "Sustituir el acceso público por la consulta reservada a investigadores acreditados."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "El acceso a las manifestaciones no puede vulnerar su esencia y características ni los derechos de terceros, y respeta sus usos consuetudinarios. Patrimonio inmaterial no significa disponibilidad jurídica ilimitada de obras, actuaciones o grabaciones.",
+    "source": {
+      "lawId": "ley-10-2015",
+      "anchorId": "ley-10-2015-a9",
+      "reference": "Ley 10/2015 · artículo 9",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-5794#a9"
+    },
+    "origin": {
+      "type": "generated_legislation",
+      "label": "Refuerzo M3 · patrimonio inmaterial y propiedad intelectual",
+      "historical": false
+    },
+    "active": true,
+    "optionCount": 4,
+    "createdAt": "2026-12-03",
+    "editorialReview": {
+      "status": "reviewed-for-current-m3-bank",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "codex",
+      "note": "Pregunta original de entrenamiento. Fuente legal y ancla comprobadas. No es una pregunta oficial."
+    }
+  },
+  {
+    "id": "m3-pci-20261203-14",
+    "topicId": "especifico-11",
+    "prompt": "¿Mediante qué instrumento puede otorgarse la protección estatal como Manifestación Representativa del Patrimonio Cultural Inmaterial?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Mediante acuerdo del museo que documenta la manifestación."
+      },
+      {
+        "id": "b",
+        "text": "Mediante real decreto, cuando concurren los presupuestos legales."
+      },
+      {
+        "id": "c",
+        "text": "Mediante inscripción directa acordada por la comunidad portadora."
+      },
+      {
+        "id": "d",
+        "text": "Mediante autorización de una entidad de gestión de derechos."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "El artículo 12.2 establece la declaración por real decreto para los bienes que reúnen las circunstancias del apartado 1. La comunidad participa, pero no sustituye el procedimiento estatal; las entidades de derechos no declaran patrimonio.",
+    "source": {
+      "lawId": "ley-10-2015",
+      "anchorId": "ley-10-2015-a12",
+      "reference": "Ley 10/2015 · artículo 12",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-5794#a12"
+    },
+    "origin": {
+      "type": "generated_legislation",
+      "label": "Refuerzo M3 · patrimonio inmaterial y propiedad intelectual",
+      "historical": false
+    },
+    "active": true,
+    "optionCount": 4,
+    "createdAt": "2026-12-03",
+    "editorialReview": {
+      "status": "reviewed-for-current-m3-bank",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "codex",
+      "note": "Pregunta original de entrenamiento. Fuente legal y ancla comprobadas. No es una pregunta oficial."
+    }
+  },
+  {
+    "id": "m3-pci-20261203-15",
+    "topicId": "especifico-11",
+    "prompt": "En el procedimiento estatal de declaración de Manifestación Representativa, ¿cuál es el plazo máximo para resolver y notificar y qué efecto tiene el silencio?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Seis meses y efecto estimatorio."
+      },
+      {
+        "id": "b",
+        "text": "Doce meses y efecto estimatorio."
+      },
+      {
+        "id": "c",
+        "text": "Doce meses y efecto desestimatorio."
+      },
+      {
+        "id": "d",
+        "text": "Seis meses y efecto desestimatorio."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "El artículo 12.4.e fija doce meses y silencio desestimatorio. Hay que separar el plazo de este procedimiento de la vigencia del Plan Nacional, que se regula en otro artículo.",
+    "source": {
+      "lawId": "ley-10-2015",
+      "anchorId": "ley-10-2015-a12",
+      "reference": "Ley 10/2015 · artículo 12",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-5794#a12"
+    },
+    "origin": {
+      "type": "generated_legislation",
+      "label": "Refuerzo M3 · patrimonio inmaterial y propiedad intelectual",
+      "historical": false
+    },
+    "active": true,
+    "optionCount": 4,
+    "createdAt": "2026-12-03",
+    "editorialReview": {
+      "status": "reviewed-for-current-m3-bank",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "codex",
+      "note": "Pregunta original de entrenamiento. Fuente legal y ancla comprobadas. No es una pregunta oficial."
+    }
+  },
+  {
+    "id": "m3-pci-20261203-16",
+    "topicId": "especifico-11",
+    "prompt": "Según el artículo 13.4 de la Ley 10/2015, ¿qué vigencia y revisión prevé la ley para el Plan Nacional de Salvaguardia?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Cinco años de vigencia y revisión transcurridos los dos primeros."
+      },
+      {
+        "id": "b",
+        "text": "Diez años de vigencia y revisión transcurridos los dos primeros."
+      },
+      {
+        "id": "c",
+        "text": "Cinco años de vigencia y revisión al finalizar ese periodo."
+      },
+      {
+        "id": "d",
+        "text": "Diez años de vigencia y revisión transcurridos los cinco primeros."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "La regla legal es diez años, con revisión a los cinco. No debe confundirse esa previsión con la fecha de aprobación de un plan concreto ni con el régimen transitorio de la ley.",
+    "source": {
+      "lawId": "ley-10-2015",
+      "anchorId": "ley-10-2015-a13",
+      "reference": "Ley 10/2015 · artículo 13",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-5794#a13"
+    },
+    "origin": {
+      "type": "generated_legislation",
+      "label": "Refuerzo M3 · patrimonio inmaterial y propiedad intelectual",
+      "historical": false
+    },
+    "active": true,
+    "optionCount": 4,
+    "createdAt": "2026-12-03",
+    "editorialReview": {
+      "status": "reviewed-for-current-m3-bank",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "codex",
+      "note": "Pregunta original de entrenamiento. Fuente legal y ancla comprobadas. No es una pregunta oficial."
+    }
+  },
+  {
+    "id": "m3-pci-20261203-17",
+    "topicId": "especifico-11",
+    "prompt": "¿Qué función atribuye la Ley 10/2015 al Inventario General de Patrimonio Cultural Inmaterial?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Proporcionar información actualizada e identificar y documentar las manifestaciones que comprende."
+      },
+      {
+        "id": "b",
+        "text": "Recaudar las remuneraciones por la comunicación pública de las manifestaciones inventariadas."
+      },
+      {
+        "id": "c",
+        "text": "Sustituir los inventarios autonómicos por un registro de bienes muebles de titularidad estatal."
+      },
+      {
+        "id": "d",
+        "text": "Determinar la titularidad de los derechos de autor sobre las tradiciones que se inscriben."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "El artículo 14 configura un instrumento de información, identificación y documentación, alimentado con información estatal y autonómica. No es un registro de propiedad intelectual ni un sistema de recaudación de derechos.",
+    "source": {
+      "lawId": "ley-10-2015",
+      "anchorId": "ley-10-2015-a14",
+      "reference": "Ley 10/2015 · artículo 14",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-5794#a14"
+    },
+    "origin": {
+      "type": "generated_legislation",
+      "label": "Refuerzo M3 · patrimonio inmaterial y propiedad intelectual",
+      "historical": false
+    },
+    "active": true,
+    "optionCount": 4,
+    "createdAt": "2026-12-03",
+    "editorialReview": {
+      "status": "reviewed-for-current-m3-bank",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "codex",
+      "note": "Pregunta original de entrenamiento. Fuente legal y ancla comprobadas. No es una pregunta oficial."
+    }
+  },
+  {
+    "id": "m3-pci-20261203-18",
+    "topicId": "especifico-11",
+    "prompt": "Según la Ley 10/2015, ¿a quién corresponde elevar a la UNESCO las propuestas de inclusión de bienes culturales inmateriales españoles?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A la comunidad portadora por delegación de su ayuntamiento."
+      },
+      {
+        "id": "b",
+        "text": "A la Administración General del Estado."
+      },
+      {
+        "id": "c",
+        "text": "Al museo que custodie los soportes materiales asociados."
+      },
+      {
+        "id": "d",
+        "text": "A la entidad de gestión que represente a sus intérpretes."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "El artículo 11.4 atribuye a la Administración General del Estado la elevación de propuestas a la UNESCO. Eso no elimina las competencias autonómicas ni la participación de las comunidades portadoras.",
+    "source": {
+      "lawId": "ley-10-2015",
+      "anchorId": "ley-10-2015-a11",
+      "reference": "Ley 10/2015 · artículo 11",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-5794#a11"
+    },
+    "origin": {
+      "type": "generated_legislation",
+      "label": "Refuerzo M3 · patrimonio inmaterial y propiedad intelectual",
+      "historical": false
+    },
+    "active": true,
+    "optionCount": 4,
+    "createdAt": "2026-12-03",
+    "editorialReview": {
+      "status": "reviewed-for-current-m3-bank",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "codex",
+      "note": "Pregunta original de entrenamiento. Fuente legal y ancla comprobadas. No es una pregunta oficial."
+    }
+  },
+  {
+    "id": "m3-pi-20261203-01",
+    "topicId": "especifico-28",
+    "prompt": "Una escritora termina una obra original y todavía no la ha inscrito en ningún registro. Según el TRLPI, la propiedad intelectual nace:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Por el solo hecho de su creación."
+      },
+      {
+        "id": "b",
+        "text": "Con su primera inscripción registral."
+      },
+      {
+        "id": "c",
+        "text": "Con la publicación de la primera edición."
+      },
+      {
+        "id": "d",
+        "text": "Con la firma de un contrato de explotación."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "El artículo 1 sitúa el nacimiento del derecho en la creación. Registro, publicación y contrato pueden cumplir otras funciones, pero no son requisitos constitutivos generales del derecho de autor.",
+    "source": {
+      "lawId": "rdleg-1-1996",
+      "anchorId": "rdleg-1-1996-a1",
+      "reference": "Texto refundido de la Ley de Propiedad Intelectual · artículo 1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-8930#a1"
+    },
+    "origin": {
+      "type": "generated_legislation",
+      "label": "Refuerzo M3 · patrimonio inmaterial y propiedad intelectual",
+      "historical": false
+    },
+    "active": true,
+    "optionCount": 4,
+    "createdAt": "2026-12-03",
+    "editorialReview": {
+      "status": "reviewed-for-current-m3-bank",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "codex",
+      "note": "Pregunta original de entrenamiento. Fuente legal y ancla comprobadas. No es una pregunta oficial."
+    }
+  },
+  {
+    "id": "m3-pi-20261203-02",
+    "topicId": "especifico-28",
+    "prompt": "¿A quién considera autor el artículo 5 del TRLPI?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A la entidad que financia la creación de la obra y asume sus costes."
+      },
+      {
+        "id": "b",
+        "text": "A la persona natural que crea una obra literaria, artística o científica."
+      },
+      {
+        "id": "c",
+        "text": "A la persona jurídica que inscribe la obra para su primera publicación."
+      },
+      {
+        "id": "d",
+        "text": "A la entidad de gestión que autoriza las utilizaciones del repertorio."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Autor es la persona natural creadora. La ley permite beneficiar a personas jurídicas en casos expresamente previstos, pero financiar, inscribir o gestionar una obra no convierte por sí solo en su autor.",
+    "source": {
+      "lawId": "rdleg-1-1996",
+      "anchorId": "rdleg-1-1996-a5",
+      "reference": "Texto refundido de la Ley de Propiedad Intelectual · artículo 5",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-8930#a5"
+    },
+    "origin": {
+      "type": "generated_legislation",
+      "label": "Refuerzo M3 · patrimonio inmaterial y propiedad intelectual",
+      "historical": false
+    },
+    "active": true,
+    "optionCount": 4,
+    "createdAt": "2026-12-03",
+    "editorialReview": {
+      "status": "reviewed-for-current-m3-bank",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "codex",
+      "note": "Pregunta original de entrenamiento. Fuente legal y ancla comprobadas. No es una pregunta oficial."
+    }
+  },
+  {
+    "id": "m3-pi-20261203-03",
+    "topicId": "especifico-28",
+    "prompt": "¿Qué requisito caracteriza a las creaciones protegidas por el artículo 10 del TRLPI?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Estar publicadas comercialmente y depositadas en una biblioteca pública."
+      },
+      {
+        "id": "b",
+        "text": "Tener una finalidad artística profesional y generar ingresos a su creador."
+      },
+      {
+        "id": "c",
+        "text": "Ser originales y estar expresadas por algún medio o soporte, tangible o intangible."
+      },
+      {
+        "id": "d",
+        "text": "Haber recibido una declaración administrativa de interés cultural."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "El artículo 10 protege creaciones originales expresadas por cualquier medio o soporte. No exige comercialización, ingresos, profesionalidad o declaración de interés cultural. Una idea no expresada no equivale por sí sola a una obra.",
+    "source": {
+      "lawId": "rdleg-1-1996",
+      "anchorId": "rdleg-1-1996-a10",
+      "reference": "Texto refundido de la Ley de Propiedad Intelectual · artículo 10",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-8930#a10"
+    },
+    "origin": {
+      "type": "generated_legislation",
+      "label": "Refuerzo M3 · patrimonio inmaterial y propiedad intelectual",
+      "historical": false
+    },
+    "active": true,
+    "optionCount": 4,
+    "createdAt": "2026-12-03",
+    "editorialReview": {
+      "status": "reviewed-for-current-m3-bank",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "codex",
+      "note": "Pregunta original de entrenamiento. Fuente legal y ancla comprobadas. No es una pregunta oficial."
+    }
+  },
+  {
+    "id": "m3-pi-20261203-04",
+    "topicId": "especifico-28",
+    "prompt": "¿Cuál de estos textos queda excluido de la propiedad intelectual por el artículo 13 del TRLPI?",
+    "options": [
+      {
+        "id": "a",
+        "text": "La introducción original de una monografía dedicada a esa disposición."
+      },
+      {
+        "id": "b",
+        "text": "El comentario doctrinal publicado sobre la interpretación de esa disposición."
+      },
+      {
+        "id": "c",
+        "text": "La ilustración original que acompaña una edición divulgativa de esa disposición."
+      },
+      {
+        "id": "d",
+        "text": "El texto de una disposición legal y su traducción oficial."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "La exclusión afecta, entre otros textos, a disposiciones legales o reglamentarias y sus traducciones oficiales. No se extiende automáticamente a comentarios, introducciones o ilustraciones originales de terceros.",
+    "source": {
+      "lawId": "rdleg-1-1996",
+      "anchorId": "rdleg-1-1996-a13",
+      "reference": "Texto refundido de la Ley de Propiedad Intelectual · artículo 13",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-8930#a13"
+    },
+    "origin": {
+      "type": "generated_legislation",
+      "label": "Refuerzo M3 · patrimonio inmaterial y propiedad intelectual",
+      "historical": false
+    },
+    "active": true,
+    "optionCount": 4,
+    "createdAt": "2026-12-03",
+    "editorialReview": {
+      "status": "reviewed-for-current-m3-bank",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "codex",
+      "note": "Pregunta original de entrenamiento. Fuente legal y ancla comprobadas. No es una pregunta oficial."
+    }
+  },
+  {
+    "id": "m3-pi-20261203-05",
+    "topicId": "especifico-28",
+    "prompt": "Dos dramaturgas crean una obra como resultado unitario de su colaboración. Según el TRLPI, los derechos sobre esa obra corresponden:",
+    "options": [
+      {
+        "id": "a",
+        "text": "A todas las coautoras, en la proporción que determinen."
+      },
+      {
+        "id": "b",
+        "text": "A la que haya escrito la parte de mayor extensión."
+      },
+      {
+        "id": "c",
+        "text": "A la institución que contrate la primera representación."
+      },
+      {
+        "id": "d",
+        "text": "A la que solicite antes la inscripción de la obra."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "El artículo 7 atribuye los derechos a los coautores. Para divulgar y modificar se requiere el consentimiento de todos, sin perjuicio de las reglas legales ante desacuerdos. La extensión o la primera inscripción no deciden la titularidad.",
+    "source": {
+      "lawId": "rdleg-1-1996",
+      "anchorId": "rdleg-1-1996-a7",
+      "reference": "Texto refundido de la Ley de Propiedad Intelectual · artículo 7",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-8930#a7"
+    },
+    "origin": {
+      "type": "generated_legislation",
+      "label": "Refuerzo M3 · patrimonio inmaterial y propiedad intelectual",
+      "historical": false
+    },
+    "active": true,
+    "optionCount": 4,
+    "createdAt": "2026-12-03",
+    "editorialReview": {
+      "status": "reviewed-for-current-m3-bank",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "codex",
+      "note": "Pregunta original de entrenamiento. Fuente legal y ancla comprobadas. No es una pregunta oficial."
+    }
+  },
+  {
+    "id": "m3-pi-20261203-06",
+    "topicId": "especifico-28",
+    "prompt": "En una obra colectiva que reúne los requisitos del artículo 8 del TRLPI, ¿a quién corresponden los derechos salvo pacto en contrario?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A cada colaborador sobre la totalidad de la obra."
+      },
+      {
+        "id": "b",
+        "text": "A la persona que la edita y divulga bajo su nombre."
+      },
+      {
+        "id": "c",
+        "text": "A la persona que coordina su venta al público."
+      },
+      {
+        "id": "d",
+        "text": "A la institución que conserve su primer ejemplar."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "La regla del artículo 8 corresponde a una obra colectiva: iniciativa y coordinación, edición y divulgación bajo un nombre y aportaciones fundidas en una creación autónoma. No es la misma figura que una obra en colaboración.",
+    "source": {
+      "lawId": "rdleg-1-1996",
+      "anchorId": "rdleg-1-1996-a8",
+      "reference": "Texto refundido de la Ley de Propiedad Intelectual · artículo 8",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-8930#a8"
+    },
+    "origin": {
+      "type": "generated_legislation",
+      "label": "Refuerzo M3 · patrimonio inmaterial y propiedad intelectual",
+      "historical": false
+    },
+    "active": true,
+    "optionCount": 4,
+    "createdAt": "2026-12-03",
+    "editorialReview": {
+      "status": "reviewed-for-current-m3-bank",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "codex",
+      "note": "Pregunta original de entrenamiento. Fuente legal y ancla comprobadas. No es una pregunta oficial."
+    }
+  },
+  {
+    "id": "m3-pi-20261203-07",
+    "topicId": "especifico-28",
+    "prompt": "Un contrato pretende que una autora renuncie a que se reconozca su autoría. ¿Qué naturaleza tiene ese derecho según el TRLPI?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Es un derecho patrimonial cedido con la primera edición."
+      },
+      {
+        "id": "b",
+        "text": "Es una facultad registral extinguida con la publicación."
+      },
+      {
+        "id": "c",
+        "text": "Es un derecho moral irrenunciable e inalienable."
+      },
+      {
+        "id": "d",
+        "text": "Es un derecho de distribución transmisible por contrato."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "El reconocimiento de autoría está en el artículo 14.3 y forma parte de derechos irrenunciables e inalienables. La cesión de explotación no permite convertir la autoría en propiedad del cesionario.",
+    "source": {
+      "lawId": "rdleg-1-1996",
+      "anchorId": "rdleg-1-1996-a14",
+      "reference": "Texto refundido de la Ley de Propiedad Intelectual · artículo 14",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-8930#a14"
+    },
+    "origin": {
+      "type": "generated_legislation",
+      "label": "Refuerzo M3 · patrimonio inmaterial y propiedad intelectual",
+      "historical": false
+    },
+    "active": true,
+    "optionCount": 4,
+    "createdAt": "2026-12-03",
+    "editorialReview": {
+      "status": "reviewed-for-current-m3-bank",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "codex",
+      "note": "Pregunta original de entrenamiento. Fuente legal y ancla comprobadas. No es una pregunta oficial."
+    }
+  },
+  {
+    "id": "m3-pi-20261203-08",
+    "topicId": "especifico-28",
+    "prompt": "Un archivo digitaliza una partitura protegida y guarda una copia en su servidor. ¿Qué modalidad de explotación describe esa fijación?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Distribución."
+      },
+      {
+        "id": "b",
+        "text": "Transformación."
+      },
+      {
+        "id": "c",
+        "text": "Comunicación pública."
+      },
+      {
+        "id": "d",
+        "text": "Reproducción."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "Digitalizar y fijar una copia es reproducción, artículo 18. Si después se ofrece acceso en internet puede existir además comunicación pública; guardar una copia no es por sí mismo transformarla ni distribuir soportes tangibles.",
+    "source": {
+      "lawId": "rdleg-1-1996",
+      "anchorId": "rdleg-1-1996-a18",
+      "reference": "Texto refundido de la Ley de Propiedad Intelectual · artículo 18",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-8930#a18"
+    },
+    "origin": {
+      "type": "generated_legislation",
+      "label": "Refuerzo M3 · patrimonio inmaterial y propiedad intelectual",
+      "historical": false
+    },
+    "active": true,
+    "optionCount": 4,
+    "createdAt": "2026-12-03",
+    "editorialReview": {
+      "status": "reviewed-for-current-m3-bank",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "codex",
+      "note": "Pregunta original de entrenamiento. Fuente legal y ancla comprobadas. No es una pregunta oficial."
+    }
+  },
+  {
+    "id": "m3-pi-20261203-09",
+    "topicId": "especifico-28",
+    "prompt": "Una entidad pone a la venta ejemplares impresos de un catálogo protegido. ¿Qué derecho identifica esa puesta a disposición en soporte tangible?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Distribución."
+      },
+      {
+        "id": "b",
+        "text": "Transformación."
+      },
+      {
+        "id": "c",
+        "text": "Comunicación pública."
+      },
+      {
+        "id": "d",
+        "text": "Derecho moral de integridad."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "El artículo 19 identifica la puesta a disposición del original o copias en soporte tangible mediante venta, alquiler, préstamo u otras formas. El soporte tangible permite distinguirla de ofrecer una obra en línea.",
+    "source": {
+      "lawId": "rdleg-1-1996",
+      "anchorId": "rdleg-1-1996-a19",
+      "reference": "Texto refundido de la Ley de Propiedad Intelectual · artículo 19",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-8930#a19"
+    },
+    "origin": {
+      "type": "generated_legislation",
+      "label": "Refuerzo M3 · patrimonio inmaterial y propiedad intelectual",
+      "historical": false
+    },
+    "active": true,
+    "optionCount": 4,
+    "createdAt": "2026-12-03",
+    "editorialReview": {
+      "status": "reviewed-for-current-m3-bank",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "codex",
+      "note": "Pregunta original de entrenamiento. Fuente legal y ancla comprobadas. No es una pregunta oficial."
+    }
+  },
+  {
+    "id": "m3-pi-20261203-10",
+    "topicId": "especifico-28",
+    "prompt": "Un teatro representa una obra protegida ante público sin entregar ejemplares a los espectadores. ¿Qué acto realiza respecto de la obra?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Distribución de ejemplares."
+      },
+      {
+        "id": "b",
+        "text": "Comunicación pública."
+      },
+      {
+        "id": "c",
+        "text": "Transformación de la obra."
+      },
+      {
+        "id": "d",
+        "text": "Préstamo de una copia."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Las representaciones escénicas son actos de comunicación pública, artículo 20.2.a. No hace falta entregar copias ni cobrar entrada para que un acceso fuera del ámbito estrictamente doméstico pueda ser público.",
+    "source": {
+      "lawId": "rdleg-1-1996",
+      "anchorId": "rdleg-1-1996-a20",
+      "reference": "Texto refundido de la Ley de Propiedad Intelectual · artículo 20",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-8930#a20"
+    },
+    "origin": {
+      "type": "generated_legislation",
+      "label": "Refuerzo M3 · patrimonio inmaterial y propiedad intelectual",
+      "historical": false
+    },
+    "active": true,
+    "optionCount": 4,
+    "createdAt": "2026-12-03",
+    "editorialReview": {
+      "status": "reviewed-for-current-m3-bank",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "codex",
+      "note": "Pregunta original de entrenamiento. Fuente legal y ancla comprobadas. No es una pregunta oficial."
+    }
+  },
+  {
+    "id": "m3-pi-20261203-11",
+    "topicId": "especifico-28",
+    "prompt": "Una compañía adapta una novela protegida para crear una obra teatral diferente. ¿Qué derecho debe considerar especialmente?",
+    "options": [
+      {
+        "id": "a",
+        "text": "El agotamiento del derecho de distribución del ejemplar adquirido."
+      },
+      {
+        "id": "b",
+        "text": "La autorización registral para retirar la novela del comercio."
+      },
+      {
+        "id": "c",
+        "text": "El derecho de transformación de la obra preexistente."
+      },
+      {
+        "id": "d",
+        "text": "El derecho de préstamo de las copias destinadas a los intérpretes."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "La adaptación es transformación, artículo 21. La obra derivada puede generar derechos de su autor, pero no elimina los del autor de la obra preexistente ni su autorización durante el plazo de protección.",
+    "source": {
+      "lawId": "rdleg-1-1996",
+      "anchorId": "rdleg-1-1996-a21",
+      "reference": "Texto refundido de la Ley de Propiedad Intelectual · artículo 21",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-8930#a21"
+    },
+    "origin": {
+      "type": "generated_legislation",
+      "label": "Refuerzo M3 · patrimonio inmaterial y propiedad intelectual",
+      "historical": false
+    },
+    "active": true,
+    "optionCount": 4,
+    "createdAt": "2026-12-03",
+    "editorialReview": {
+      "status": "reviewed-for-current-m3-bank",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "codex",
+      "note": "Pregunta original de entrenamiento. Fuente legal y ancla comprobadas. No es una pregunta oficial."
+    }
+  },
+  {
+    "id": "m3-pi-20261203-12",
+    "topicId": "especifico-28",
+    "prompt": "La autorización obtenida solo cubre la representación de una obra protegida. ¿Permite por sí sola grabarla y ofrecerla a la carta en internet?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Sí; la primera comunicación pública agota los demás derechos de explotación."
+      },
+      {
+        "id": "b",
+        "text": "Sí; la licencia escénica implica la cesión de todas las modalidades digitales."
+      },
+      {
+        "id": "c",
+        "text": "No; porque las obras representadas nunca pueden difundirse por internet."
+      },
+      {
+        "id": "d",
+        "text": "No; deben revisarse separadamente los derechos y modalidades autorizados."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "El artículo 23 declara independientes los derechos de explotación. Representar, fijar una grabación y ofrecerla en línea son usos distintos; hay que comprobar titularidad, licencia y posibles límites en cada uno.",
+    "source": {
+      "lawId": "rdleg-1-1996",
+      "anchorId": "rdleg-1-1996-a23",
+      "reference": "Texto refundido de la Ley de Propiedad Intelectual · artículo 23",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-8930#a23"
+    },
+    "origin": {
+      "type": "generated_legislation",
+      "label": "Refuerzo M3 · patrimonio inmaterial y propiedad intelectual",
+      "historical": false
+    },
+    "active": true,
+    "optionCount": 4,
+    "createdAt": "2026-12-03",
+    "editorialReview": {
+      "status": "reviewed-for-current-m3-bank",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "codex",
+      "note": "Pregunta original de entrenamiento. Fuente legal y ancla comprobadas. No es una pregunta oficial."
+    }
+  },
+  {
+    "id": "m3-pi-20261203-13",
+    "topicId": "especifico-28",
+    "prompt": "Según la regla general del artículo 26 del TRLPI, ¿cuánto duran los derechos de explotación de una obra?",
+    "options": [
+      {
+        "id": "a",
+        "text": "La vida del autor y setenta años después de su muerte o declaración de fallecimiento."
+      },
+      {
+        "id": "b",
+        "text": "Setenta años desde la creación de la obra con independencia de la vida del autor."
+      },
+      {
+        "id": "c",
+        "text": "La vida del autor y cincuenta años después de su primera publicación comercial."
+      },
+      {
+        "id": "d",
+        "text": "Cincuenta años desde la inscripción de la obra en el registro correspondiente."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Es la regla general del artículo 26. Hay reglas especiales y transitorias: no debe aplicarse automáticamente a todos los autores, obras anónimas, obras colectivas o prestaciones del Libro II.",
+    "source": {
+      "lawId": "rdleg-1-1996",
+      "anchorId": "rdleg-1-1996-a26",
+      "reference": "Texto refundido de la Ley de Propiedad Intelectual · artículo 26",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-8930#a26"
+    },
+    "origin": {
+      "type": "generated_legislation",
+      "label": "Refuerzo M3 · patrimonio inmaterial y propiedad intelectual",
+      "historical": false
+    },
+    "active": true,
+    "optionCount": 4,
+    "createdAt": "2026-12-03",
+    "editorialReview": {
+      "status": "reviewed-for-current-m3-bank",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "codex",
+      "note": "Pregunta original de entrenamiento. Fuente legal y ancla comprobadas. No es una pregunta oficial."
+    }
+  },
+  {
+    "id": "m3-pi-20261203-14",
+    "topicId": "especifico-28",
+    "prompt": "¿Desde cuándo se computan los plazos de protección del TRLPI según su artículo 30?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Desde el mismo día en que se produjo el fallecimiento o la divulgación lícita."
+      },
+      {
+        "id": "b",
+        "text": "Desde el 1 de enero del año siguiente al hecho relevante previsto en la ley."
+      },
+      {
+        "id": "c",
+        "text": "Desde el 1 de enero del año en que se produjo el fallecimiento o la divulgación."
+      },
+      {
+        "id": "d",
+        "text": "Desde la primera renovación de la inscripción registral de la obra o prestación."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "El artículo 30 fija el 1 de enero del año siguiente a la muerte, declaración de fallecimiento o divulgación lícita, según proceda. No es la fecha exacta del hecho ni una renovación del registro.",
+    "source": {
+      "lawId": "rdleg-1-1996",
+      "anchorId": "rdleg-1-1996-a30",
+      "reference": "Texto refundido de la Ley de Propiedad Intelectual · artículo 30",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-8930#a30"
+    },
+    "origin": {
+      "type": "generated_legislation",
+      "label": "Refuerzo M3 · patrimonio inmaterial y propiedad intelectual",
+      "historical": false
+    },
+    "active": true,
+    "optionCount": 4,
+    "createdAt": "2026-12-03",
+    "editorialReview": {
+      "status": "reviewed-for-current-m3-bank",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "codex",
+      "note": "Pregunta original de entrenamiento. Fuente legal y ancla comprobadas. No es una pregunta oficial."
+    }
+  },
+  {
+    "id": "m3-pi-20261203-15",
+    "topicId": "especifico-28",
+    "prompt": "Antes de dar por extinguida la explotación de una obra de una autora fallecida antes del 7 de diciembre de 1987, ¿qué regla debe comprobarse?",
+    "options": [
+      {
+        "id": "a",
+        "text": "La regla de setenta años desde la creación, aplicable a todas las obras anteriores."
+      },
+      {
+        "id": "b",
+        "text": "La obligación de renovar el registro de la obra cada veinticinco años desde la muerte."
+      },
+      {
+        "id": "c",
+        "text": "La disposición transitoria cuarta, que remite a la duración prevista en la Ley de 1879."
+      },
+      {
+        "id": "d",
+        "text": "La conversión automática de esas obras en dominio público al publicarse el TRLPI."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "La disposición transitoria cuarta mantiene para esos autores la duración de la Ley de 1879, habitualmente resumida como ochenta años post mortem. Por eso no basta restar setenta años a la fecha actual.",
+    "source": {
+      "lawId": "rdleg-1-1996",
+      "anchorId": "rdleg-1-1996-dtcuarta",
+      "reference": "Texto refundido de la Ley de Propiedad Intelectual · disposición transitoria cuarta",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-8930#dtcuarta"
+    },
+    "origin": {
+      "type": "generated_legislation",
+      "label": "Refuerzo M3 · patrimonio inmaterial y propiedad intelectual",
+      "historical": false
+    },
+    "active": true,
+    "optionCount": 4,
+    "createdAt": "2026-12-03",
+    "editorialReview": {
+      "status": "reviewed-for-current-m3-bank",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "codex",
+      "note": "Pregunta original de entrenamiento. Fuente legal y ancla comprobadas. No es una pregunta oficial."
+    }
+  },
+  {
+    "id": "m3-pi-20261203-16",
+    "topicId": "especifico-28",
+    "prompt": "¿Qué exige el TRLPI para utilizar obras que han entrado en dominio público?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Obtener siempre una nueva cesión exclusiva de los herederos."
+      },
+      {
+        "id": "b",
+        "text": "Suprimir el nombre del autor para no atribuirle la nueva edición."
+      },
+      {
+        "id": "c",
+        "text": "Inscribir la utilización en el Registro de la Propiedad Intelectual."
+      },
+      {
+        "id": "d",
+        "text": "Respetar la autoría y la integridad de la obra."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "El artículo 41 permite el uso de obras en dominio público respetando autoría e integridad en los términos del artículo 14.3 y 14.4. Además, una grabación o interpretación reciente puede mantener derechos propios aunque la obra subyacente sea de dominio público.",
+    "source": {
+      "lawId": "rdleg-1-1996",
+      "anchorId": "rdleg-1-1996-a41",
+      "reference": "Texto refundido de la Ley de Propiedad Intelectual · artículo 41",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-8930#a41"
+    },
+    "origin": {
+      "type": "generated_legislation",
+      "label": "Refuerzo M3 · patrimonio inmaterial y propiedad intelectual",
+      "historical": false
+    },
+    "active": true,
+    "optionCount": 4,
+    "createdAt": "2026-12-03",
+    "editorialReview": {
+      "status": "reviewed-for-current-m3-bank",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "codex",
+      "note": "Pregunta original de entrenamiento. Fuente legal y ancla comprobadas. No es una pregunta oficial."
+    }
+  },
+  {
+    "id": "m3-pi-20261203-17",
+    "topicId": "especifico-28",
+    "prompt": "Una empresa copia una obra para incorporarla a su actividad comercial y alega copia privada. ¿Qué impide aplicar ese límite?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Que la copia privada exige uso privado de una persona física, no profesional ni empresarial."
+      },
+      {
+        "id": "b",
+        "text": "Que la copia privada solo se admite sobre documentos manuscritos sin publicar."
+      },
+      {
+        "id": "c",
+        "text": "Que toda copia privada requiere la inscripción previa de quien reproduce la obra."
+      },
+      {
+        "id": "d",
+        "text": "Que el límite solo se aplica a personas jurídicas que carezcan de ánimo de lucro."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "El artículo 31.2 exige simultáneamente, entre otras condiciones, persona física, uso privado no profesional ni empresarial, fuente lícita y ausencia de utilización colectiva, lucrativa o distribución mediante precio.",
+    "source": {
+      "lawId": "rdleg-1-1996",
+      "anchorId": "rdleg-1-1996-a31",
+      "reference": "Texto refundido de la Ley de Propiedad Intelectual · artículo 31",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-8930#a31"
+    },
+    "origin": {
+      "type": "generated_legislation",
+      "label": "Refuerzo M3 · patrimonio inmaterial y propiedad intelectual",
+      "historical": false
+    },
+    "active": true,
+    "optionCount": 4,
+    "createdAt": "2026-12-03",
+    "editorialReview": {
+      "status": "reviewed-for-current-m3-bank",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "codex",
+      "note": "Pregunta original de entrenamiento. Fuente legal y ancla comprobadas. No es una pregunta oficial."
+    }
+  },
+  {
+    "id": "m3-pi-20261203-18",
+    "topicId": "especifico-28",
+    "prompt": "Según el límite de cita del artículo 32.1 del TRLPI, ¿qué supuesto se ajusta a sus condiciones?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Reproducir una obra completa en publicidad institucional por mencionar el nombre de quien la creó."
+      },
+      {
+        "id": "b",
+        "text": "Incluir justificadamente un fragmento divulgado para análisis con fin docente o investigador, citando fuente y autor."
+      },
+      {
+        "id": "c",
+        "text": "Utilizar una fotografía ajena como decoración de un cartel porque la actividad no cobra entrada."
+      },
+      {
+        "id": "d",
+        "text": "Publicar un catálogo ajeno en una web por indicar la dirección de la página de la que se obtuvo."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "La cita no es una licencia general por atribuir autoría: el artículo 32.1 exige obra ya divulgada, finalidad y extensión justificadas, inclusión como cita o para análisis, comentario o juicio crítico y fines docentes o de investigación, con fuente y autor.",
+    "source": {
+      "lawId": "rdleg-1-1996",
+      "anchorId": "rdleg-1-1996-a32",
+      "reference": "Texto refundido de la Ley de Propiedad Intelectual · artículo 32",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-8930#a32"
+    },
+    "origin": {
+      "type": "generated_legislation",
+      "label": "Refuerzo M3 · patrimonio inmaterial y propiedad intelectual",
+      "historical": false
+    },
+    "active": true,
+    "optionCount": 4,
+    "createdAt": "2026-12-03",
+    "editorialReview": {
+      "status": "reviewed-for-current-m3-bank",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "codex",
+      "note": "Pregunta original de entrenamiento. Fuente legal y ancla comprobadas. No es una pregunta oficial."
+    }
+  },
+  {
+    "id": "m3-pi-20261203-19",
+    "topicId": "especifico-28",
+    "prompt": "Un archivo público reproduce una obra exclusivamente para su conservación y sin finalidad lucrativa. ¿Qué límite debe examinar?",
+    "options": [
+      {
+        "id": "a",
+        "text": "El de copia privada, por tratarse de una reproducción hecha por una Administración."
+      },
+      {
+        "id": "b",
+        "text": "El agotamiento de distribución, que permite cualquier reproducción del ejemplar adquirido."
+      },
+      {
+        "id": "c",
+        "text": "El del artículo 37.1 para determinadas instituciones y fines de investigación o conservación."
+      },
+      {
+        "id": "d",
+        "text": "El dominio público, al que pasan las obras depositadas en archivos de titularidad pública."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "El artículo 37.1 contempla reproducciones sin finalidad lucrativa por las instituciones indicadas y exclusivamente para investigación o conservación. No permite deducir una autorización general de difusión abierta en internet.",
+    "source": {
+      "lawId": "rdleg-1-1996",
+      "anchorId": "rdleg-1-1996-a37",
+      "reference": "Texto refundido de la Ley de Propiedad Intelectual · artículo 37",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-8930#a37"
+    },
+    "origin": {
+      "type": "generated_legislation",
+      "label": "Refuerzo M3 · patrimonio inmaterial y propiedad intelectual",
+      "historical": false
+    },
+    "active": true,
+    "optionCount": 4,
+    "createdAt": "2026-12-03",
+    "editorialReview": {
+      "status": "reviewed-for-current-m3-bank",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "codex",
+      "note": "Pregunta original de entrenamiento. Fuente legal y ancla comprobadas. No es una pregunta oficial."
+    }
+  },
+  {
+    "id": "m3-pi-20261203-20",
+    "topicId": "especifico-28",
+    "prompt": "Un contrato de cesión omite el tiempo y el territorio. Según el artículo 43.2 del TRLPI, ¿qué regla supletoria se aplica?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Setenta años y todos los países de la Unión Europea."
+      },
+      {
+        "id": "b",
+        "text": "Diez años y el territorio en el que resida el autor."
+      },
+      {
+        "id": "c",
+        "text": "Toda la vida del autor y cualquier territorio de explotación."
+      },
+      {
+        "id": "d",
+        "text": "Cinco años y el país en el que se realice la cesión."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "Si no se menciona el tiempo, la transmisión se limita a cinco años; si no se menciona el ámbito territorial, al país de la cesión. No son reglas que impidan pactar otra duración o territorio, sino soluciones a la omisión.",
+    "source": {
+      "lawId": "rdleg-1-1996",
+      "anchorId": "rdleg-1-1996-a43",
+      "reference": "Texto refundido de la Ley de Propiedad Intelectual · artículo 43",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-8930#a43"
+    },
+    "origin": {
+      "type": "generated_legislation",
+      "label": "Refuerzo M3 · patrimonio inmaterial y propiedad intelectual",
+      "historical": false
+    },
+    "active": true,
+    "optionCount": 4,
+    "createdAt": "2026-12-03",
+    "editorialReview": {
+      "status": "reviewed-for-current-m3-bank",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "codex",
+      "note": "Pregunta original de entrenamiento. Fuente legal y ancla comprobadas. No es una pregunta oficial."
+    }
+  },
+  {
+    "id": "m3-pi-20261203-21",
+    "topicId": "especifico-28",
+    "prompt": "¿Qué forma exige el artículo 45 del TRLPI para la cesión de derechos de explotación?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Formalización por escrito."
+      },
+      {
+        "id": "b",
+        "text": "Inscripción constitutiva en el registro."
+      },
+      {
+        "id": "c",
+        "text": "Escritura pública en todo caso."
+      },
+      {
+        "id": "d",
+        "text": "Aprobación previa de un museo estatal."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Toda cesión debe formalizarse por escrito. La ley prevé consecuencias si el cesionario incumple esa exigencia tras requerimiento fehaciente; no equivale a exigir escritura pública o inscripción registral constitutiva en todos los contratos.",
+    "source": {
+      "lawId": "rdleg-1-1996",
+      "anchorId": "rdleg-1-1996-a45",
+      "reference": "Texto refundido de la Ley de Propiedad Intelectual · artículo 45",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-8930#a45"
+    },
+    "origin": {
+      "type": "generated_legislation",
+      "label": "Refuerzo M3 · patrimonio inmaterial y propiedad intelectual",
+      "historical": false
+    },
+    "active": true,
+    "optionCount": 4,
+    "createdAt": "2026-12-03",
+    "editorialReview": {
+      "status": "reviewed-for-current-m3-bank",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "codex",
+      "note": "Pregunta original de entrenamiento. Fuente legal y ancla comprobadas. No es una pregunta oficial."
+    }
+  },
+  {
+    "id": "m3-pi-20261203-22",
+    "topicId": "especifico-28",
+    "prompt": "Un centro compra el ejemplar original de una obra. Según la regla general del artículo 56 del TRLPI, la compra:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Le atribuye la reproducción y transformación, pero no la distribución de la obra."
+      },
+      {
+        "id": "b",
+        "text": "No le atribuye por ese solo título los derechos de explotación de la obra."
+      },
+      {
+        "id": "c",
+        "text": "Le convierte en autor de las reproducciones que encargue de ese original."
+      },
+      {
+        "id": "d",
+        "text": "Le transfiere los derechos morales y patrimoniales vinculados a ese soporte."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "El soporte y la propiedad intelectual son planos distintos, artículos 3 y 56. Hay reglas específicas, como la exposición pública de originales de artes plásticas o fotografías en los términos del artículo 56.2; esa excepción no cede todos los derechos.",
+    "source": {
+      "lawId": "rdleg-1-1996",
+      "anchorId": "rdleg-1-1996-a56",
+      "reference": "Texto refundido de la Ley de Propiedad Intelectual · artículo 56",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-8930#a56"
+    },
+    "origin": {
+      "type": "generated_legislation",
+      "label": "Refuerzo M3 · patrimonio inmaterial y propiedad intelectual",
+      "historical": false
+    },
+    "active": true,
+    "optionCount": 4,
+    "createdAt": "2026-12-03",
+    "editorialReview": {
+      "status": "reviewed-for-current-m3-bank",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "codex",
+      "note": "Pregunta original de entrenamiento. Fuente legal y ancla comprobadas. No es una pregunta oficial."
+    }
+  },
+  {
+    "id": "m3-pi-20261203-23",
+    "topicId": "especifico-28",
+    "prompt": "¿Qué persona encaja en la definición de artista intérprete o ejecutante del TRLPI?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Quien adquiere los derechos editoriales de una obra para publicarla."
+      },
+      {
+        "id": "b",
+        "text": "Quien financia la producción de una obra sin intervenir en su ejecución."
+      },
+      {
+        "id": "c",
+        "text": "Quien representa, canta, lee, recita, interpreta o ejecuta de cualquier forma una obra."
+      },
+      {
+        "id": "d",
+        "text": "Quien adquiere un ejemplar de una obra para incorporarlo a su colección."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "El artículo 105 identifica al artista intérprete o ejecutante y comprende también al director de escena y de orquesta. Ser intérprete no equivale a ser autor de la composición o titular de todos los derechos sobre una grabación.",
+    "source": {
+      "lawId": "rdleg-1-1996",
+      "anchorId": "rdleg-1-1996-a105",
+      "reference": "Texto refundido de la Ley de Propiedad Intelectual · artículo 105",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-8930#a105"
+    },
+    "origin": {
+      "type": "generated_legislation",
+      "label": "Refuerzo M3 · patrimonio inmaterial y propiedad intelectual",
+      "historical": false
+    },
+    "active": true,
+    "optionCount": 4,
+    "createdAt": "2026-12-03",
+    "editorialReview": {
+      "status": "reviewed-for-current-m3-bank",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "codex",
+      "note": "Pregunta original de entrenamiento. Fuente legal y ancla comprobadas. No es una pregunta oficial."
+    }
+  },
+  {
+    "id": "m3-pi-20261203-24",
+    "topicId": "especifico-28",
+    "prompt": "Un festival quiere fijar en vídeo la actuación de sus intérpretes. ¿Qué dispone el artículo 106 del TRLPI sobre la fijación de sus actuaciones?",
+    "options": [
+      {
+        "id": "a",
+        "text": "La autorización del compositor sustituye a la de los intérpretes que aparecen en la grabación."
+      },
+      {
+        "id": "b",
+        "text": "La compra de las entradas por el público autoriza la grabación institucional de la actuación."
+      },
+      {
+        "id": "c",
+        "text": "La ausencia de venta de la grabación libera al organizador de recabar esa autorización."
+      },
+      {
+        "id": "d",
+        "text": "Corresponde al intérprete autorizarla exclusivamente, y la autorización debe otorgarse por escrito."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "El artículo 106 protege la fijación de la actuación del intérprete. La autorización del autor, el pago de una entrada o la finalidad no lucrativa no sustituyen por sí solos ese derecho. También deben comprobarse los contratos y derechos aplicables a los usos posteriores.",
+    "source": {
+      "lawId": "rdleg-1-1996",
+      "anchorId": "rdleg-1-1996-a106",
+      "reference": "Texto refundido de la Ley de Propiedad Intelectual · artículo 106",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-8930#a106"
+    },
+    "origin": {
+      "type": "generated_legislation",
+      "label": "Refuerzo M3 · patrimonio inmaterial y propiedad intelectual",
+      "historical": false
+    },
+    "active": true,
+    "optionCount": 4,
+    "createdAt": "2026-12-03",
+    "editorialReview": {
+      "status": "reviewed-for-current-m3-bank",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "codex",
+      "note": "Pregunta original de entrenamiento. Fuente legal y ancla comprobadas. No es una pregunta oficial."
+    }
+  },
+  {
+    "id": "m3-pi-20261203-25",
+    "topicId": "especifico-28",
+    "prompt": "¿Qué define el artículo 114 del TRLPI como fonograma?",
+    "options": [
+      {
+        "id": "a",
+        "text": "La fijación exclusivamente sonora de la ejecución de una obra o de otros sonidos."
+      },
+      {
+        "id": "b",
+        "text": "La fijación audiovisual de una representación teatral o musical."
+      },
+      {
+        "id": "c",
+        "text": "La partitura que representa gráficamente una composición musical."
+      },
+      {
+        "id": "d",
+        "text": "El soporte de una obra plástica reproducida en un catálogo digital."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "El fonograma es una fijación exclusivamente sonora. Una partitura es la expresión escrita de la composición, y una grabación audiovisual tiene otro régimen; composición, interpretación y fonograma pueden generar derechos distintos.",
+    "source": {
+      "lawId": "rdleg-1-1996",
+      "anchorId": "rdleg-1-1996-a114",
+      "reference": "Texto refundido de la Ley de Propiedad Intelectual · artículo 114",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-8930#a114"
+    },
+    "origin": {
+      "type": "generated_legislation",
+      "label": "Refuerzo M3 · patrimonio inmaterial y propiedad intelectual",
+      "historical": false
+    },
+    "active": true,
+    "optionCount": 4,
+    "createdAt": "2026-12-03",
+    "editorialReview": {
+      "status": "reviewed-for-current-m3-bank",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "codex",
+      "note": "Pregunta original de entrenamiento. Fuente legal y ancla comprobadas. No es una pregunta oficial."
+    }
+  },
+  {
+    "id": "m3-pi-20261203-26",
+    "topicId": "especifico-28",
+    "prompt": "Según el artículo 120 del TRLPI, una grabación audiovisual puede existir:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Solo cuando el director registre el guion como una obra cinematográfica."
+      },
+      {
+        "id": "b",
+        "text": "Con independencia de que la fijación de imágenes sea una creación calificable como obra audiovisual."
+      },
+      {
+        "id": "c",
+        "text": "Solo cuando las imágenes se acompañen de una composición musical original."
+      },
+      {
+        "id": "d",
+        "text": "Únicamente si la fijación se comercializa y se proyecta en una sala de cine."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "El artículo 120 contempla fijaciones de un plano o secuencia de imágenes, con o sin sonido, sean o no creaciones calificables como obras audiovisuales. No toda grabación requiere un guion registrado, música o exhibición comercial para generar derechos sobre la grabación.",
+    "source": {
+      "lawId": "rdleg-1-1996",
+      "anchorId": "rdleg-1-1996-a120",
+      "reference": "Texto refundido de la Ley de Propiedad Intelectual · artículo 120",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-8930#a120"
+    },
+    "origin": {
+      "type": "generated_legislation",
+      "label": "Refuerzo M3 · patrimonio inmaterial y propiedad intelectual",
+      "historical": false
+    },
+    "active": true,
+    "optionCount": 4,
+    "createdAt": "2026-12-03",
+    "editorialReview": {
+      "status": "reviewed-for-current-m3-bank",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "codex",
+      "note": "Pregunta original de entrenamiento. Fuente legal y ancla comprobadas. No es una pregunta oficial."
+    }
+  },
+  {
+    "id": "m3-pi-20261203-27",
+    "topicId": "especifico-28",
+    "prompt": "¿Qué caracteriza a las entidades de gestión colectiva del artículo 147 del TRLPI?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Adquieren la autoría de las obras que administran y deciden su entrada en dominio público."
+      },
+      {
+        "id": "b",
+        "text": "Sustituyen el registro de obras y conceden de forma constitutiva la propiedad intelectual."
+      },
+      {
+        "id": "c",
+        "text": "Gestionan derechos confiados por sus titulares, no tienen ánimo de lucro y requieren autorización en los casos previstos."
+      },
+      {
+        "id": "d",
+        "text": "Gestionan todos los derechos de cualquier obra sin necesidad de acreditar representación."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "Las entidades gestionan derechos, no crean la autoría ni representan automáticamente todo el repertorio. El artículo 147 regula su autorización y carácter no lucrativo; no debe confundirse esta figura con los operadores de gestión independientes.",
+    "source": {
+      "lawId": "rdleg-1-1996",
+      "anchorId": "rdleg-1-1996-a147",
+      "reference": "Texto refundido de la Ley de Propiedad Intelectual · artículo 147",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-8930#a147"
+    },
+    "origin": {
+      "type": "generated_legislation",
+      "label": "Refuerzo M3 · patrimonio inmaterial y propiedad intelectual",
+      "historical": false
+    },
+    "active": true,
+    "optionCount": 4,
+    "createdAt": "2026-12-03",
+    "editorialReview": {
+      "status": "reviewed-for-current-m3-bank",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "codex",
+      "note": "Pregunta original de entrenamiento. Fuente legal y ancla comprobadas. No es una pregunta oficial."
+    }
+  },
+  {
+    "id": "m3-pi-20261203-28",
+    "topicId": "especifico-28",
+    "prompt": "¿Qué debe especificar el consentimiento del titular en el contrato de gestión del artículo 157 del TRLPI?",
+    "options": [
+      {
+        "id": "a",
+        "text": "La cesión obligatoria de toda su producción futura en cualquier territorio."
+      },
+      {
+        "id": "b",
+        "text": "La atribución de la autoría de las obras a la entidad durante el contrato."
+      },
+      {
+        "id": "c",
+        "text": "La renuncia a los derechos morales como requisito para gestionar la explotación."
+      },
+      {
+        "id": "d",
+        "text": "Por escrito, los derechos, categorías, obras o prestaciones y los territorios elegidos."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "La gestión se encomienda de forma explícita y por escrito para los derechos, categorías, tipos de obras o prestaciones y territorios elegidos. El contrato no puede imponer la gestión de todas las modalidades ni de toda la obra o producción futura.",
+    "source": {
+      "lawId": "rdleg-1-1996",
+      "anchorId": "rdleg-1-1996-a157",
+      "reference": "Texto refundido de la Ley de Propiedad Intelectual · artículo 157",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-8930#a157"
+    },
+    "origin": {
+      "type": "generated_legislation",
+      "label": "Refuerzo M3 · patrimonio inmaterial y propiedad intelectual",
+      "historical": false
+    },
+    "active": true,
+    "optionCount": 4,
+    "createdAt": "2026-12-03",
+    "editorialReview": {
+      "status": "reviewed-for-current-m3-bank",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "codex",
+      "note": "Pregunta original de entrenamiento. Fuente legal y ancla comprobadas. No es una pregunta oficial."
+    }
+  },
+  {
+    "id": "m3-pi-20261203-29",
+    "topicId": "especifico-28",
+    "prompt": "Según el artículo 158.1 del TRLPI, ¿cuál es la duración máxima del contrato de gestión y cómo puede renovarse?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Tres años, renovables por periodos de un año."
+      },
+      {
+        "id": "b",
+        "text": "Cinco años, renovables por periodos de cinco."
+      },
+      {
+        "id": "c",
+        "text": "Dos años, renovables por periodos de dos."
+      },
+      {
+        "id": "d",
+        "text": "Diez años, renovables por periodos de un año."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "El artículo 158.1 establece un máximo de tres años con renovaciones anuales. No debe confundirse con los cinco años que el artículo 43 suple cuando una cesión de explotación omite su duración.",
+    "source": {
+      "lawId": "rdleg-1-1996",
+      "anchorId": "rdleg-1-1996-a158",
+      "reference": "Texto refundido de la Ley de Propiedad Intelectual · artículo 158",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-8930#a158"
+    },
+    "origin": {
+      "type": "generated_legislation",
+      "label": "Refuerzo M3 · patrimonio inmaterial y propiedad intelectual",
+      "historical": false
+    },
+    "active": true,
+    "optionCount": 4,
+    "createdAt": "2026-12-03",
+    "editorialReview": {
+      "status": "reviewed-for-current-m3-bank",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "codex",
+      "note": "Pregunta original de entrenamiento. Fuente legal y ancla comprobadas. No es una pregunta oficial."
+    }
+  },
+  {
+    "id": "m3-pi-20261203-30",
+    "topicId": "especifico-28",
+    "prompt": "¿Qué prevé el artículo 164.2 del TRLPI para las tarifas generales de las entidades de gestión?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Exención automática para cualquier espectáculo celebrado por una Administración."
+      },
+      {
+        "id": "b",
+        "text": "Reducciones para las entidades culturales que carezcan de finalidad lucrativa."
+      },
+      {
+        "id": "c",
+        "text": "Gratuidad para las actividades con entrada libre con independencia del organizador."
+      },
+      {
+        "id": "d",
+        "text": "Un importe idéntico para todo uso de repertorio sin atender a su modalidad."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "La ley prevé reducciones, no una exención general. La naturaleza pública, cultural o de entrada gratuita no equivale a poder utilizar sin revisar derechos un repertorio protegido.",
+    "source": {
+      "lawId": "rdleg-1-1996",
+      "anchorId": "rdleg-1-1996-a164",
+      "reference": "Texto refundido de la Ley de Propiedad Intelectual · artículo 164",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-8930#a164"
+    },
+    "origin": {
+      "type": "generated_legislation",
+      "label": "Refuerzo M3 · patrimonio inmaterial y propiedad intelectual",
+      "historical": false
+    },
+    "active": true,
+    "optionCount": 4,
+    "createdAt": "2026-12-03",
+    "editorialReview": {
+      "status": "reviewed-for-current-m3-bank",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "codex",
+      "note": "Pregunta original de entrenamiento. Fuente legal y ancla comprobadas. No es una pregunta oficial."
+    }
+  },
+  {
+    "id": "m3-pi-20261203-31",
+    "topicId": "especifico-28",
+    "prompt": "Una entidad cultural solicita una licencia de repertorio a una entidad de gestión. Según el artículo 163.1, esta debe:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Transmitir la titularidad del repertorio mediante una licencia exclusiva de duración indefinida."
+      },
+      {
+        "id": "b",
+        "text": "Autorizar todo el repertorio mundial sin comprobar qué derechos tiene confiados a su gestión."
+      },
+      {
+        "id": "c",
+        "text": "Negociar y contratar autorizaciones no exclusivas bajo remuneración, salvo motivo justificado, de buena fe y con transparencia."
+      },
+      {
+        "id": "d",
+        "text": "Exigir la cesión de los derechos de las obras nuevas creadas por la entidad cultural solicitante."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "El artículo 163.1 se refiere a autorizaciones no exclusivas de derechos gestionados, con remuneración y principios de buena fe y transparencia. Una licencia no implica adquirir la autoría ni garantiza la representación de todos los repertorios.",
+    "source": {
+      "lawId": "rdleg-1-1996",
+      "anchorId": "rdleg-1-1996-a163",
+      "reference": "Texto refundido de la Ley de Propiedad Intelectual · artículo 163",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-8930#a163"
+    },
+    "origin": {
+      "type": "generated_legislation",
+      "label": "Refuerzo M3 · patrimonio inmaterial y propiedad intelectual",
+      "historical": false
+    },
+    "active": true,
+    "optionCount": 4,
+    "createdAt": "2026-12-03",
+    "editorialReview": {
+      "status": "reviewed-for-current-m3-bank",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "codex",
+      "note": "Pregunta original de entrenamiento. Fuente legal y ancla comprobadas. No es una pregunta oficial."
+    }
+  },
+  {
+    "id": "m3-pi-20261203-32",
+    "topicId": "especifico-28",
+    "prompt": "Un centro cultural ofrece una grabación protegida a la carta en su web. El público puede verla donde y cuando elija. ¿Qué modalidad describe el TRLPI?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Distribución de soportes tangibles por el mero acceso desde un dispositivo."
+      },
+      {
+        "id": "b",
+        "text": "Copia privada de la institución por no haber una emisión a hora fija."
+      },
+      {
+        "id": "c",
+        "text": "Préstamo de la obra porque cada usuario elige cuándo desea consultarla."
+      },
+      {
+        "id": "d",
+        "text": "Puesta a disposición del público como acto de comunicación pública."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "El artículo 20.2.i incluye el acceso desde el lugar y momento elegidos por cada persona como puesta a disposición. Que sea gratuito, a demanda o institucional no lo convierte en copia privada o préstamo de un soporte tangible.",
+    "source": {
+      "lawId": "rdleg-1-1996",
+      "anchorId": "rdleg-1-1996-a20",
+      "reference": "Texto refundido de la Ley de Propiedad Intelectual · artículo 20",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-8930#a20"
+    },
+    "origin": {
+      "type": "generated_legislation",
+      "label": "Refuerzo M3 · patrimonio inmaterial y propiedad intelectual",
+      "historical": false
+    },
+    "active": true,
+    "optionCount": 4,
+    "createdAt": "2026-12-03",
+    "editorialReview": {
+      "status": "reviewed-for-current-m3-bank",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "codex",
+      "note": "Pregunta original de entrenamiento. Fuente legal y ancla comprobadas. No es una pregunta oficial."
+    }
+  },
+  {
+    "id": "m3-pi-20261203-33",
+    "topicId": "especifico-28",
+    "prompt": "Un centro usa IA para elaborar materiales de una campaña cultural. ¿Qué enfoque es coherente con la autoría del artículo 5 y evita dar por supuesta la disponibilidad de los materiales?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Examinar la aportación humana y los derechos de los materiales utilizados antes de atribuir autoría o autorizar usos."
+      },
+      {
+        "id": "b",
+        "text": "Atribuir la autoría al sistema informático y dar por libres las imágenes que produzca."
+      },
+      {
+        "id": "c",
+        "text": "Atribuir todos los derechos al centro por haber financiado el acceso al servicio."
+      },
+      {
+        "id": "d",
+        "text": "Prescindir de la revisión jurídica si el sistema se utilizó para una campaña pública."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "El artículo 5 define al autor como persona natural; la protección de una creación requiere valorar su originalidad y aportación humana. Usar una herramienta de IA no equivale a tener licencia de cualquier obra incorporada ni convierte automáticamente al sistema en autor. La regulación completa de IA no se agota en este artículo.",
+    "source": {
+      "lawId": "rdleg-1-1996",
+      "anchorId": "rdleg-1-1996-a5",
+      "reference": "Texto refundido de la Ley de Propiedad Intelectual · artículo 5",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-8930#a5"
+    },
+    "origin": {
+      "type": "generated_legislation",
+      "label": "Refuerzo M3 · patrimonio inmaterial y propiedad intelectual",
+      "historical": false
+    },
+    "active": true,
+    "optionCount": 4,
+    "createdAt": "2026-12-03",
+    "editorialReview": {
+      "status": "reviewed-for-current-m3-bank",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "codex",
+      "note": "Pregunta original de entrenamiento. Fuente legal y ancla comprobadas. No es una pregunta oficial."
+    }
   }
 ]

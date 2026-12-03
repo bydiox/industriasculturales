@@ -8,6 +8,16 @@
 4. Haz un **Modo examen** cuando quieras entrenar el formato completo.
 5. Reserva el **Supuesto práctico** para leer protocolos, planos y practicar respuestas escritas.
 
+## Nuevo: patrimonio inmaterial y propiedad intelectual
+
+La portada ofrece **Nuevo · estudio prioritario** con acceso directo a ambas
+lecturas y al supuesto **Patrimonio y derechos**. Puedes leerlas y hacer los tests
+de los temas específicos 11 y 28 aunque no hayas completado los mundos anteriores.
+Es una excepción de acceso: no borra progreso ni marca otros temas como aprobados.
+Si ya habías leído esos materiales, revisa su ampliación sin necesidad de reiniciar
+el mundo. El supuesto original incluye ocho tareas, una propuesta de resolución y
+ocho variantes; no es un examen oficial.
+
 ## Para estudiar en el tren
 
 La tarjeta **Estudiar sin conexión**, en la portada, descarga Historia, sus

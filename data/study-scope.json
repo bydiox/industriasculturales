@@ -109,6 +109,8 @@
     }
   },
   "laws": {
+    "ley-10-2015": { "status": "study", "study": "Prioridad especial: definición, manifestaciones, salvaguardia y transmisión; competencias, declaración, Plan e Inventario. Lectura ampliada de artículos 1 a 14 y régimen transitorio del Plan." },
+    "rdleg-1-1996": { "status": "partial", "study": "Prioridad especial: selección esencial ampliada de autoría, derechos, duración, límites, cesiones, intérpretes, productores y gestión colectiva. No solo los cuatro artículos del banco anterior." },
     "rd-314-2006": {
       "status": "partial",
       "study": "Interesa por edificios, seguridad y adecuación funcional, no como Código Técnico completo."
@@ -235,6 +237,7 @@
     }
   },
   "documents": {
+    "practico-patrimonio-derechos": { "status": "study", "study": "Supuesto original de entrenamiento prioritario: ocho tareas, resolución razonada y ocho variantes. No es un examen oficial." },
     "guia-maria": {
       "status": "study",
       "study": "Guía de orientación general para preparar esta oposición."

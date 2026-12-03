@@ -2,9 +2,15 @@
 
 En la portada, la tarjeta **Estudiar sin conexión** prepara automáticamente la
 descarga cuando hay cobertura (salvo que el navegador indique ahorro de datos).
+Está contraída por defecto: toca su cabecera para ver detalles y controles.
+La × la oculta solo hasta recargar; no cancela la descarga ni borra el progreso.
 También puedes pulsar **Descargar para el viaje**, **Reintentar descarga** o
 **Comprobar descarga**. La comprobación verifica el contenido y repone lo que
 falte, sin repetir las descargas válidas.
+Al abrir se comprueba que estén todos los archivos. Al descargar o pulsar
+**Comprobar descarga** se verifican también los tamaños y las huellas SHA-256;
+el detalle muestra el recuento verificado y la hora. Esta comprobación no
+sustituye la prueba real en modo avión en el móvil que se va a utilizar.
 
 Antes de salir, espera a **Disponible sin conexión**. Se descargan el banco
 completo de preguntas, las explicaciones, la legislación, las fichas y las

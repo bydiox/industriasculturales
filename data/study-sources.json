@@ -125,7 +125,7 @@
     {
       "id": "src-estudio-patrimonio-museos",
       "title": "Patrimonio y museos · ficha de estudio",
-      "summary": "Patrimonio cultural, patrimonio inmaterial, museos y memoria de las artes escénicas y musicales.",
+      "summary": "Nuevo · patrimonio inmaterial ampliado: definición legal, manifestaciones, salvaguardia, transmisión, instrumentos y aplicación al supuesto; conserva patrimonio y museos.",
       "file": "data/sources/fuente-patrimonio-museos-B.html",
       "format": "html",
       "category": "fuentes",
@@ -137,7 +137,7 @@
     {
       "id": "src-estudio-financiacion-pi",
       "title": "Financiación, mecenazgo y propiedad intelectual · ficha de estudio",
-      "summary": "Financiación cultural, patrocinio, mecenazgo, derechos de autor e inteligencia artificial.",
+      "summary": "Nuevo · propiedad intelectual ampliada: autoría, derechos, duración, límites, contratos, intérpretes, productores y gestión, con ejemplos y aplicación al supuesto.",
       "file": "data/sources/fuente-financiacion-pi-B.html",
       "format": "html",
       "category": "fuentes",
