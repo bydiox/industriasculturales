@@ -91,5 +91,6 @@ const questions = rows.map(([article, prompt, correct, wrong, explanation], i) =
 const path = new URL('data/questions.json', root), old = JSON.parse(await readFile(path, 'utf8')), known = new Set(old.map(q => q.id));
 const fresh = questions.filter(q => !known.has(q.id));
 const generated = new Map(questions.map(q => [q.id, q]));
-await writeFile(path, JSON.stringify([...old.map(q => generated.get(q.id) || q), ...fresh], null, 2) + '\n');
+// Una revisión posterior no debe ser sustituida por el generador inicial.
+await writeFile(path, JSON.stringify([...old.map(q => q.editorialReview?.revision === 'm3-115-law-review-v1' ? q : generated.get(q.id) || q), ...fresh], null, 2) + '\n');
 console.log(JSON.stringify({ added: fresh.length, batch: questions.length, previousOtherQuestionsPreserved: old.filter(q => !generated.has(q.id)).length }));

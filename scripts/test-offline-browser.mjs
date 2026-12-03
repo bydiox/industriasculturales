@@ -102,6 +102,22 @@ try {
   await page.locator('#back-home-study').click();
   const afterPriority = await page.evaluate(() => JSON.parse(localStorage.getItem('skeleton_progress_v1')));
   for (const key of ['completedTopics', 'completedUnits', 'readUnits', 'readItems']) assert.deepEqual(afterPriority[key], priorProgress[key]);
+  // Los refuerzos se generan realmente con las nuevas longitudes en la interfaz.
+  for (const [unit, topic, count] of [['U09', 'especifico-11', 12], ['U14', 'especifico-28', 18]]) {
+    await page.locator('#app-home-link').click();
+    await page.locator(`[data-priority-unit="${unit}"]`).click();
+    await page.locator(`[data-story-topic="${topic}"]`).click();
+    assert.equal(await page.locator('#question-count').innerText(), `1 / ${count}`);
+    const ids = await page.evaluate(() => JSON.parse(localStorage.getItem('skeleton_progress_v1')).activeSession.questionIds);
+    assert.equal(ids.length, count);
+    await page.locator('[data-start-history-test]').click();
+    assert.equal(await page.locator('#options [data-option]').count(), 4);
+    assert.ok((await page.locator('#question-text').innerText()).length > 20);
+    await page.locator('#pause-session').click();
+    await page.locator('#discard-session').click();
+  }
+  const afterPreview = await page.evaluate(() => JSON.parse(localStorage.getItem('skeleton_progress_v1')));
+  for (const key of ['completedTopics', 'completedUnits', 'readUnits', 'readItems', 'answered', 'correct']) assert.deepEqual(afterPreview[key], priorProgress[key]);
   // Elegir otro mundo y registrar sus lecturas no aprueba los anteriores ni sus tests.
   await page.locator('[data-home-action="story"]').first().click();
   await page.locator('[data-toggle-unit="U05"]').click();

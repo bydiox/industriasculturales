@@ -29,7 +29,18 @@ assert.deepEqual(priorityTopics(reading, 'U14'), ['especifico-28'], 'el acceso p
 const questions = await json('data/questions.json');
 const old = JSON.parse(execFileSync('git', ['show', 'HEAD:data/questions.json'], { encoding: 'utf8', maxBuffer: 20 * 1024 * 1024 }));
 const byId = new Map(questions.map(q => [q.id, q]));
-for (const q of old) assert.deepEqual(byId.get(q.id), q, `pregunta anterior alterada: ${q.id}`);
+const review = await json('data/imports/m3-pci-pi-editorial-review-20261203.json');
+const reviewedIds = new Set(review.questions.map(q => q.id));
+for (const q of old) {
+  const current = byId.get(q.id);
+  if (!reviewedIds.has(q.id)) assert.deepEqual(current, q, `pregunta ajena alterada: ${q.id}`);
+  else {
+    assert.ok(current, `pregunta eliminada: ${q.id}`);
+    assert.equal(current.topicId, q.topicId);
+    assert.equal(current.correctOptionId, q.correctOptionId, `ID de acierto cambiado: ${q.id}`);
+    assert.deepEqual(current.options.map(o => o.id), q.options.map(o => o.id));
+  }
+}
 const added = questions.filter(q => /^m3-(?:pci|pi)-20261203-/.test(q.id));
 const secondPass = questions.filter(q => /^m3-pi-ampliacion-20261203-/.test(q.id));
 assert.equal(secondPass.length, 44);
@@ -61,5 +72,9 @@ assert.ok(guide.includes('Accesibilidad · artículo 31 ter'));
 assert.ok(!guide.includes('Accesibilidad · artículo 31 bis'));
 const previousReading = JSON.parse(execFileSync('git', ['show', 'HEAD:data/history-reading.json'], { encoding: 'utf8' }));
 assert.deepEqual(reading.units, previousReading.units, 'mismos identificadores de lecturas, sin invalidar lecturas anteriores');
-assert.deepEqual(await json('data/study-units.json'), JSON.parse(execFileSync('git', ['show', 'HEAD:data/study-units.json'], { encoding: 'utf8' })), 'sin cambiar mundos, orden ni ponderaciones');
-console.log(JSON.stringify({ ok: true, reviewedBatches: added.length + secondPass.length, secondPass: secondPass.length, oldQuestionsPreserved: old.length, priorityAccessWithoutFakeCompletion: true, readingIdsPreserved: true, groupedLegalAnchorsPreserved: true }));
+const studyPlan = await json('data/study-units.json');
+const previousPlan = JSON.parse(execFileSync('git', ['show', 'HEAD:data/study-units.json'], { encoding: 'utf8' }));
+assert.deepEqual(studyPlan.units, previousPlan.units, 'sin cambiar mundos, temas, orden ni ponderaciones');
+const unchangedRules = rules => Object.fromEntries(Object.entries(rules).filter(([key]) => !['topicQuestionLimits', 'unitQuestionLimits', 'balancedStudyTopics', 'studyOverrideNote'].includes(key)));
+assert.deepEqual(unchangedRules(studyPlan.historyRules), unchangedRules(previousPlan.historyRules), 'sin cambiar umbrales de aprobado ni reglas de otros temas');
+console.log(JSON.stringify({ ok: true, reviewedBatches: added.length + secondPass.length, secondPass: secondPass.length, previousQuestionIdsPreserved: old.length, questionsOutsideReviewUnchanged: old.length - reviewedIds.size, priorityAccessWithoutFakeCompletion: true, readingIdsPreserved: true, groupedLegalAnchorsPreserved: true }));

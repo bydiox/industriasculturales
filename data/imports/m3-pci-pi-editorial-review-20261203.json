@@ -1,0 +1,4430 @@
+{
+  "reviewedAt": "2026-12-03",
+  "revision": "m3-115-law-review-v1",
+  "coverage": {
+    "reviewed": 115,
+    "rewritten": 106,
+    "retired": 9,
+    "added": 0
+  },
+  "criteria": [
+    "Precepto legal y ancla exacta; evidencia textual trazable.",
+    "Una respuesta inequívoca; distractores de condiciones, sujetos o conceptos próximos.",
+    "Opciones paralelas y control de pistas por longitud; las métricas no sustituyen juicio editorial.",
+    "Conservación de IDs, IDs de opciones y respuesta correcta para compatibilidad con el progreso.",
+    "Los pesos y formatos del examen no se modifican."
+  ],
+  "questions": [
+    {
+      "id": "m3-corpus-016",
+      "topicId": "especifico-28",
+      "decision": "rewritten",
+      "beforeSha256": "d5b8ca4aa0e4a29e61b785df9416672b802c711c743918bf10fc46c392d201f8",
+      "afterSha256": "3f6597a779c6ddd5ae2fd6195f3a5c717a8db4c9b376f34b36d01e5a7c37cd3a",
+      "source": {
+        "lawId": "rdleg-1-1996",
+        "anchorId": "rdleg-1-1996-a14",
+        "reference": "Real Decreto Legislativo 1/1996, artículo 14",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-8930#a14"
+      },
+      "articleSha256": "beea9f342decee74bade6472d449c11b2182590847ebcd6a3e2befcd43812f6f",
+      "evidence": "gación ha de hacerse con su nombre, bajo seudónimo o signo, o anónimamente. 3.º Exigir el reconocimiento de su condición de autor de la obra. 4.º Exigir el respeto a la integridad de la obra e impedir cualquier deformación, modificación, alteración o atentado contra ella que suponga perju",
+      "testedPhrase": "Exigir el reconocimiento de su condición de autor",
+      "group": "derechos",
+      "difficultyIntent": "intermedia",
+      "optionWords": [
+        {
+          "id": "a",
+          "correct": true,
+          "words": 11
+        },
+        {
+          "id": "b",
+          "correct": false,
+          "words": 10
+        },
+        {
+          "id": "c",
+          "correct": false,
+          "words": 11
+        },
+        {
+          "id": "d",
+          "correct": false,
+          "words": 11
+        }
+      ]
+    },
+    {
+      "id": "m3-corpus-017",
+      "topicId": "especifico-28",
+      "decision": "rewritten",
+      "beforeSha256": "ff727a82f947660fcc644619429d9e1d6dd27234e06ea75dd5cee0d53a77beab",
+      "afterSha256": "d51031ca5f77d71f7299abc195ec7e3e80c3fa40469ffbae3e876075faad098a",
+      "source": {
+        "lawId": "rdleg-1-1996",
+        "anchorId": "rdleg-1-1996-a17",
+        "reference": "Real Decreto Legislativo 1/1996, artículo 17",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-8930#a17"
+      },
+      "articleSha256": "78c268ba61faaf285041ac5570d45a194c08d5a2837fd1a1a8557ad401665c2d",
+      "evidence": "os de explotación de su obra en cualquier forma y, en especial, los derechos de reproducción, distribución, comunicación pública y transformación, que no podrán ser realizadas sin su autorización, salvo en los casos previstos en la presente Ley.",
+      "testedPhrase": "reproducción, distribución, comunicación pública y transformación",
+      "group": "derechos",
+      "difficultyIntent": "intermedia",
+      "optionWords": [
+        {
+          "id": "a",
+          "correct": true,
+          "words": 6
+        },
+        {
+          "id": "b",
+          "correct": false,
+          "words": 6
+        },
+        {
+          "id": "c",
+          "correct": false,
+          "words": 7
+        },
+        {
+          "id": "d",
+          "correct": false,
+          "words": 6
+        }
+      ]
+    },
+    {
+      "id": "m3-corpus-018",
+      "topicId": "especifico-28",
+      "decision": "rewritten",
+      "beforeSha256": "37e096d607346e8a9eacf4c5901410bfa9479053306ffe46fbfb62a2ef812a0f",
+      "afterSha256": "057282480cb587cec75bef5fc89938d19c7d07a8f2eb880c99b1dad6dad883a5",
+      "source": {
+        "lawId": "rdleg-1-1996",
+        "anchorId": "rdleg-1-1996-a18",
+        "reference": "Real Decreto Legislativo 1/1996, artículo 18",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-8930#a18"
+      },
+      "articleSha256": "0908c01bc3e13455054925dd61f48b7712fc64cfa6af98baa67990ab2005b291",
+      "evidence": "18. Reproducción. Se entiende por reproducción la fijación directa o indirecta, provisional o permanente, por cualquier medio y en cualquier forma, de toda la obra o de parte de ella, que permita su comunicación o la obtención de copias.",
+      "testedPhrase": "provisional o permanente",
+      "group": "derechos",
+      "difficultyIntent": "intermedia",
+      "optionWords": [
+        {
+          "id": "a",
+          "correct": true,
+          "words": 11
+        },
+        {
+          "id": "b",
+          "correct": false,
+          "words": 10
+        },
+        {
+          "id": "c",
+          "correct": false,
+          "words": 10
+        },
+        {
+          "id": "d",
+          "correct": false,
+          "words": 10
+        }
+      ]
+    },
+    {
+      "id": "m3-corpus-019",
+      "topicId": "especifico-28",
+      "decision": "rewritten",
+      "beforeSha256": "86b624e42fbd34318d4ee42db6b917b24a8b16c1a1dd4e577ccf4ad7dc13a59c",
+      "afterSha256": "84e6b819260aa1d6fa622fc0a367c36d9626938bcdda63d1c35ad304081c7e04",
+      "source": {
+        "lawId": "rdleg-1-1996",
+        "anchorId": "rdleg-1-1996-a19",
+        "reference": "Real Decreto Legislativo 1/1996, artículo 19",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-8930#a19"
+      },
+      "articleSha256": "e6d7c8870d71908430da0f6498c19b127af54072e50e5d0811e99e68f2557eaa",
+      "evidence": "erecho o con su consentimiento, este derecho se agotará con la primera, si bien sólo para las ventas y transmisiones de propiedad sucesivas que se realicen en dicho ámbito territorial. 3. Se entiende por alquiler la puesta a disposición de los originales y copias de una obra para su uso por tiempo ",
+      "testedPhrase": "sólo para las ventas y transmisiones de propiedad sucesivas",
+      "group": "derechos",
+      "difficultyIntent": "alta",
+      "optionWords": [
+        {
+          "id": "a",
+          "correct": true,
+          "words": 13
+        },
+        {
+          "id": "b",
+          "correct": false,
+          "words": 13
+        },
+        {
+          "id": "c",
+          "correct": false,
+          "words": 15
+        },
+        {
+          "id": "d",
+          "correct": false,
+          "words": 11
+        }
+      ]
+    },
+    {
+      "id": "m3-corpus-020",
+      "topicId": "especifico-11",
+      "decision": "rewritten",
+      "beforeSha256": "2fce1f258e5e83e71017c2a3954bcba56246bd784bbbea00b5f2c7f2093a0086",
+      "afterSha256": "118cdaa1a2fed10052b40f4b88e1bfdf03187c7edb66bc95320d7f0ff0fa71a6",
+      "source": {
+        "lawId": "ley-16-1985",
+        "anchorId": "ley-16-1985-aprimero",
+        "reference": "Ley 16/1985, artículo primero",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-12534#aprimero"
+      },
+      "articleSha256": "3f0a40ecefa5447b8c50a04a6dec3178309957e531341bebe0b7d4c6dd2797bd",
+      "evidence": "io Histórico Español los bienes que integren el Patrimonio Cultural Inmaterial, de conformidad con lo que establezca su legislación especial. 3. Los bienes más relevantes del Patrimonio Histórico Español deberán ser inventariados o declarados de interés cultural en los términos previstos en esta Ley",
+      "testedPhrase": "de conformidad con lo que establezca su legislación especial",
+      "group": "concepto",
+      "difficultyIntent": "intermedia",
+      "optionWords": [
+        {
+          "id": "a",
+          "correct": true,
+          "words": 12
+        },
+        {
+          "id": "b",
+          "correct": false,
+          "words": 11
+        },
+        {
+          "id": "c",
+          "correct": false,
+          "words": 12
+        },
+        {
+          "id": "d",
+          "correct": false,
+          "words": 13
+        }
+      ]
+    },
+    {
+      "id": "m3-corpus-021",
+      "topicId": "especifico-11",
+      "decision": "rewritten",
+      "beforeSha256": "1aa54cd501fe0444d9449d91acaaeb5c89c9d19996958ec7e0a121f7750fb5aa",
+      "afterSha256": "27be93bf03b105e955f9d41e8469f58160e756895ea11d2c64f20c140e68b9e9",
+      "source": {
+        "lawId": "ley-10-2015",
+        "anchorId": "ley-10-2015-a3",
+        "reference": "Ley 10/2015, artículo 3",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-5794#a3"
+      },
+      "articleSha256": "cce6e391f9ad19598ee1bdc89df299a5429e959adadfc279291ca9644ad1a78f",
+      "evidence": " grupos, comunidades portadoras, organizaciones y asociaciones ciudadanas en la recreación, transmisión y difusión del patrimonio cultural inmaterial. e) El principio de accesibilidad, que haga posible el conocimiento y disfrute de las manifestaciones culturales inmateriale",
+      "testedPhrase": "recreación, transmisión y difusión",
+      "group": "principios",
+      "difficultyIntent": "intermedia",
+      "optionWords": [
+        {
+          "id": "a",
+          "correct": true,
+          "words": 15
+        },
+        {
+          "id": "b",
+          "correct": false,
+          "words": 15
+        },
+        {
+          "id": "c",
+          "correct": false,
+          "words": 16
+        },
+        {
+          "id": "d",
+          "correct": false,
+          "words": 16
+        }
+      ]
+    },
+    {
+      "id": "m3-corpus-022",
+      "topicId": "especifico-11",
+      "decision": "rewritten",
+      "beforeSha256": "a2c141fe4b75b4851e76e5c3e1a5a4cb0766b4fb75639ecb0c0d7115ebe94aee",
+      "afterSha256": "a4db2773907476d444e49b92bcf73452c7a25eaab3494f90ddffd4c3c2456a61",
+      "source": {
+        "lawId": "ley-10-2015",
+        "anchorId": "ley-10-2015-a4",
+        "reference": "Ley 10/2015, artículo 4",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-5794#a4"
+      },
+      "articleSha256": "8361e3e36d17c446a0c5af2e7167aaa6e93dc7832cf6e81f354f3192d7b3b6da",
+      "evidence": "las facultades de los propietarios o titulares de derechos sobre dichos bienes. Para que puedan darse tales limitaciones será preciso seguir, en su caso, los procedimientos previstos en la Ley 16/1985, de 25 de junio, del Patrimonio Histórico Español, y la correspondiente legisla",
+      "testedPhrase": "Para que puedan darse tales limitaciones",
+      "group": "proteccion",
+      "difficultyIntent": "alta",
+      "optionWords": [
+        {
+          "id": "a",
+          "correct": true,
+          "words": 12
+        },
+        {
+          "id": "b",
+          "correct": false,
+          "words": 13
+        },
+        {
+          "id": "c",
+          "correct": false,
+          "words": 12
+        },
+        {
+          "id": "d",
+          "correct": false,
+          "words": 13
+        }
+      ]
+    },
+    {
+      "id": "m3-pool-024",
+      "topicId": "especifico-11",
+      "decision": "rewritten",
+      "beforeSha256": "f3488656a97ce0f4cd3edff6dfd9822f1ce7932216e6eaaca78b1a9b5a73315e",
+      "afterSha256": "cc4427c34cd16d5bea455760d473bdd94384c648c3695daad5fc5c720544f45c",
+      "source": {
+        "lawId": "ley-16-1985",
+        "anchorId": "ley-16-1985-anoveno",
+        "reference": "Ley 16/1985, artículo noveno",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-12534#anoveno"
+      },
+      "articleSha256": "c8558141800b900987e40781d3276f07318efa2232a1edba5d2330606e0ec282",
+      "evidence": "que tengan reconocido idéntico carácter en el ámbito de una Comunidad Autónoma. Transcurridos tres meses desde la solicitud del informe sin que éste hubiera sido emitido, se entenderá que el dictamen requerido es favorable a la declaración de interés cultural. Cua",
+      "testedPhrase": "Transcurridos tres meses",
+      "group": "proteccion",
+      "difficultyIntent": "alta",
+      "optionWords": [
+        {
+          "id": "a",
+          "correct": true,
+          "words": 12
+        },
+        {
+          "id": "b",
+          "correct": false,
+          "words": 12
+        },
+        {
+          "id": "c",
+          "correct": false,
+          "words": 12
+        },
+        {
+          "id": "d",
+          "correct": false,
+          "words": 12
+        }
+      ]
+    },
+    {
+      "id": "m3-pool-025",
+      "topicId": "especifico-11",
+      "decision": "rewritten",
+      "beforeSha256": "ef1e685b8bc116408ccb5bb25a96aea08c51758fb970635cc3ddb3b15f3cc95e",
+      "afterSha256": "1a8fbd5c2c47165cb13cf7738a2463fc7ffc5c451ab3d47e776fb7b8f40423a0",
+      "source": {
+        "lawId": "ley-10-2015",
+        "anchorId": "ley-10-2015-a3",
+        "reference": "Ley 10/2015, artículo 3",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-5794#a3"
+      },
+      "articleSha256": "cce6e391f9ad19598ee1bdc89df299a5429e959adadfc279291ca9644ad1a78f",
+      "evidence": "ción. El carácter tradicional de las manifestaciones inmateriales de la cultura en ningún caso amparará el desarrollo de acciones que constituyan vulneración del principio de igualdad de género. c) El protagonismo de las comunidades portadoras del patrimonio cult",
+      "testedPhrase": "en ningún caso amparará",
+      "group": "principios",
+      "difficultyIntent": "intermedia",
+      "optionWords": [
+        {
+          "id": "a",
+          "correct": false,
+          "words": 13
+        },
+        {
+          "id": "b",
+          "correct": true,
+          "words": 13
+        },
+        {
+          "id": "c",
+          "correct": false,
+          "words": 13
+        },
+        {
+          "id": "d",
+          "correct": false,
+          "words": 14
+        }
+      ]
+    },
+    {
+      "id": "m3-pool-028",
+      "topicId": "especifico-28",
+      "decision": "rewritten",
+      "beforeSha256": "1a22f1e4f026b79b6a020ab8ce391add03ae95e0fc23654b7f009e1f16e248fd",
+      "afterSha256": "1c94a6827e5f1bb0c04ecd2a3baea17a79867cd5b6c8de94e234913041caf78d",
+      "source": {
+        "lawId": "rdleg-1-1996",
+        "anchorId": "rdleg-1-1996-a14",
+        "reference": "Real Decreto Legislativo 1/1996, artículo 14",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-8930#a14"
+      },
+      "articleSha256": "beea9f342decee74bade6472d449c11b2182590847ebcd6a3e2befcd43812f6f",
+      "evidence": "tar el derecho de divulgación o cualquier otro que le corresponda. Este derecho no permitirá exigir el desplazamiento de la obra y el acceso a la misma se llevará a efecto en el lugar y forma que ocasionen menos incomodidades al poseedor, al que se indemnizará, en su caso, por los daños ",
+      "testedPhrase": "no permitirá exigir el desplazamiento de la obra",
+      "group": "derechos",
+      "difficultyIntent": "alta",
+      "optionWords": [
+        {
+          "id": "a",
+          "correct": false,
+          "words": 15
+        },
+        {
+          "id": "b",
+          "correct": true,
+          "words": 14
+        },
+        {
+          "id": "c",
+          "correct": false,
+          "words": 14
+        },
+        {
+          "id": "d",
+          "correct": false,
+          "words": 14
+        }
+      ]
+    },
+    {
+      "id": "m3-pool-029",
+      "topicId": "especifico-28",
+      "decision": "rewritten",
+      "beforeSha256": "da5a4e920d8d07af9a03a5af0e293dd9b7ac2ce2452176d2d239140acbf9ffaf",
+      "afterSha256": "469ae2fc0b8a5384dd0511cd996a3b3b692b689c19e3146fbf9898a2878b7493",
+      "source": {
+        "lawId": "rdleg-1-1996",
+        "anchorId": "rdleg-1-1996-a17",
+        "reference": "Real Decreto Legislativo 1/1996, artículo 17",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-8930#a17"
+      },
+      "articleSha256": "78c268ba61faaf285041ac5570d45a194c08d5a2837fd1a1a8557ad401665c2d",
+      "evidence": "echos de reproducción, distribución, comunicación pública y transformación, que no podrán ser realizadas sin su autorización, salvo en los casos previstos en la presente Ley.",
+      "testedPhrase": "no podrán ser realizadas sin su autorización",
+      "group": "derechos",
+      "difficultyIntent": "intermedia",
+      "optionWords": [
+        {
+          "id": "a",
+          "correct": false,
+          "words": 11
+        },
+        {
+          "id": "b",
+          "correct": false,
+          "words": 14
+        },
+        {
+          "id": "c",
+          "correct": true,
+          "words": 12
+        },
+        {
+          "id": "d",
+          "correct": false,
+          "words": 14
+        }
+      ]
+    },
+    {
+      "id": "ref-extra3-11-01",
+      "topicId": "especifico-11",
+      "decision": "retired",
+      "beforeSha256": "14a5c917228de3d327e1b61c143f3f8544997ffd3a816b0c19a17abd4343c9cd",
+      "afterSha256": "f23ca746c55586ead5c0e182ba5af46a0e731ba072395378a4f8882dbb80ab51",
+      "source": {
+        "kind": "referencia",
+        "sourceId": "anuario-cultura-2024",
+        "file": "sources/fuente-anuario-estadisticas-2024.html",
+        "author": "Ministerio de Cultura · División de Estadística y Estudios",
+        "edition": "Anuario de Estadísticas Culturales 2024",
+        "url": "https://www.cultura.gob.es/servicios-al-ciudadano/estadisticas/cultura/mc/aec.html",
+        "anchorId": "anuario-cultura-2024-s11-museos-y-colecciones-museogr-f-01",
+        "reference": "Museos y colecciones museográficas, párrafo 1",
+        "locator": "Museos y colecciones museográficas, párrafo 1"
+      },
+      "reason": "Fuente estadística o de planificación, no precepto legal de estos temas. Se conserva para historial y sesiones guardadas, pero no se selecciona en nuevos tests."
+    },
+    {
+      "id": "ref-extra3-11-02",
+      "topicId": "especifico-11",
+      "decision": "retired",
+      "beforeSha256": "2c11bc2284f7e5f6df9700294213a937822209888ad89d8ed9886bf4f935648b",
+      "afterSha256": "ce8a77bbba68fec2dd029ec87205628c96093ec3cf3ab7e2425d268d73d46060",
+      "source": {
+        "kind": "referencia",
+        "sourceId": "anuario-cultura-2024",
+        "file": "sources/fuente-anuario-estadisticas-2024.html",
+        "author": "Ministerio de Cultura · División de Estadística y Estudios",
+        "edition": "Anuario de Estadísticas Culturales 2024",
+        "url": "https://www.cultura.gob.es/servicios-al-ciudadano/estadisticas/cultura/mc/aec.html",
+        "anchorId": "anuario-cultura-2024-s11-museos-y-colecciones-museogr-f-01",
+        "reference": "Museos y colecciones museográficas, párrafo 1",
+        "locator": "Museos y colecciones museográficas, párrafo 1"
+      },
+      "reason": "Fuente estadística o de planificación, no precepto legal de estos temas. Se conserva para historial y sesiones guardadas, pero no se selecciona en nuevos tests."
+    },
+    {
+      "id": "ref-extra3-11-03",
+      "topicId": "especifico-11",
+      "decision": "retired",
+      "beforeSha256": "00b354877d55329d4f9a8d118853098a73382b9089b36cda30b185f63ccc7d4f",
+      "afterSha256": "87d813ebde39d8892fe95505225e898f391cfe76f07b5e56fff37601622da91c",
+      "source": {
+        "kind": "referencia",
+        "sourceId": "anuario-cultura-2024",
+        "file": "sources/fuente-anuario-estadisticas-2024.html",
+        "author": "Ministerio de Cultura · División de Estadística y Estudios",
+        "edition": "Anuario de Estadísticas Culturales 2024",
+        "url": "https://www.cultura.gob.es/servicios-al-ciudadano/estadisticas/cultura/mc/aec.html",
+        "anchorId": "anuario-cultura-2024-s11-museos-y-colecciones-museogr-f-01",
+        "reference": "Museos y colecciones museográficas, párrafo 1",
+        "locator": "Museos y colecciones museográficas, párrafo 1"
+      },
+      "reason": "Fuente estadística o de planificación, no precepto legal de estos temas. Se conserva para historial y sesiones guardadas, pero no se selecciona en nuevos tests."
+    },
+    {
+      "id": "ref-extra3-28-01",
+      "topicId": "especifico-28",
+      "decision": "retired",
+      "beforeSha256": "a16902a0a41cc0f1e537109ba103433149d7e5dd47c73517284d658d3dfebf5c",
+      "afterSha256": "f1e1e9b8689e0f72e0143136cf8a166d550df60d7a00bbab7565ab90a7d262e5",
+      "source": {
+        "kind": "referencia",
+        "sourceId": "anuario-cultura-2024",
+        "file": "sources/fuente-anuario-estadisticas-2024.html",
+        "author": "Ministerio de Cultura · División de Estadística y Estudios",
+        "edition": "Anuario de Estadísticas Culturales 2024",
+        "url": "https://www.cultura.gob.es/servicios-al-ciudadano/estadisticas/cultura/mc/aec.html",
+        "anchorId": "anuario-cultura-2024-s05-propiedad-01",
+        "reference": "Propiedad intelectual, párrafo 1",
+        "locator": "Propiedad intelectual, párrafo 1"
+      },
+      "reason": "Fuente estadística o de planificación, no precepto legal de estos temas. Se conserva para historial y sesiones guardadas, pero no se selecciona en nuevos tests."
+    },
+    {
+      "id": "ref-extra3-28-02",
+      "topicId": "especifico-28",
+      "decision": "retired",
+      "beforeSha256": "bc3a9f2aa9216eaedb952c3765ad224ba98b698607256edcb8c10f3fb2e79357",
+      "afterSha256": "a02b00cefe87422706644dbadc7d37276abf4e0319f9d2d779778ac2faa8b871",
+      "source": {
+        "kind": "referencia",
+        "sourceId": "componente-24",
+        "file": "sources/fuente-componente-24.html",
+        "author": "Gobierno de España · Plan de Recuperación, Transformación y Resiliencia",
+        "edition": "Componente 24: Revalorización de la industria cultural",
+        "url": "https://planderecuperacion.gob.es/politicas-y-componentes/componente-24-revalorizacion-de-la-industria-cultural",
+        "anchorId": "componente-24-sec-3",
+        "reference": "Detalle de la reforma C24.R2",
+        "locator": "Detalle de la reforma C24.R2"
+      },
+      "reason": "Fuente estadística o de planificación, no precepto legal de estos temas. Se conserva para historial y sesiones guardadas, pero no se selecciona en nuevos tests."
+    },
+    {
+      "id": "m3-reinforce-20260801-011-01",
+      "topicId": "especifico-11",
+      "decision": "retired",
+      "beforeSha256": "abf102b3bfe32c7bbf2aeb018118326541e28242d2caa50e1457d45c79834c08",
+      "afterSha256": "6416daecbcb52add5331b7d1c79f189eff75d3b1fc572ee3356800dcea08b867",
+      "source": {
+        "kind": "referencia",
+        "sourceId": "anuario-cultura-2024",
+        "file": "sources/fuente-anuario-estadisticas-2024.html",
+        "author": "Ministerio de Cultura · División de Estadística y Estudios",
+        "edition": "Anuario de Estadísticas Culturales 2024",
+        "url": "https://www.cultura.gob.es/servicios-al-ciudadano/estadisticas/cultura/mc/aec.html",
+        "anchorId": "anuario-cultura-2024-s11-museos-y-colecciones-museogr-f-01",
+        "reference": "Museos y colecciones museográficas, párrafo 1",
+        "locator": "Museos y colecciones museográficas, párrafo 1"
+      },
+      "reason": "Fuente estadística o de planificación, no precepto legal de estos temas. Se conserva para historial y sesiones guardadas, pero no se selecciona en nuevos tests."
+    },
+    {
+      "id": "m3-reinforce-20260801-011-02",
+      "topicId": "especifico-11",
+      "decision": "retired",
+      "beforeSha256": "0f7ec0f55ea7e973f332a4fd178f44239ecc7633a0925fa9a5763b66a5ced195",
+      "afterSha256": "d2460391da4a830b6ed276acbb366e7d0d15e4c42905c72f4f09e275038e21ea",
+      "source": {
+        "kind": "referencia",
+        "sourceId": "anuario-cultura-2024",
+        "file": "sources/fuente-anuario-estadisticas-2024.html",
+        "author": "Ministerio de Cultura · División de Estadística y Estudios",
+        "edition": "Anuario de Estadísticas Culturales 2024",
+        "url": "https://www.cultura.gob.es/servicios-al-ciudadano/estadisticas/cultura/mc/aec.html",
+        "anchorId": "anuario-cultura-2024-s11-museos-y-colecciones-museogr-f-01",
+        "reference": "Museos y colecciones museográficas, párrafo 1",
+        "locator": "Museos y colecciones museográficas, párrafo 1"
+      },
+      "reason": "Fuente estadística o de planificación, no precepto legal de estos temas. Se conserva para historial y sesiones guardadas, pero no se selecciona en nuevos tests."
+    },
+    {
+      "id": "m3-reinforce-20260801-028-01",
+      "topicId": "especifico-28",
+      "decision": "retired",
+      "beforeSha256": "002e1abd6d965b0a2f00ca06f60eca9a01fac7525c326a8caad96237392aa5e0",
+      "afterSha256": "a49b6409cb5ce8c49052652995ccda8970c987023a49f7d688be706dc3992f22",
+      "source": {
+        "kind": "referencia",
+        "sourceId": "componente-24",
+        "file": "sources/fuente-componente-24.html",
+        "author": "Gobierno de España · Plan de Recuperación, Transformación y Resiliencia",
+        "edition": "Componente 24: Revalorización de la industria cultural",
+        "url": "https://planderecuperacion.gob.es/politicas-y-componentes/componente-24-revalorizacion-de-la-industria-cultural",
+        "anchorId": "componente-24-sec-3",
+        "reference": "Detalle sobre cada reforma/inversión del componente",
+        "locator": "Detalle sobre cada reforma/inversión del componente"
+      },
+      "reason": "Fuente estadística o de planificación, no precepto legal de estos temas. Se conserva para historial y sesiones guardadas, pero no se selecciona en nuevos tests."
+    },
+    {
+      "id": "m3-reinforce-20260801-028-02",
+      "topicId": "especifico-28",
+      "decision": "retired",
+      "beforeSha256": "79331e14169c7f267c73a2ff08510690dcf39b28a807673a85bf8dd52939bca0",
+      "afterSha256": "c464744cc72e58a766a68c3e18ae2e512132e2c9ccf34ed0417ff4f3d2aaa3bc",
+      "source": {
+        "kind": "referencia",
+        "sourceId": "anuario-cultura-2024",
+        "file": "sources/fuente-anuario-estadisticas-2024.html",
+        "author": "Ministerio de Cultura · División de Estadística y Estudios",
+        "edition": "Anuario de Estadísticas Culturales 2024",
+        "url": "https://www.cultura.gob.es/servicios-al-ciudadano/estadisticas/cultura/mc/aec.html",
+        "anchorId": "anuario-cultura-2024-s05-propiedad-01",
+        "reference": "Propiedad intelectual, párrafo 1",
+        "locator": "Propiedad intelectual, párrafo 1"
+      },
+      "reason": "Fuente estadística o de planificación, no precepto legal de estos temas. Se conserva para historial y sesiones guardadas, pero no se selecciona en nuevos tests."
+    },
+    {
+      "id": "m3-pci-20261203-01",
+      "topicId": "especifico-11",
+      "decision": "rewritten",
+      "beforeSha256": "72cea2b24857e8504eaff1b3d06ac4bcf294091f1f83b3128e7f048626add331",
+      "afterSha256": "ff9b2079cebe6b787b3f37f066cb69697a1dbd43a46fedc556bc34f57a01a8ad",
+      "source": {
+        "lawId": "ley-10-2015",
+        "anchorId": "ley-10-2015-a2",
+        "reference": "Ley 10/2015 · artículo 2",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-5794#a2"
+      },
+      "articleSha256": "7f678875d33072f0813f9fac1ef80ac70ebfe02eb98a3d19725592a83bfd8e19",
+      "evidence": "s y técnicas que las comunidades, los grupos y en algunos casos los individuos, reconozcan como parte integrante de su patrimonio cultural, y en particular: a) Tradiciones y expresiones orales, incluidas las modalidades y particularidades lingüísticas como vehículo del patrimonio cultural inmateri",
+      "testedPhrase": "reconozcan como parte integrante de su patrimonio cultural",
+      "group": "concepto",
+      "difficultyIntent": "intermedia",
+      "optionWords": [
+        {
+          "id": "a",
+          "correct": true,
+          "words": 16
+        },
+        {
+          "id": "b",
+          "correct": false,
+          "words": 12
+        },
+        {
+          "id": "c",
+          "correct": false,
+          "words": 13
+        },
+        {
+          "id": "d",
+          "correct": false,
+          "words": 14
+        }
+      ]
+    },
+    {
+      "id": "m3-pci-20261203-02",
+      "topicId": "especifico-11",
+      "decision": "rewritten",
+      "beforeSha256": "f379727d49089ddb90bc7ab9e6aa8aa4c285c18f047d4fafbade66b884f8d0dc",
+      "afterSha256": "8e6ff31faf96f87f963a47cb3330687251f33aaee2e32f8a4a66596f7d6718fd",
+      "source": {
+        "lawId": "ley-10-2015",
+        "anchorId": "ley-10-2015-a2",
+        "reference": "Ley 10/2015 · artículo 2",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-5794#a2"
+      },
+      "articleSha256": "7f678875d33072f0813f9fac1ef80ac70ebfe02eb98a3d19725592a83bfd8e19",
+      "evidence": "taciones, expresiones, conocimientos y técnicas que las comunidades, los grupos y en algunos casos los individuos, reconozcan como parte integrante de su patrimonio cultural, y en particular: a) Tradiciones y expresiones orales, incluidas las modalidades y particularidades",
+      "testedPhrase": "y en algunos casos los individuos",
+      "group": "concepto",
+      "difficultyIntent": "intermedia",
+      "optionWords": [
+        {
+          "id": "a",
+          "correct": false,
+          "words": 7
+        },
+        {
+          "id": "b",
+          "correct": true,
+          "words": 7
+        },
+        {
+          "id": "c",
+          "correct": false,
+          "words": 7
+        },
+        {
+          "id": "d",
+          "correct": false,
+          "words": 7
+        }
+      ]
+    },
+    {
+      "id": "m3-pci-20261203-03",
+      "topicId": "especifico-11",
+      "decision": "rewritten",
+      "beforeSha256": "199182f9de57b43c1e4059044b8522496087674cc92f8ccab22e9352e2dfea38",
+      "afterSha256": "14da9e2f97a34156caf7ec3830fb18af64b529bd02050016ecae1dab853843ee",
+      "source": {
+        "lawId": "ley-10-2015",
+        "anchorId": "ley-10-2015-a2",
+        "reference": "Ley 10/2015 · artículo 2",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-5794#a2"
+      },
+      "articleSha256": "7f678875d33072f0813f9fac1ef80ac70ebfe02eb98a3d19725592a83bfd8e19",
+      "evidence": "rios; b) artes del espectáculo; c) usos sociales, rituales y actos festivos; d) conocimientos y usos relacionados con la naturaleza y el universo; e) técnicas artesanales tradicionales; f) gastronomía, elaboraciones culinarias y alimentación; g) aprovechamientos específicos de los paisajes naturales; h) ",
+      "testedPhrase": "conocimientos y usos relacionados con la naturaleza y el universo",
+      "group": "concepto",
+      "difficultyIntent": "intermedia",
+      "optionWords": [
+        {
+          "id": "a",
+          "correct": false,
+          "words": 6
+        },
+        {
+          "id": "b",
+          "correct": false,
+          "words": 6
+        },
+        {
+          "id": "c",
+          "correct": true,
+          "words": 5
+        },
+        {
+          "id": "d",
+          "correct": false,
+          "words": 6
+        }
+      ]
+    },
+    {
+      "id": "m3-pci-20261203-04",
+      "topicId": "especifico-11",
+      "decision": "rewritten",
+      "beforeSha256": "3ca477623d913ab385bcf6c0ca10a583f494fe169d9ae4b3015889ab767b8580",
+      "afterSha256": "569b7209ee29cf5055876db941c0b9ec0f201cba3ffd154c2f740cc42646f915",
+      "source": {
+        "lawId": "ley-10-2015",
+        "anchorId": "ley-10-2015-a2",
+        "reference": "Ley 10/2015 · artículo 2",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-5794#a2"
+      },
+      "articleSha256": "7f678875d33072f0813f9fac1ef80ac70ebfe02eb98a3d19725592a83bfd8e19",
+      "evidence": "ados con la naturaleza y el universo; e) técnicas artesanales tradicionales; f) gastronomía, elaboraciones culinarias y alimentación; g) aprovechamientos específicos de los paisajes naturales; h) formas de socialización colectiva y organizaciones; i) manifestaciones sonoras, música y danza t",
+      "testedPhrase": "gastronomía, elaboraciones culinarias y alimentación",
+      "group": "concepto",
+      "difficultyIntent": "intermedia",
+      "optionWords": [
+        {
+          "id": "a",
+          "correct": false,
+          "words": 5
+        },
+        {
+          "id": "b",
+          "correct": false,
+          "words": 6
+        },
+        {
+          "id": "c",
+          "correct": false,
+          "words": 6
+        },
+        {
+          "id": "d",
+          "correct": true,
+          "words": 5
+        }
+      ]
+    },
+    {
+      "id": "m3-pci-20261203-05",
+      "topicId": "especifico-11",
+      "decision": "rewritten",
+      "beforeSha256": "cf219596c0d6fa2831071fbf4649deaea5eb09ef846309fc21c0075c0d8606a6",
+      "afterSha256": "6400e192d6fd1c3dfae513f66872a28cf845d6fb95f0d546063c9612c50f451d",
+      "source": {
+        "lawId": "ley-10-2015",
+        "anchorId": "ley-10-2015-a2",
+        "reference": "Ley 10/2015 · artículo 2",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-5794#a2"
+      },
+      "articleSha256": "7f678875d33072f0813f9fac1ef80ac70ebfe02eb98a3d19725592a83bfd8e19",
+      "evidence": "ades lingüísticas como vehículo del patrimonio cultural inmaterial; así como la toponimia tradicional como instrumento para la concreción de la denominación geográfica de los territorios; b) artes del espectáculo; c) usos sociales, rituales y actos festivos; d) conocimientos y ",
+      "testedPhrase": "toponimia tradicional como instrumento",
+      "group": "concepto",
+      "difficultyIntent": "intermedia",
+      "optionWords": [
+        {
+          "id": "a",
+          "correct": true,
+          "words": 14
+        },
+        {
+          "id": "b",
+          "correct": false,
+          "words": 14
+        },
+        {
+          "id": "c",
+          "correct": false,
+          "words": 13
+        },
+        {
+          "id": "d",
+          "correct": false,
+          "words": 14
+        }
+      ]
+    },
+    {
+      "id": "m3-pci-20261203-06",
+      "topicId": "especifico-11",
+      "decision": "rewritten",
+      "beforeSha256": "a3e02e23f89205d4e4a0503f2ccb7a6bb5cdaac233c18acb76cda14167f79121",
+      "afterSha256": "450235c55f5954562a5fe4009c310a647ce30167efc26f59612b74c70aecac7a",
+      "source": {
+        "lawId": "ley-10-2015",
+        "anchorId": "ley-10-2015-a2",
+        "reference": "Ley 10/2015 · artículo 2",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-5794#a2"
+      },
+      "articleSha256": "7f678875d33072f0813f9fac1ef80ac70ebfe02eb98a3d19725592a83bfd8e19",
+      "evidence": "s paisajes naturales; h) formas de socialización colectiva y organizaciones; i) manifestaciones sonoras, música y danza tradicional.",
+      "testedPhrase": "manifestaciones sonoras, música y danza tradicional",
+      "group": "concepto",
+      "difficultyIntent": "intermedia",
+      "optionWords": [
+        {
+          "id": "a",
+          "correct": false,
+          "words": 10
+        },
+        {
+          "id": "b",
+          "correct": true,
+          "words": 9
+        },
+        {
+          "id": "c",
+          "correct": false,
+          "words": 10
+        },
+        {
+          "id": "d",
+          "correct": false,
+          "words": 9
+        }
+      ]
+    },
+    {
+      "id": "m3-pci-20261203-07",
+      "topicId": "especifico-11",
+      "decision": "rewritten",
+      "beforeSha256": "fe7c63c807ef7e9c39841e05e9926aea2ab1dd1c7a21292dda3c3521db140e88",
+      "afterSha256": "bbacf0be9d5640f7e9afef038266d3f9647e34165479da25b05f7c9a6c8d7b16",
+      "source": {
+        "lawId": "ley-10-2015",
+        "anchorId": "ley-10-2015-a3",
+        "reference": "Ley 10/2015 · artículo 3",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-5794#a3"
+      },
+      "articleSha256": "cce6e391f9ad19598ee1bdc89df299a5429e959adadfc279291ca9644ad1a78f",
+      "evidence": "dinamismo inherente al patrimonio cultural inmaterial, que por naturaleza es un patrimonio vivo, recreado y experimentado en tiempo presente y responde a prácticas en continuo cambio, protagonizadas por los individuos y los grupos y comunidades. h) La sostenibilidad de las manifes",
+      "testedPhrase": "patrimonio vivo, recreado y experimentado",
+      "group": "principios",
+      "difficultyIntent": "intermedia",
+      "optionWords": [
+        {
+          "id": "a",
+          "correct": false,
+          "words": 13
+        },
+        {
+          "id": "b",
+          "correct": false,
+          "words": 13
+        },
+        {
+          "id": "c",
+          "correct": true,
+          "words": 14
+        },
+        {
+          "id": "d",
+          "correct": false,
+          "words": 17
+        }
+      ]
+    },
+    {
+      "id": "m3-pci-20261203-08",
+      "topicId": "especifico-11",
+      "decision": "rewritten",
+      "beforeSha256": "652b145acbd72543848aaae13ae1b217ffa9be57dea89d39d0fcc78dc8f836f0",
+      "afterSha256": "f84d184dcfe74e472d97236eeda1856d5e4431cc87379d82e4b756ac5e3db241",
+      "source": {
+        "lawId": "ley-10-2015",
+        "anchorId": "ley-10-2015-a3",
+        "reference": "Ley 10/2015 · artículo 3",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-5794#a3"
+      },
+      "articleSha256": "cce6e391f9ad19598ee1bdc89df299a5429e959adadfc279291ca9644ad1a78f",
+      "evidence": "mentos culturales ajenas a las comunidades portadoras y gestoras de las mismas. Las actividades turísticas nunca deberán vulnerar las características esenciales ni el desarrollo propio de las manifestaciones, a fin de que pueda compatibilizarse su apropiación y disfrute público con el res",
+      "testedPhrase": "Las actividades turísticas nunca deberán vulnerar",
+      "group": "principios",
+      "difficultyIntent": "intermedia",
+      "optionWords": [
+        {
+          "id": "a",
+          "correct": false,
+          "words": 13
+        },
+        {
+          "id": "b",
+          "correct": false,
+          "words": 14
+        },
+        {
+          "id": "c",
+          "correct": false,
+          "words": 14
+        },
+        {
+          "id": "d",
+          "correct": true,
+          "words": 12
+        }
+      ]
+    },
+    {
+      "id": "m3-pci-20261203-09",
+      "topicId": "especifico-11",
+      "decision": "rewritten",
+      "beforeSha256": "3a146c8e536b8e93da57f9081434a2dce3911a7dd8eb5dcbacb6fbfccc6b735e",
+      "afterSha256": "e9a1bb122af93fb22c3dbc68baabce0aae5f2616c48cd3ea1ccc1ede10801dda",
+      "source": {
+        "lawId": "ley-10-2015",
+        "anchorId": "ley-10-2015-a4",
+        "reference": "Ley 10/2015 · artículo 4",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-5794#a4"
+      },
+      "articleSha256": "8361e3e36d17c446a0c5af2e7167aaa6e93dc7832cf6e81f354f3192d7b3b6da",
+      "evidence": "uebles asociados intrínsecamente a aquél, siempre que esa protección permita su mantenimiento, evolución y uso habitual, sin perjuicio de las medidas singulares que, para la protección de dichos bienes muebles e inmuebles, puedan establecerse a tenor de lo dispuesto en la Ley 16",
+      "testedPhrase": "mantenimiento, evolución y uso habitual",
+      "group": "proteccion",
+      "difficultyIntent": "intermedia",
+      "optionWords": [
+        {
+          "id": "a",
+          "correct": true,
+          "words": 6
+        },
+        {
+          "id": "b",
+          "correct": false,
+          "words": 6
+        },
+        {
+          "id": "c",
+          "correct": false,
+          "words": 7
+        },
+        {
+          "id": "d",
+          "correct": false,
+          "words": 8
+        }
+      ]
+    },
+    {
+      "id": "m3-pci-20261203-10",
+      "topicId": "especifico-11",
+      "decision": "rewritten",
+      "beforeSha256": "c6ef39c11b2671cda3bc2740d3498b218024921f8c51dbef3d223cb54acf8bfc",
+      "afterSha256": "7f2c9e0553987956527f53c9360511df5a1040b1e817c5b34a6ad0da5a6ea432",
+      "source": {
+        "lawId": "ley-10-2015",
+        "anchorId": "ley-10-2015-a5",
+        "reference": "Ley 10/2015 · artículo 5",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-5794#a5"
+      },
+      "articleSha256": "fc22b5d6aab5b5b315eb3ffcb062f59c02acaa7e9f22eae1872a37a8ded6d9cd",
+      "evidence": "ue la salida al exterior del bien material soporte del bien cultural inmaterial impida o desnaturalice el desenvolvimiento normal de la práctica cultural o de los valores para su comunidad de origen de que éste es portador.",
+      "testedPhrase": "impida o desnaturalice el desenvolvimiento normal",
+      "group": "proteccion",
+      "difficultyIntent": "intermedia",
+      "optionWords": [
+        {
+          "id": "a",
+          "correct": false,
+          "words": 17
+        },
+        {
+          "id": "b",
+          "correct": true,
+          "words": 17
+        },
+        {
+          "id": "c",
+          "correct": false,
+          "words": 16
+        },
+        {
+          "id": "d",
+          "correct": false,
+          "words": 16
+        }
+      ]
+    },
+    {
+      "id": "m3-pci-20261203-11",
+      "topicId": "especifico-11",
+      "decision": "rewritten",
+      "beforeSha256": "5fc58fe6cc2119cb5853111a7287fc85c304c9cd01f1f36c3097ee3bcf75e3cc",
+      "afterSha256": "686ef361cbb3204754fcd3b08da76c0ddc3230cfbd92d92ed8c21de0b71a0b29",
+      "source": {
+        "lawId": "ley-10-2015",
+        "anchorId": "ley-10-2015-a6",
+        "reference": "Ley 10/2015 · artículo 6",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-5794#a6"
+      },
+      "articleSha256": "5f091ba75110d33e23f03f3f3037ea3dded5b01f7febffbb9f33a0b78793728d",
+      "evidence": "cimientos, oficios y técnicas tradicionales en previsible peligro de extinción, apoyando y coordinando iniciativas públicas y privadas, y mediante la aplicación a estas actividades de medidas de fomento e incentivos fiscales que les puedan resultar de aplicación, en los términos que establezca",
+      "testedPhrase": "apoyando y coordinando iniciativas públicas y privadas",
+      "group": "proteccion",
+      "difficultyIntent": "intermedia",
+      "optionWords": [
+        {
+          "id": "a",
+          "correct": false,
+          "words": 12
+        },
+        {
+          "id": "b",
+          "correct": false,
+          "words": 16
+        },
+        {
+          "id": "c",
+          "correct": true,
+          "words": 14
+        },
+        {
+          "id": "d",
+          "correct": false,
+          "words": 12
+        }
+      ]
+    },
+    {
+      "id": "m3-pci-20261203-12",
+      "topicId": "especifico-11",
+      "decision": "rewritten",
+      "beforeSha256": "a6333a57f15a7cac5c43a5a5782c833df0fae7340fc25b91a3b9c9e193ae3f23",
+      "afterSha256": "04eddb93746692bbdb568a54e040487c9dc564d0a8105aed0d52f5fcdb8c5375",
+      "source": {
+        "lawId": "ley-10-2015",
+        "anchorId": "ley-10-2015-a7",
+        "reference": "Ley 10/2015 · artículo 7",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-5794#a7"
+      },
+      "articleSha256": "ea3b08f07df63cf2bf9b9f2d7edd89a7ecea0e112cb815c62a2392e66bdca323",
+      "evidence": "terial entre los contenidos de sus enseñanzas respectivas y en los programas de formación permanente del profesorado de la educación básica. 2. El Gobierno, a partir del respeto a la autonomía universitaria y en colaboración con las Comunidades Autónomas y el Consejo de Universidades, promoverá, en",
+      "testedPhrase": "formación permanente del profesorado de la educación básica",
+      "group": "proteccion",
+      "difficultyIntent": "intermedia",
+      "optionWords": [
+        {
+          "id": "a",
+          "correct": false,
+          "words": 16
+        },
+        {
+          "id": "b",
+          "correct": false,
+          "words": 16
+        },
+        {
+          "id": "c",
+          "correct": false,
+          "words": 16
+        },
+        {
+          "id": "d",
+          "correct": true,
+          "words": 18
+        }
+      ]
+    },
+    {
+      "id": "m3-pci-20261203-13",
+      "topicId": "especifico-11",
+      "decision": "rewritten",
+      "beforeSha256": "29056acf44a07b78342df65fa9023274fa68f311d4813ff0134f92044e945172",
+      "afterSha256": "7dc63587ca520b36e2b10d9a8c8bb216cf8a0f72cf2c3f2ded243782289afcac",
+      "source": {
+        "lawId": "ley-10-2015",
+        "anchorId": "ley-10-2015-a9",
+        "reference": "Ley 10/2015 · artículo 9",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-5794#a9"
+      },
+      "articleSha256": "bcf715a4112195778c5a9dda5fa4052266a40ef7758d0b15de27de9c3387e0c0",
+      "evidence": "iempre que esas acciones no vulneren la esencia y características de los bienes ni los derechos de terceros sobre los mismos y sin perjuicio del respeto a los usos consuetudinarios de las mismas.",
+      "testedPhrase": "ni los derechos de terceros",
+      "group": "principios",
+      "difficultyIntent": "intermedia",
+      "optionWords": [
+        {
+          "id": "a",
+          "correct": true,
+          "words": 13
+        },
+        {
+          "id": "b",
+          "correct": false,
+          "words": 14
+        },
+        {
+          "id": "c",
+          "correct": false,
+          "words": 12
+        },
+        {
+          "id": "d",
+          "correct": false,
+          "words": 13
+        }
+      ]
+    },
+    {
+      "id": "m3-pci-20261203-14",
+      "topicId": "especifico-11",
+      "decision": "rewritten",
+      "beforeSha256": "6585b3c5fbb6df252538bd1d3a2a73a0602b1df822fbcb983f75784d99222bfd",
+      "afterSha256": "0d363d38ae880f963484e3a671cfc785fadae83b34b72b1cc23e5529b24dab36",
+      "source": {
+        "lawId": "ley-10-2015",
+        "anchorId": "ley-10-2015-a12",
+        "reference": "Ley 10/2015 · artículo 12",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-5794#a12"
+      },
+      "articleSha256": "07e80367c8ee1569c143326f3240d35aeb2184dfe9d7ba553b700102f7e4717d",
+      "evidence": "ación cultural, al ser expresión de la historia compartida con otros países. 2. Por Real Decreto podrá otorgarse una singular protección a los bienes culturales inmateriales anteriormente citados, mediante su declaración como Manifestación Representativa del Patrimonio Cu",
+      "testedPhrase": "Por Real Decreto podrá otorgarse",
+      "group": "instrumentos",
+      "difficultyIntent": "intermedia",
+      "optionWords": [
+        {
+          "id": "a",
+          "correct": false,
+          "words": 10
+        },
+        {
+          "id": "b",
+          "correct": true,
+          "words": 10
+        },
+        {
+          "id": "c",
+          "correct": false,
+          "words": 11
+        },
+        {
+          "id": "d",
+          "correct": false,
+          "words": 11
+        }
+      ]
+    },
+    {
+      "id": "m3-pci-20261203-15",
+      "topicId": "especifico-11",
+      "decision": "rewritten",
+      "beforeSha256": "7f770fb49da958f415359ad3979c4521406e0860f24aaef30c548a99d021df10",
+      "afterSha256": "94f080abe8e44072851738ec332f260549da7f7e4d68bd0dc1fcf4e925b14069",
+      "source": {
+        "lawId": "ley-10-2015",
+        "anchorId": "ley-10-2015-a12",
+        "reference": "Ley 10/2015 · artículo 12",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-5794#a12"
+      },
+      "articleSha256": "07e80367c8ee1569c143326f3240d35aeb2184dfe9d7ba553b700102f7e4717d",
+      "evidence": "prever acuerdos de colaboración entre el Estado y las Comunidades Autónomas. 4. El procedimiento se iniciará de oficio por el Ministerio de Educación, Cultura y Deporte, bien por propia iniciativa, a petición razonada de una o más Comunidades Autónomas o por petición motivada d",
+      "testedPhrase": "El procedimiento se iniciará de oficio",
+      "group": "instrumentos",
+      "difficultyIntent": "alta",
+      "optionWords": [
+        {
+          "id": "a",
+          "correct": false,
+          "words": 13
+        },
+        {
+          "id": "b",
+          "correct": false,
+          "words": 11
+        },
+        {
+          "id": "c",
+          "correct": true,
+          "words": 11
+        },
+        {
+          "id": "d",
+          "correct": false,
+          "words": 13
+        }
+      ]
+    },
+    {
+      "id": "m3-pci-20261203-16",
+      "topicId": "especifico-11",
+      "decision": "rewritten",
+      "beforeSha256": "e77319e6e864ee67ac5750912befc867dd0cf8a921f474d8990ca88fec501aa8",
+      "afterSha256": "4a376550320bb7dea02cc5a7fe3ec7b1aaa4537a504096e6c34babc360c1b377",
+      "source": {
+        "lawId": "ley-10-2015",
+        "anchorId": "ley-10-2015-a13",
+        "reference": "Ley 10/2015 · artículo 13",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-5794#a13"
+      },
+      "articleSha256": "2bcf49426323e0341e083feb98757346841801eab652396f08dda2d61600d3f1",
+      "evidence": " de 17 de noviembre, General de Subvenciones. 4. El Plan tendrá una vigencia de diez años y se revisará transcurridos los cinco primeros.",
+      "testedPhrase": "diez años",
+      "group": "instrumentos",
+      "difficultyIntent": "intermedia",
+      "optionWords": [
+        {
+          "id": "a",
+          "correct": false,
+          "words": 10
+        },
+        {
+          "id": "b",
+          "correct": false,
+          "words": 10
+        },
+        {
+          "id": "c",
+          "correct": false,
+          "words": 10
+        },
+        {
+          "id": "d",
+          "correct": true,
+          "words": 10
+        }
+      ]
+    },
+    {
+      "id": "m3-pci-20261203-17",
+      "topicId": "especifico-11",
+      "decision": "rewritten",
+      "beforeSha256": "3ac65fdcc2f7b184520ef7c549a557c63882b01f936556a004ff73adef30ed76",
+      "afterSha256": "0fddfad0ffd66377e11dab8af6a60b099ecbee1f2afb0e524129909b55aabf6a",
+      "source": {
+        "lawId": "ley-10-2015",
+        "anchorId": "ley-10-2015-a14",
+        "reference": "Ley 10/2015 · artículo 14",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-5794#a14"
+      },
+      "articleSha256": "c925f97c9beac5090410c86d21677c3db266091f6c4c2eef68930580a597344d",
+      "evidence": " bienes culturales inmateriales declarados por las Comunidades Autónomas con el máximo grado de protección, así como los protegidos por la Administración General del Estado bajo la categoría de Manifestación Representativa del Patrimonio Cultural Inmaterial. 4. El G",
+      "testedPhrase": "máximo grado de protección",
+      "group": "instrumentos",
+      "difficultyIntent": "intermedia",
+      "optionWords": [
+        {
+          "id": "a",
+          "correct": true,
+          "words": 13
+        },
+        {
+          "id": "b",
+          "correct": false,
+          "words": 13
+        },
+        {
+          "id": "c",
+          "correct": false,
+          "words": 12
+        },
+        {
+          "id": "d",
+          "correct": false,
+          "words": 11
+        }
+      ]
+    },
+    {
+      "id": "m3-pci-20261203-18",
+      "topicId": "especifico-11",
+      "decision": "rewritten",
+      "beforeSha256": "286c46ba0c61d8e3d3ac4817da934d9dd4a7a90279e6bcefe0d1b6a8690a7f37",
+      "afterSha256": "bc41bb88096c479fbaa7a810d2d58f8952bbb4ee05941385c9e52eaea9ab2d73",
+      "source": {
+        "lawId": "ley-10-2015",
+        "anchorId": "ley-10-2015-a11",
+        "reference": "Ley 10/2015 · artículo 11",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-5794#a11"
+      },
+      "articleSha256": "c252a6601343c4f26bbf0a71b6ad6300b9bd22208e6a9c439db81ecdd02f9b93",
+      "evidence": "on lo dispuesto en la regla 3.ª del artículo 149.1 de la Constitución Española, corresponde a la Administración General del Estado elevar a la UNESCO las propuestas para la inclusión de bienes culturales inmateriales en la Lista Representativa del Patrimonio Cultural Inmaterial de la Humanidad, en la Lista d",
+      "testedPhrase": "corresponde a la Administración General del Estado elevar a la UNESCO",
+      "group": "instrumentos",
+      "difficultyIntent": "alta",
+      "optionWords": [
+        {
+          "id": "a",
+          "correct": false,
+          "words": 16
+        },
+        {
+          "id": "b",
+          "correct": true,
+          "words": 15
+        },
+        {
+          "id": "c",
+          "correct": false,
+          "words": 17
+        },
+        {
+          "id": "d",
+          "correct": false,
+          "words": 17
+        }
+      ]
+    },
+    {
+      "id": "m3-pi-20261203-01",
+      "topicId": "especifico-28",
+      "decision": "rewritten",
+      "beforeSha256": "5d255042e4955bec3447584aed4f718d7c92fd29d3c0ed424f14a3943277f061",
+      "afterSha256": "16e78865229691a63012a4c1e87eb41b37e251b2df0b3bc743e545e32c038256",
+      "source": {
+        "lawId": "rdleg-1-1996",
+        "anchorId": "rdleg-1-1996-a1",
+        "reference": "Texto refundido de la Ley de Propiedad Intelectual · artículo 1",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-8930#a1"
+      },
+      "articleSha256": "20db3d7de21994ee8d4538a7268b9f46a0ece30f4fbc1a43cf12fb3a7b212105",
+      "evidence": " intelectual de una obra literaria, artística o científica corresponde al autor por el solo hecho de su creación.",
+      "testedPhrase": "por el solo hecho de su creación",
+      "group": "autoria",
+      "difficultyIntent": "intermedia",
+      "optionWords": [
+        {
+          "id": "a",
+          "correct": true,
+          "words": 5
+        },
+        {
+          "id": "b",
+          "correct": false,
+          "words": 5
+        },
+        {
+          "id": "c",
+          "correct": false,
+          "words": 5
+        },
+        {
+          "id": "d",
+          "correct": false,
+          "words": 5
+        }
+      ]
+    },
+    {
+      "id": "m3-pi-20261203-02",
+      "topicId": "especifico-28",
+      "decision": "rewritten",
+      "beforeSha256": "95c5882ddb2250b4cd8f6b08ba0fd2a07595fd1715d30dad92080c486164b848",
+      "afterSha256": "233f5ad55bfe46f0af293ada733a268ebc9107c97df6475525e640249dc26868",
+      "source": {
+        "lawId": "rdleg-1-1996",
+        "anchorId": "rdleg-1-1996-a5",
+        "reference": "Texto refundido de la Ley de Propiedad Intelectual · artículo 5",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-8930#a5"
+      },
+      "articleSha256": "cf8657676cdb3fcbc0ec9de9782ecb219d888f5f796774c53074d995b4c6c018",
+      "evidence": "Artículo 5. Autores y otros beneficiarios. 1. Se considera autor a la persona natural que crea alguna obra literaria, artística o científica. 2. No obstante, de la protección que esta Ley concede al autor se podrán beneficiar personas jurídicas en los ca",
+      "testedPhrase": "persona natural que crea",
+      "group": "autoria",
+      "difficultyIntent": "intermedia",
+      "optionWords": [
+        {
+          "id": "a",
+          "correct": false,
+          "words": 13
+        },
+        {
+          "id": "b",
+          "correct": true,
+          "words": 12
+        },
+        {
+          "id": "c",
+          "correct": false,
+          "words": 12
+        },
+        {
+          "id": "d",
+          "correct": false,
+          "words": 13
+        }
+      ]
+    },
+    {
+      "id": "m3-pi-20261203-03",
+      "topicId": "especifico-28",
+      "decision": "rewritten",
+      "beforeSha256": "613f17a509ba09a33949c950a4e064404a0913a9f46436ef739089533a5a49ad",
+      "afterSha256": "4ca17ea00c341da02bea5cb7ace76337675f4758d343f215fdcd7e9f0ea9f09a",
+      "source": {
+        "lawId": "rdleg-1-1996",
+        "anchorId": "rdleg-1-1996-a10",
+        "reference": "Texto refundido de la Ley de Propiedad Intelectual · artículo 10",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-8930#a10"
+      },
+      "articleSha256": "b16548d1777ed0aefedc26f548095d3c3df174369ff50288094dfe705300fc16",
+      "evidence": "0. Obras y títulos originales. 1. Son objeto de propiedad intelectual todas las creaciones originales literarias, artísticas o científicas expresadas por cualquier medio o soporte, tangible o intangible, actualmente conocido o que se invente en el futuro, compr",
+      "testedPhrase": "creaciones originales",
+      "group": "autoria",
+      "difficultyIntent": "intermedia",
+      "optionWords": [
+        {
+          "id": "a",
+          "correct": false,
+          "words": 12
+        },
+        {
+          "id": "b",
+          "correct": false,
+          "words": 12
+        },
+        {
+          "id": "c",
+          "correct": true,
+          "words": 11
+        },
+        {
+          "id": "d",
+          "correct": false,
+          "words": 12
+        }
+      ]
+    },
+    {
+      "id": "m3-pi-20261203-04",
+      "topicId": "especifico-28",
+      "decision": "rewritten",
+      "beforeSha256": "06aa6f9b237719b2910236e8e1fd81bd04da57bd6fcbb110d7714016df6bbdb8",
+      "afterSha256": "adea79545754eef9bbb9f1bbcd3abc6dc8b16f47c1732f71266d26c9c6a8a295",
+      "source": {
+        "lawId": "rdleg-1-1996",
+        "anchorId": "rdleg-1-1996-a13",
+        "reference": "Texto refundido de la Ley de Propiedad Intelectual · artículo 13",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-8930#a13"
+      },
+      "articleSha256": "b2f3c055c62be43c936b828eb3691259dee778dbe0a13de1d92893f349697ecd",
+      "evidence": " acuerdos, deliberaciones y dictámenes de los organismos públicos, así como las traducciones oficiales de todos los textos anteriores.",
+      "testedPhrase": "traducciones oficiales",
+      "group": "autoria",
+      "difficultyIntent": "intermedia",
+      "optionWords": [
+        {
+          "id": "a",
+          "correct": false,
+          "words": 8
+        },
+        {
+          "id": "b",
+          "correct": false,
+          "words": 7
+        },
+        {
+          "id": "c",
+          "correct": false,
+          "words": 8
+        },
+        {
+          "id": "d",
+          "correct": true,
+          "words": 7
+        }
+      ]
+    },
+    {
+      "id": "m3-pi-20261203-05",
+      "topicId": "especifico-28",
+      "decision": "rewritten",
+      "beforeSha256": "86c09381ee707aa42643f0fb11d801883f2fa492780879afa988f51590a05b03",
+      "afterSha256": "243be77c2bee630053398257499c0408a90d1cfc0b7fa400ea15bd99dae99bf0",
+      "source": {
+        "lawId": "rdleg-1-1996",
+        "anchorId": "rdleg-1-1996-a7",
+        "reference": "Texto refundido de la Ley de Propiedad Intelectual · artículo 7",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-8930#a7"
+      },
+      "articleSha256": "00b32bb129a81d1e12b49da41c9f3a21d7d6772a10ae3559b0021037897a05c8",
+      "evidence": "corresponden a todos ellos. 2. Para divulgar y modificar la obra se requiere el consentimiento de todos los coautores. En defecto de acuerdo, el Juez resolverá. Una vez divulgada la obra, ningún coautor puede rehusar injustificadamente su consentimiento para su explotación en ",
+      "testedPhrase": "consentimiento de todos los coautores",
+      "group": "autoria",
+      "difficultyIntent": "alta",
+      "optionWords": [
+        {
+          "id": "a",
+          "correct": true,
+          "words": 10
+        },
+        {
+          "id": "b",
+          "correct": false,
+          "words": 11
+        },
+        {
+          "id": "c",
+          "correct": false,
+          "words": 12
+        },
+        {
+          "id": "d",
+          "correct": false,
+          "words": 11
+        }
+      ]
+    },
+    {
+      "id": "m3-pi-20261203-06",
+      "topicId": "especifico-28",
+      "decision": "rewritten",
+      "beforeSha256": "4ad0e2c26e4b4be7a2d467883d59f1eb8fb71064b7c8b4910c50707b49f7b6a8",
+      "afterSha256": "44dbbf2923904617bb2a5629c6dee359f070f6ae3c90cfb03c1a2f030407a08a",
+      "source": {
+        "lawId": "rdleg-1-1996",
+        "anchorId": "rdleg-1-1996-a8",
+        "reference": "Texto refundido de la Ley de Propiedad Intelectual · artículo 8",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-8930#a8"
+      },
+      "articleSha256": "9a0eff9ac80495b142128b1e4dd08c6322eff9b942a27c82613b0b327d4d899f",
+      "evidence": "contrario, los derechos sobre la obra colectiva corresponderán a la persona que la edite y divulgue bajo su nombre.",
+      "testedPhrase": "la edite y divulgue bajo su nombre",
+      "group": "autoria",
+      "difficultyIntent": "intermedia",
+      "optionWords": [
+        {
+          "id": "a",
+          "correct": false,
+          "words": 7
+        },
+        {
+          "id": "b",
+          "correct": true,
+          "words": 8
+        },
+        {
+          "id": "c",
+          "correct": false,
+          "words": 6
+        },
+        {
+          "id": "d",
+          "correct": false,
+          "words": 8
+        }
+      ]
+    },
+    {
+      "id": "m3-pi-20261203-07",
+      "topicId": "especifico-28",
+      "decision": "rewritten",
+      "beforeSha256": "a2d606a003c35d49e609df71591b52fbb256f3f3cb3b9b8a02e276ba5c5cc3e1",
+      "afterSha256": "b11ae914bddbb449af7331bc1b6c92aec0b10a8829fc9743b7712dbe71413af9",
+      "source": {
+        "lawId": "rdleg-1-1996",
+        "anchorId": "rdleg-1-1996-a14",
+        "reference": "Texto refundido de la Ley de Propiedad Intelectual · artículo 14",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-8930#a14"
+      },
+      "articleSha256": "beea9f342decee74bade6472d449c11b2182590847ebcd6a3e2befcd43812f6f",
+      "evidence": "aracterísticas del derecho moral. Corresponden al autor los siguientes derechos irrenunciables e inalienables: 1.º Decidir si su obra ha de ser divulgada y en qué forma. 2.º Determinar si tal divulgación ha de hacerse con su nombre, bajo seudónimo o signo, o anónimamen",
+      "testedPhrase": "irrenunciables e inalienables",
+      "group": "derechos",
+      "difficultyIntent": "intermedia",
+      "optionWords": [
+        {
+          "id": "a",
+          "correct": false,
+          "words": 11
+        },
+        {
+          "id": "b",
+          "correct": false,
+          "words": 10
+        },
+        {
+          "id": "c",
+          "correct": true,
+          "words": 8
+        },
+        {
+          "id": "d",
+          "correct": false,
+          "words": 9
+        }
+      ]
+    },
+    {
+      "id": "m3-pi-20261203-08",
+      "topicId": "especifico-28",
+      "decision": "rewritten",
+      "beforeSha256": "44ba8288c08f923ddcf18e8f37e451f69a33980ce6db918e3a4dbcc2bcc3d9bf",
+      "afterSha256": "461ce5a7468672782eab849cddd2b81be2e7655645d62cf6b4109d8350df771e",
+      "source": {
+        "lawId": "rdleg-1-1996",
+        "anchorId": "rdleg-1-1996-a18",
+        "reference": "Texto refundido de la Ley de Propiedad Intelectual · artículo 18",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-8930#a18"
+      },
+      "articleSha256": "0908c01bc3e13455054925dd61f48b7712fc64cfa6af98baa67990ab2005b291",
+      "evidence": "Artículo 18. Reproducción. Se entiende por reproducción la fijación directa o indirecta, provisional o permanente, por cualquier medio y en cualquier forma, de toda la obra o de parte de ella, que permita su comunicación o la obtención de copias.",
+      "testedPhrase": "la fijación directa o indirecta",
+      "group": "derechos",
+      "difficultyIntent": "intermedia",
+      "optionWords": [
+        {
+          "id": "a",
+          "correct": false,
+          "words": 7
+        },
+        {
+          "id": "b",
+          "correct": false,
+          "words": 8
+        },
+        {
+          "id": "c",
+          "correct": false,
+          "words": 7
+        },
+        {
+          "id": "d",
+          "correct": true,
+          "words": 6
+        }
+      ]
+    },
+    {
+      "id": "m3-pi-20261203-09",
+      "topicId": "especifico-28",
+      "decision": "rewritten",
+      "beforeSha256": "5d163ef71efe92a082afa8a655c7f81dfff488315e022ea1c7fbe693e7239338",
+      "afterSha256": "13685435cbd33b249c6a5cb44ef5ca9e15f9c12275b0fc8d1532c1c727679d2b",
+      "source": {
+        "lawId": "rdleg-1-1996",
+        "anchorId": "rdleg-1-1996-a19",
+        "reference": "Texto refundido de la Ley de Propiedad Intelectual · artículo 19",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-8930#a19"
+      },
+      "articleSha256": "e6d7c8870d71908430da0f6498c19b127af54072e50e5d0811e99e68f2557eaa",
+      "evidence": "ón la puesta a disposición del público del original o de las copias de la obra, en un soporte tangible, mediante su venta, alquiler, préstamo o de cualquier otra forma. 2. Cuando la distribución se efectúe mediante venta u otro título de transmisión de la propie",
+      "testedPhrase": "en un soporte tangible",
+      "group": "derechos",
+      "difficultyIntent": "intermedia",
+      "optionWords": [
+        {
+          "id": "a",
+          "correct": true,
+          "words": 9
+        },
+        {
+          "id": "b",
+          "correct": false,
+          "words": 9
+        },
+        {
+          "id": "c",
+          "correct": false,
+          "words": 10
+        },
+        {
+          "id": "d",
+          "correct": false,
+          "words": 10
+        }
+      ]
+    },
+    {
+      "id": "m3-pi-20261203-10",
+      "topicId": "especifico-28",
+      "decision": "rewritten",
+      "beforeSha256": "f9ec62ffb0af7d625401b041aa558c14b38acb486b60ce73f8ca749a998b95e1",
+      "afterSha256": "ec0c84607d584bcdad764fad9aa9ca60fb7e217e06fa3a234408d7fa7899d9d8",
+      "source": {
+        "lawId": "rdleg-1-1996",
+        "anchorId": "rdleg-1-1996-a20",
+        "reference": "Texto refundido de la Ley de Propiedad Intelectual · artículo 20",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-8930#a20"
+      },
+      "articleSha256": "54675e6f44ccd7c51dcd9d68409a6353a9b5b6651f495cf484b813304cd93bed",
+      "evidence": "a todo acto por el cual una pluralidad de personas pueda tener acceso a la obra sin previa distribución de ejemplares a cada una de ellas. No se considerará pública la comunicación cuando se celebre dentro de un ámbito estrictamente doméstico que no esté integrado o conectado ",
+      "testedPhrase": "sin previa distribución de ejemplares",
+      "group": "derechos",
+      "difficultyIntent": "intermedia",
+      "optionWords": [
+        {
+          "id": "a",
+          "correct": false,
+          "words": 13
+        },
+        {
+          "id": "b",
+          "correct": true,
+          "words": 10
+        },
+        {
+          "id": "c",
+          "correct": false,
+          "words": 7
+        },
+        {
+          "id": "d",
+          "correct": false,
+          "words": 9
+        }
+      ]
+    },
+    {
+      "id": "m3-pi-20261203-11",
+      "topicId": "especifico-28",
+      "decision": "rewritten",
+      "beforeSha256": "51ad84f4536a7b8dee2a4da8b6e7e28a75c4cc3fc7420af567b2505119a7b260",
+      "afterSha256": "ae09c384228b49353f1d79934bbc0b309ab37be78d770550acfe16afc9b064e9",
+      "source": {
+        "lawId": "rdleg-1-1996",
+        "anchorId": "rdleg-1-1996-a21",
+        "reference": "Texto refundido de la Ley de Propiedad Intelectual · artículo 21",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-8930#a21"
+      },
+      "articleSha256": "523d9682cf2d404ba576726e53d1743afdc10b61793ba4c02d37316050827065",
+      "evidence": " la obra resultado de la transformación corresponderán al autor de esta última, sin perjuicio del derecho del autor de la obra preexistente de autorizar, durante todo el plazo de protección de sus derechos sobre ésta, la explotación de esos resultados en cualquier forma y en especial mediante su re",
+      "testedPhrase": "sin perjuicio del derecho del autor de la obra preexistente",
+      "group": "derechos",
+      "difficultyIntent": "alta",
+      "optionWords": [
+        {
+          "id": "a",
+          "correct": false,
+          "words": 15
+        },
+        {
+          "id": "b",
+          "correct": false,
+          "words": 16
+        },
+        {
+          "id": "c",
+          "correct": true,
+          "words": 16
+        },
+        {
+          "id": "d",
+          "correct": false,
+          "words": 15
+        }
+      ]
+    },
+    {
+      "id": "m3-pi-20261203-12",
+      "topicId": "especifico-28",
+      "decision": "rewritten",
+      "beforeSha256": "7dc0616334c7e99f652595b8a0e023e906c55b36cc9b5f1e365031aa2726b7fc",
+      "afterSha256": "7908c42e213990feea4fe2d143ae096f1f69eaaaaae8432685ba8962edb484cc",
+      "source": {
+        "lawId": "rdleg-1-1996",
+        "anchorId": "rdleg-1-1996-a43",
+        "reference": "TRLPI · artículo 43.1; independencia de derechos en el artículo 23",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-8930#a43"
+      },
+      "articleSha256": "8dc9d74244ecf891f61b9ae60b33e99762d1ed539afe7fb105215c380338e0dc",
+      "evidence": "«inter vivos», quedando limitada la cesión al derecho o derechos cedidos, a las modalidades de explotación expresamente previstas y al tiempo y ámbito territorial que se determinen. 2. La falta de mención del tiempo limita la transmisión a cinco años y la del ámbito territorial al país en",
+      "testedPhrase": "modalidades de explotación expresamente previstas",
+      "group": "derechos",
+      "difficultyIntent": "intermedia",
+      "optionWords": [
+        {
+          "id": "a",
+          "correct": false,
+          "words": 13
+        },
+        {
+          "id": "b",
+          "correct": false,
+          "words": 14
+        },
+        {
+          "id": "c",
+          "correct": false,
+          "words": 17
+        },
+        {
+          "id": "d",
+          "correct": true,
+          "words": 14
+        }
+      ]
+    },
+    {
+      "id": "m3-pi-20261203-13",
+      "topicId": "especifico-28",
+      "decision": "rewritten",
+      "beforeSha256": "a9a983f91fab1ae386f1f9c9d9673645b8589e6c1b742c3be5d9ff69aa0d7fea",
+      "afterSha256": "f780e77859a99486f9cf7aa212ed4b24078ae52eedef3b00aeda8f3f2441ece9",
+      "source": {
+        "lawId": "rdleg-1-1996",
+        "anchorId": "rdleg-1-1996-a26",
+        "reference": "Texto refundido de la Ley de Propiedad Intelectual · artículo 26",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-8930#a26"
+      },
+      "articleSha256": "ad1d9e542f14ec3d2f88e6e7bc716904456826f7e036c5ef9428e95eee380020",
+      "evidence": "ómputo. Los derechos de explotación de la obra durarán toda la vida del autor y setenta años después de su muerte o declaración de fallecimiento.",
+      "testedPhrase": "setenta años después de su muerte",
+      "group": "duracion",
+      "difficultyIntent": "intermedia",
+      "optionWords": [
+        {
+          "id": "a",
+          "correct": true,
+          "words": 14
+        },
+        {
+          "id": "b",
+          "correct": false,
+          "words": 14
+        },
+        {
+          "id": "c",
+          "correct": false,
+          "words": 15
+        },
+        {
+          "id": "d",
+          "correct": false,
+          "words": 14
+        }
+      ]
+    },
+    {
+      "id": "m3-pi-20261203-14",
+      "topicId": "especifico-28",
+      "decision": "rewritten",
+      "beforeSha256": "2df26b7d43fb2d9b27a2c5cc6ef204caf2d5461eafce8e54338b2fc322fd769e",
+      "afterSha256": "c9300caa2c8b2b14ef00a8377b1e1ac8e2a4bdcff7198faf44e4c0d471577e6b",
+      "source": {
+        "lawId": "rdleg-1-1996",
+        "anchorId": "rdleg-1-1996-a30",
+        "reference": "Texto refundido de la Ley de Propiedad Intelectual · artículo 30",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-8930#a30"
+      },
+      "articleSha256": "686f429b8f2b67770d39eb9fc93e112f479b4337994ca84f8140b8f419084374",
+      "evidence": "cción. Los plazos de protección establecidos en esta Ley se computarán desde el día 1 de enero del año siguiente al de la muerte o declaración de fallecimiento del autor o al de la divulgación lícita de la obra, según proceda.",
+      "testedPhrase": "día 1 de enero del año siguiente",
+      "group": "duracion",
+      "difficultyIntent": "intermedia",
+      "optionWords": [
+        {
+          "id": "a",
+          "correct": false,
+          "words": 8
+        },
+        {
+          "id": "b",
+          "correct": true,
+          "words": 7
+        },
+        {
+          "id": "c",
+          "correct": false,
+          "words": 7
+        },
+        {
+          "id": "d",
+          "correct": false,
+          "words": 7
+        }
+      ]
+    },
+    {
+      "id": "m3-pi-20261203-15",
+      "topicId": "especifico-28",
+      "decision": "rewritten",
+      "beforeSha256": "2b891e12146741d8a4ab31d326795fd701701c321ba669a339ba1535ca9f63e2",
+      "afterSha256": "c004942e62609a16630b44b6b7d45c5e5eb5e40cbca664e607150d1074aa07b3",
+      "source": {
+        "lawId": "rdleg-1-1996",
+        "anchorId": "rdleg-1-1996-dtcuarta",
+        "reference": "Texto refundido de la Ley de Propiedad Intelectual · disposición transitoria cuarta",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-8930#dtcuarta"
+      },
+      "articleSha256": "266d0c180e926d3b89cb4c9a75eb71505bdab8b81cd8f7432a448bb87ee89af8",
+      "evidence": "Disposición transitoria cuarta. Autores fallecidos antes del 7 de diciembre de 1987. Los derechos de explotación de las obras creadas por autores fallecidos antes del 7 de diciembre de 1987 tendrán la duración prevista en la Ley de 10 de enero",
+      "testedPhrase": "fallecidos antes del 7 de diciembre de 1987",
+      "group": "duracion",
+      "difficultyIntent": "intermedia",
+      "optionWords": [
+        {
+          "id": "a",
+          "correct": false,
+          "words": 11
+        },
+        {
+          "id": "b",
+          "correct": false,
+          "words": 11
+        },
+        {
+          "id": "c",
+          "correct": true,
+          "words": 8
+        },
+        {
+          "id": "d",
+          "correct": false,
+          "words": 10
+        }
+      ]
+    },
+    {
+      "id": "m3-pi-20261203-16",
+      "topicId": "especifico-28",
+      "decision": "rewritten",
+      "beforeSha256": "97304fc94e49708f4f53f792128e2ea67beba761042548ad0f4610ef155d527b",
+      "afterSha256": "e7026527575e7a80fc60ed0765c99a3665532e995eb1564059f38ec09e382047",
+      "source": {
+        "lawId": "rdleg-1-1996",
+        "anchorId": "rdleg-1-1996-a41",
+        "reference": "Texto refundido de la Ley de Propiedad Intelectual · artículo 41",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-8930#a41"
+      },
+      "articleSha256": "f60954a1cedee2bb19aaa38426ea1efddb2a28c8d25b58cf60e8e046c3ba6cb8",
+      "evidence": "de dominio público podrán ser utilizadas por cualquiera, siempre que se respete la autoría y la integridad de la obra, en los términos previstos en los apartados 3.º y 4.º del artículo 14.",
+      "testedPhrase": "la autoría y la integridad",
+      "group": "duracion",
+      "difficultyIntent": "intermedia",
+      "optionWords": [
+        {
+          "id": "a",
+          "correct": false,
+          "words": 13
+        },
+        {
+          "id": "b",
+          "correct": false,
+          "words": 13
+        },
+        {
+          "id": "c",
+          "correct": false,
+          "words": 14
+        },
+        {
+          "id": "d",
+          "correct": true,
+          "words": 12
+        }
+      ]
+    },
+    {
+      "id": "m3-pi-20261203-17",
+      "topicId": "especifico-28",
+      "decision": "rewritten",
+      "beforeSha256": "d9f4e3b6ccfb9f8752cb15452166dd3cab4efe77c50ae66d40731432166e2e45",
+      "afterSha256": "9a280fc491c2f0e0cdb10450b61ead5ec343570a876b096bf24aef8c043604f5",
+      "source": {
+        "lawId": "rdleg-1-1996",
+        "anchorId": "rdleg-1-1996-a31",
+        "reference": "Texto refundido de la Ley de Propiedad Intelectual · artículo 31",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-8930#a31"
+      },
+      "articleSha256": "82067ae7d29bc03d67770e6d7adf71c647f98d9392e1850a1dc71c367a5a3199",
+      "evidence": " Que se lleve a cabo por una persona física exclusivamente para su uso privado, no profesional ni empresarial, y sin fines directa ni indirectamente comerciales. b) Que la reproducción se realice a partir de una fuente lícita y que no se vulneren las condiciones de acc",
+      "testedPhrase": "no profesional ni empresarial",
+      "group": "limites",
+      "difficultyIntent": "intermedia",
+      "optionWords": [
+        {
+          "id": "a",
+          "correct": true,
+          "words": 11
+        },
+        {
+          "id": "b",
+          "correct": false,
+          "words": 10
+        },
+        {
+          "id": "c",
+          "correct": false,
+          "words": 14
+        },
+        {
+          "id": "d",
+          "correct": false,
+          "words": 12
+        }
+      ]
+    },
+    {
+      "id": "m3-pi-20261203-18",
+      "topicId": "especifico-28",
+      "decision": "rewritten",
+      "beforeSha256": "ccfdeea3d13e8cb8f43c50bd893348d74f1f45318d35b589fa9853f199186017",
+      "afterSha256": "ff83dfffa5ae9038bb0c33d86ebb86cb4f5176959e73c4e60f1c6b6d1d2193d8",
+      "source": {
+        "lawId": "rdleg-1-1996",
+        "anchorId": "rdleg-1-1996-a32",
+        "reference": "Texto refundido de la Ley de Propiedad Intelectual · artículo 32",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-8930#a32"
+      },
+      "articleSha256": "41bcd8fdf458f91f3c76c091753b4f66f46f317e260e73c3c47215b91ec10e78",
+      "evidence": "nálisis, comentario o juicio crítico. Tal utilización solo podrá realizarse con fines docentes o de investigación, en la medida justificada por el fin de esa incorporación e indicando la fuente y el nombre del autor de la obra utilizada. Las recopilaciones periódicas efect",
+      "testedPhrase": "fines docentes o de investigación",
+      "group": "limites",
+      "difficultyIntent": "alta",
+      "optionWords": [
+        {
+          "id": "a",
+          "correct": false,
+          "words": 17
+        },
+        {
+          "id": "b",
+          "correct": true,
+          "words": 18
+        },
+        {
+          "id": "c",
+          "correct": false,
+          "words": 18
+        },
+        {
+          "id": "d",
+          "correct": false,
+          "words": 15
+        }
+      ]
+    },
+    {
+      "id": "m3-pi-20261203-19",
+      "topicId": "especifico-28",
+      "decision": "rewritten",
+      "beforeSha256": "0266cfd4fb9476a313c93e012e43f78560dbfa3606bd5000e714171a613ce127",
+      "afterSha256": "2d55d607444af2074a915bbe40b6648ba5688ee3a6ab9481682ba45964a774b1",
+      "source": {
+        "lawId": "rdleg-1-1996",
+        "anchorId": "rdleg-1-1996-a37",
+        "reference": "Texto refundido de la Ley de Propiedad Intelectual · artículo 37",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-8930#a37"
+      },
+      "articleSha256": "4e667f09b0841fb268d1b8aacc5d1ecdfb092108bde78777f25f7a755c23dec8",
+      "evidence": "en instituciones de carácter cultural o científico y la reproducción se realice exclusivamente para fines de investigación o conservación. 2. Asimismo, los museos, archivos, bibliotecas, hemerotecas, fonotecas o filmotecas de titularidad pública o que pertenezcan a entidades de interés general de",
+      "testedPhrase": "exclusivamente para fines de investigación o conservación",
+      "group": "limites",
+      "difficultyIntent": "intermedia",
+      "optionWords": [
+        {
+          "id": "a",
+          "correct": false,
+          "words": 13
+        },
+        {
+          "id": "b",
+          "correct": false,
+          "words": 12
+        },
+        {
+          "id": "c",
+          "correct": true,
+          "words": 11
+        },
+        {
+          "id": "d",
+          "correct": false,
+          "words": 16
+        }
+      ]
+    },
+    {
+      "id": "m3-pi-20261203-20",
+      "topicId": "especifico-28",
+      "decision": "rewritten",
+      "beforeSha256": "787675145b105c8f438d65635d25d65013fb36fefe7f4eb71de7c99164e01d13",
+      "afterSha256": "b4faf5f8ee1101e7b1c0abb465a3db1bc86a0e45ce5d26085ea0828803e45eb1",
+      "source": {
+        "lawId": "rdleg-1-1996",
+        "anchorId": "rdleg-1-1996-a43",
+        "reference": "Texto refundido de la Ley de Propiedad Intelectual · artículo 43",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-8930#a43"
+      },
+      "articleSha256": "8dc9d74244ecf891f61b9ae60b33e99762d1ed539afe7fb105215c380338e0dc",
+      "evidence": "al que se determinen. 2. La falta de mención del tiempo limita la transmisión a cinco años y la del ámbito territorial al país en el que se realice la cesión. Si no se expresan específicamente y de modo concreto las modalidades de explotación de la o",
+      "testedPhrase": "cinco años",
+      "group": "contratos",
+      "difficultyIntent": "intermedia",
+      "optionWords": [
+        {
+          "id": "a",
+          "correct": false,
+          "words": 12
+        },
+        {
+          "id": "b",
+          "correct": false,
+          "words": 12
+        },
+        {
+          "id": "c",
+          "correct": false,
+          "words": 12
+        },
+        {
+          "id": "d",
+          "correct": true,
+          "words": 12
+        }
+      ]
+    },
+    {
+      "id": "m3-pi-20261203-21",
+      "topicId": "especifico-28",
+      "decision": "rewritten",
+      "beforeSha256": "fae1778a140f0ed7819383013a3d08c19e73636b6144fa547a207e5d438fb321",
+      "afterSha256": "048484140d3d1ac05aa6c412c9cb726df97a1da5e1ac36c5c5b9bb16b1c42d15",
+      "source": {
+        "lawId": "rdleg-1-1996",
+        "anchorId": "rdleg-1-1996-a45",
+        "reference": "Texto refundido de la Ley de Propiedad Intelectual · artículo 45",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-8930#a45"
+      },
+      "articleSha256": "868001ee2b769d5be51292321e7d1370899f49464f257538efe1e90c7eb7c8c1",
+      "evidence": "Artículo 45. Formalización escrita. Toda cesión deberá formalizarse por escrito. Si, previo requerimiento fehaciente, el cesionario incumpliere esta exigencia, el autor podrá optar por la resolución del contrato.",
+      "testedPhrase": "formalizarse por escrito",
+      "group": "contratos",
+      "difficultyIntent": "intermedia",
+      "optionWords": [
+        {
+          "id": "a",
+          "correct": true,
+          "words": 9
+        },
+        {
+          "id": "b",
+          "correct": false,
+          "words": 10
+        },
+        {
+          "id": "c",
+          "correct": false,
+          "words": 10
+        },
+        {
+          "id": "d",
+          "correct": false,
+          "words": 10
+        }
+      ]
+    },
+    {
+      "id": "m3-pi-20261203-22",
+      "topicId": "especifico-28",
+      "decision": "rewritten",
+      "beforeSha256": "25cc710d3e881058a9a9945f3f8eaeb0175574b989df7f680e08c1cb7a58f5c4",
+      "afterSha256": "003d6671a48148699aadc8f11cecc932f421a026fb9a033a86220cedaa7028d0",
+      "source": {
+        "lawId": "rdleg-1-1996",
+        "anchorId": "rdleg-1-1996-a56",
+        "reference": "Texto refundido de la Ley de Propiedad Intelectual · artículo 56",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-8930#a56"
+      },
+      "articleSha256": "963000a7aebd35bdc8ef4a71a78f4cc2e2990527ef830bf3c33990e3b89196b5",
+      "evidence": " 1. El adquirente de la propiedad del soporte a que se haya incorporado la obra no tendrá, por este solo título, ningún derecho de explotación sobre esta última. 2. No obstante, el propietario del original de una obra de artes plásticas o de una obra fotográfica tendrá el derecho de exposición pública",
+      "testedPhrase": "no tendrá, por este solo título, ningún derecho de explotación",
+      "group": "contratos",
+      "difficultyIntent": "intermedia",
+      "optionWords": [
+        {
+          "id": "a",
+          "correct": false,
+          "words": 11
+        },
+        {
+          "id": "b",
+          "correct": true,
+          "words": 12
+        },
+        {
+          "id": "c",
+          "correct": false,
+          "words": 11
+        },
+        {
+          "id": "d",
+          "correct": false,
+          "words": 14
+        }
+      ]
+    },
+    {
+      "id": "m3-pi-20261203-23",
+      "topicId": "especifico-28",
+      "decision": "rewritten",
+      "beforeSha256": "6755270a8a72c48e37d41f09276647d6d8c581cc304f0690a8774986c0725fa7",
+      "afterSha256": "8658b5f806effbd4ca971d400c8a773198c0aa503d6c80813b5df9914ec54a74",
+      "source": {
+        "lawId": "rdleg-1-1996",
+        "anchorId": "rdleg-1-1996-a105",
+        "reference": "Texto refundido de la Ley de Propiedad Intelectual · artículo 105",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-8930#a105"
+      },
+      "articleSha256": "79b5b2eae94019b21450fb4d3bc57bdb5259d2f404803a763e752ce7d178e3c9",
+      "evidence": "presente, cante, lea, recite, interprete o ejecute en cualquier forma una obra. El director de escena y el director de orquesta tendrán los derechos reconocidos a los artistas en este Título.",
+      "testedPhrase": "El director de escena y el director de orquesta",
+      "group": "prestaciones",
+      "difficultyIntent": "intermedia",
+      "optionWords": [
+        {
+          "id": "a",
+          "correct": false,
+          "words": 10
+        },
+        {
+          "id": "b",
+          "correct": false,
+          "words": 11
+        },
+        {
+          "id": "c",
+          "correct": true,
+          "words": 10
+        },
+        {
+          "id": "d",
+          "correct": false,
+          "words": 12
+        }
+      ]
+    },
+    {
+      "id": "m3-pi-20261203-24",
+      "topicId": "especifico-28",
+      "decision": "rewritten",
+      "beforeSha256": "c38ed70ab730aa5d73f7481f5982660f8b0bae201bc569ab34a1180626c5789b",
+      "afterSha256": "448458102fbfa25f1ce2a69624618831417bdcf6ab2eaa6c37bd02a4eb87a8d0",
+      "source": {
+        "lawId": "rdleg-1-1996",
+        "anchorId": "rdleg-1-1996-a106",
+        "reference": "Texto refundido de la Ley de Propiedad Intelectual · artículo 106",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-8930#a106"
+      },
+      "articleSha256": "777f5b79f3a3c1b8edcf17c451619278cf784666d70c8b0db277446168c82957",
+      "evidence": "ho exclusivo de autorizar la fijación de sus actuaciones. 2. Dicha autorización deberá otorgarse por escrito.",
+      "testedPhrase": "deberá otorgarse por escrito",
+      "group": "prestaciones",
+      "difficultyIntent": "intermedia",
+      "optionWords": [
+        {
+          "id": "a",
+          "correct": false,
+          "words": 14
+        },
+        {
+          "id": "b",
+          "correct": false,
+          "words": 17
+        },
+        {
+          "id": "c",
+          "correct": false,
+          "words": 15
+        },
+        {
+          "id": "d",
+          "correct": true,
+          "words": 13
+        }
+      ]
+    },
+    {
+      "id": "m3-pi-20261203-25",
+      "topicId": "especifico-28",
+      "decision": "rewritten",
+      "beforeSha256": "84ecada02d23b1f3ea28fc5935676ef6ca7d9bf1fd19bd00fedafd002c28464b",
+      "afterSha256": "cfbb1bac525a29c4c2b2bf693527fdcfc666d179944e0b8c7689b18ff517e4c5",
+      "source": {
+        "lawId": "rdleg-1-1996",
+        "anchorId": "rdleg-1-1996-a114",
+        "reference": "Texto refundido de la Ley de Propiedad Intelectual · artículo 114",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-8930#a114"
+      },
+      "articleSha256": "d11d334b49ce757212e01a3e8f87c0f73941ab9d45b5691ce537e7d749e9790c",
+      "evidence": "Artículo 114. Definiciones. 1. Se entiende por fonograma toda fijación exclusivamente sonora de la ejecución de una obra o de otros sonidos. 2. Es productor de un fonograma la persona natural o jurídica bajo cuya iniciativa y responsabilidad se realiza",
+      "testedPhrase": "fijación exclusivamente sonora",
+      "group": "prestaciones",
+      "difficultyIntent": "intermedia",
+      "optionWords": [
+        {
+          "id": "a",
+          "correct": true,
+          "words": 13
+        },
+        {
+          "id": "b",
+          "correct": false,
+          "words": 13
+        },
+        {
+          "id": "c",
+          "correct": false,
+          "words": 11
+        },
+        {
+          "id": "d",
+          "correct": false,
+          "words": 11
+        }
+      ]
+    },
+    {
+      "id": "m3-pi-20261203-26",
+      "topicId": "especifico-28",
+      "decision": "rewritten",
+      "beforeSha256": "47bcb79d984a0e54bf586f6068b424d4a88f7dd108401d72ac027bb8b72cdbfa",
+      "afterSha256": "0372eea20ddfab61ea89b683949b9c63e4b7f55df53be83cf13e7934ab25d476",
+      "source": {
+        "lawId": "rdleg-1-1996",
+        "anchorId": "rdleg-1-1996-a120",
+        "reference": "Texto refundido de la Ley de Propiedad Intelectual · artículo 120",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-8930#a120"
+      },
+      "articleSha256": "d3aaab0404919240acbf4cd3dc71a92acbbb7f620d710700072acb080260124f",
+      "evidence": "r grabaciones audiovisuales las fijaciones de un plano o secuencia de imágenes, con o sin sonido, sean o no creaciones susceptibles de ser calificadas como obras audiovisuales en el sentido del artículo 86 de esta Ley. 2. Se entiende por productor de una g",
+      "testedPhrase": "con o sin sonido",
+      "group": "prestaciones",
+      "difficultyIntent": "intermedia",
+      "optionWords": [
+        {
+          "id": "a",
+          "correct": false,
+          "words": 14
+        },
+        {
+          "id": "b",
+          "correct": true,
+          "words": 14
+        },
+        {
+          "id": "c",
+          "correct": false,
+          "words": 12
+        },
+        {
+          "id": "d",
+          "correct": false,
+          "words": 11
+        }
+      ]
+    },
+    {
+      "id": "m3-pi-20261203-27",
+      "topicId": "especifico-28",
+      "decision": "rewritten",
+      "beforeSha256": "3c474d4633daa0a66f0f5f98d3e0f8d2f892c482f4f88448e026bbf54bbfc784",
+      "afterSha256": "aee84cc6c29c4241896e71c03a3389d9ebad88866e1538fbb4080ee80f8ef29e",
+      "source": {
+        "lawId": "rdleg-1-1996",
+        "anchorId": "rdleg-1-1996-a147",
+        "reference": "Texto refundido de la Ley de Propiedad Intelectual · artículo 147",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-8930#a147"
+      },
+      "articleSha256": "3b178c9dcfcccdd24589082960fe27391abdb76dba394d24a885988fce013c33",
+      "evidence": "ctiva son propiedad de sus socios y estarán sometidas al control de los mismos, no podrán tener ánimo de lucro y, en virtud de la autorización, podrán ejercer los derechos de propiedad intelectual confiados a su gestión por sus titulares mediante contrato de gestión y t",
+      "testedPhrase": "no podrán tener ánimo de lucro",
+      "group": "gestion",
+      "difficultyIntent": "intermedia",
+      "optionWords": [
+        {
+          "id": "a",
+          "correct": false,
+          "words": 15
+        },
+        {
+          "id": "b",
+          "correct": false,
+          "words": 13
+        },
+        {
+          "id": "c",
+          "correct": true,
+          "words": 15
+        },
+        {
+          "id": "d",
+          "correct": false,
+          "words": 16
+        }
+      ]
+    },
+    {
+      "id": "m3-pi-20261203-28",
+      "topicId": "especifico-28",
+      "decision": "rewritten",
+      "beforeSha256": "33acb63822330c65a0a5e95dfde740360b91ba4673d96fa221c9d4faa24f7fc1",
+      "afterSha256": "40a0b590cde03899be97dd97e349ba0dc9349e2910cd079cee96cbc93ce7cc67",
+      "source": {
+        "lawId": "rdleg-1-1996",
+        "anchorId": "rdleg-1-1996-a157",
+        "reference": "Texto refundido de la Ley de Propiedad Intelectual · artículo 157",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-8930#a157"
+      },
+      "articleSha256": "e7b8d7525403630d0f496a04e6a6b579c1c98d3a58cf30f6565a37444931652c",
+      "evidence": "ato de gestión. 1. En el contrato de gestión, el titular de derechos deberá dar consentimiento explícito, por escrito, para cada derecho, categoría de derechos o tipo de obra o prestación cuya gestión encomienda a la entidad y respecto de los territorios de su elección, con in",
+      "testedPhrase": "consentimiento explícito, por escrito",
+      "group": "gestion",
+      "difficultyIntent": "intermedia",
+      "optionWords": [
+        {
+          "id": "a",
+          "correct": false,
+          "words": 16
+        },
+        {
+          "id": "b",
+          "correct": false,
+          "words": 12
+        },
+        {
+          "id": "c",
+          "correct": false,
+          "words": 15
+        },
+        {
+          "id": "d",
+          "correct": true,
+          "words": 13
+        }
+      ]
+    },
+    {
+      "id": "m3-pi-20261203-29",
+      "topicId": "especifico-28",
+      "decision": "rewritten",
+      "beforeSha256": "8f22a30cbb2f09a46ee1628fe78a62517bc48080e0fffd41e617db1b4ecccdc3",
+      "afterSha256": "27277439edfd03394d39928dbd9c14d4d4c7d934b668e3f69979209d15b9ba7a",
+      "source": {
+        "lawId": "rdleg-1-1996",
+        "anchorId": "rdleg-1-1996-a158",
+        "reference": "Texto refundido de la Ley de Propiedad Intelectual · artículo 158",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-8930#a158"
+      },
+      "articleSha256": "0d889b8e9e47e8ea8d9a69923468f9e88b43b721ea4c50d421ebb4883a89146d",
+      "evidence": "rato de gestión. 1. La duración del contrato de gestión no podrá ser superior a tres años renovable por periodos de un año. 2. El titular tendrá derecho, con un preaviso razonable no superior a seis meses que se concretará en los estatutos de la ent",
+      "testedPhrase": "tres años",
+      "group": "gestion",
+      "difficultyIntent": "intermedia",
+      "optionWords": [
+        {
+          "id": "a",
+          "correct": true,
+          "words": 8
+        },
+        {
+          "id": "b",
+          "correct": false,
+          "words": 8
+        },
+        {
+          "id": "c",
+          "correct": false,
+          "words": 8
+        },
+        {
+          "id": "d",
+          "correct": false,
+          "words": 8
+        }
+      ]
+    },
+    {
+      "id": "m3-pi-20261203-30",
+      "topicId": "especifico-28",
+      "decision": "rewritten",
+      "beforeSha256": "56c6b8f46f6ee1287197a48376fd21a067cd456ccd9379c3203e9d83680ebb67",
+      "afterSha256": "370fff2f0914b67652dad5e13077a38d88496783340e801ff6a65722c174e22c",
+      "source": {
+        "lawId": "rdleg-1-1996",
+        "anchorId": "rdleg-1-1996-a164",
+        "reference": "Texto refundido de la Ley de Propiedad Intelectual · artículo 164",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-8930#a164"
+      },
+      "articleSha256": "7d125761bcde03fc3ff02d3c0a38a91cebe09de328b9b2ee4efec3a58bd80415",
+      "evidence": "rifaria para cada categoría de usuario. 2. Las tarifas generales deberán prever reducciones para las entidades culturales que carezcan de finalidad lucrativa. 3. El importe de las tarifas generales se establecerá en condiciones razonables, atendiendo al valor económico de la utili",
+      "testedPhrase": "reducciones para las entidades culturales",
+      "group": "gestion",
+      "difficultyIntent": "intermedia",
+      "optionWords": [
+        {
+          "id": "a",
+          "correct": false,
+          "words": 7
+        },
+        {
+          "id": "b",
+          "correct": true,
+          "words": 7
+        },
+        {
+          "id": "c",
+          "correct": false,
+          "words": 10
+        },
+        {
+          "id": "d",
+          "correct": false,
+          "words": 10
+        }
+      ]
+    },
+    {
+      "id": "m3-pi-20261203-31",
+      "topicId": "especifico-28",
+      "decision": "rewritten",
+      "beforeSha256": "b48484c78213c4c3a5eab52774520bdb6e55a8d7de2ba92aa577a9bbda4de382",
+      "afterSha256": "42d1851ef1cc15eb0c6f97bb3f92a79d3eaf5131c6efab1aacc5fc78a7e6bcb8",
+      "source": {
+        "lawId": "rdleg-1-1996",
+        "anchorId": "rdleg-1-1996-a163",
+        "reference": "Texto refundido de la Ley de Propiedad Intelectual · artículo 163",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-8930#a163"
+      },
+      "articleSha256": "eb021470b8e71a82908324180201640a643ec3cf564386775884376427a1b09d",
+      "evidence": "rios que lo soliciten, salvo motivo justificado, la concesión de autorizaciones no exclusivas de los derechos gestionados, actuando ambas partes bajo los principios de buena fe y transparencia, para lo cual intercambiarán toda la información que sea necesaria. Se considerará usuar",
+      "testedPhrase": "no exclusivas de los derechos gestionados",
+      "group": "gestion",
+      "difficultyIntent": "intermedia",
+      "optionWords": [
+        {
+          "id": "a",
+          "correct": false,
+          "words": 13
+        },
+        {
+          "id": "b",
+          "correct": false,
+          "words": 14
+        },
+        {
+          "id": "c",
+          "correct": true,
+          "words": 14
+        },
+        {
+          "id": "d",
+          "correct": false,
+          "words": 13
+        }
+      ]
+    },
+    {
+      "id": "m3-pi-20261203-32",
+      "topicId": "especifico-28",
+      "decision": "rewritten",
+      "beforeSha256": "5f64b0f383dd8c4753be83d69d5205467726eb94aaf4a18c52c4a61db4c5aa93",
+      "afterSha256": "2f27465651ebec293251e32b619d76682a60e2caa1ac0f9a992f97ef9cdb5aad",
+      "source": {
+        "lawId": "rdleg-1-1996",
+        "anchorId": "rdleg-1-1996-a20",
+        "reference": "Texto refundido de la Ley de Propiedad Intelectual · artículo 20",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-8930#a20"
+      },
+      "articleSha256": "54675e6f44ccd7c51dcd9d68409a6353a9b5b6651f495cf484b813304cd93bed",
+      "evidence": "bricos o inalámbricos, de tal forma que cualquier persona pueda acceder a ellas desde el lugar y en el momento que elija. j) El acceso público en cualquier forma a las obras incorporadas a una base de datos, aunque dicha base de datos no esté protegida por las disposici",
+      "testedPhrase": "desde el lugar y en el momento",
+      "group": "derechos",
+      "difficultyIntent": "intermedia",
+      "optionWords": [
+        {
+          "id": "a",
+          "correct": false,
+          "words": 9
+        },
+        {
+          "id": "b",
+          "correct": false,
+          "words": 9
+        },
+        {
+          "id": "c",
+          "correct": false,
+          "words": 11
+        },
+        {
+          "id": "d",
+          "correct": true,
+          "words": 9
+        }
+      ]
+    },
+    {
+      "id": "m3-pi-20261203-33",
+      "topicId": "especifico-28",
+      "decision": "rewritten",
+      "beforeSha256": "accd956f77e14385d9708a32480e5afec3b5b11eb2f9cf3fc206b89c5ebed990",
+      "afterSha256": "65764b5c98c865f838596344b9593b105bd8c87d55292fed8e801e0c4420a582",
+      "source": {
+        "lawId": "rdleg-1-1996",
+        "anchorId": "rdleg-1-1996-a5",
+        "reference": "Texto refundido de la Ley de Propiedad Intelectual · artículo 5",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-8930#a5"
+      },
+      "articleSha256": "cf8657676cdb3fcbc0ec9de9782ecb219d888f5f796774c53074d995b4c6c018",
+      "evidence": "o obstante, de la protección que esta Ley concede al autor se podrán beneficiar personas jurídicas en los casos expresamente previstos en ella.",
+      "testedPhrase": "personas jurídicas en los casos expresamente previstos",
+      "group": "autoria",
+      "difficultyIntent": "alta",
+      "optionWords": [
+        {
+          "id": "a",
+          "correct": true,
+          "words": 16
+        },
+        {
+          "id": "b",
+          "correct": false,
+          "words": 18
+        },
+        {
+          "id": "c",
+          "correct": false,
+          "words": 18
+        },
+        {
+          "id": "d",
+          "correct": false,
+          "words": 15
+        }
+      ]
+    },
+    {
+      "id": "m3-pi-ampliacion-20261203-01",
+      "topicId": "especifico-28",
+      "decision": "rewritten",
+      "beforeSha256": "8d43f6c52e70510d1e16afa9584c96da8556a8df8c31e93f99d06f5b1fa4bbc6",
+      "afterSha256": "adac16dc91b4455610c19fbaf9e1b6bb516cd89f9f04424370989cf4d2e3b09f",
+      "source": {
+        "lawId": "rdleg-1-1996",
+        "anchorId": "rdleg-1-1996-a9",
+        "reference": "TRLPI · artículo 9",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-8930#a9"
+      },
+      "articleSha256": "fb11c4179116f07b30506a39d39c83de5af4b9c8efd2c4db77a8e2a3ecdf4ecc",
+      "evidence": "Se considerará obra compuesta la obra nueva que incorpore una obra preexistente sin la colaboración del autor de esta última, sin perjuicio de los derechos que a éste correspondan y de su necesaria autorización. 2. La obra que constituya creación autónoma se considerará independiente",
+      "testedPhrase": "sin la colaboración del autor de esta última",
+      "group": "autoria",
+      "difficultyIntent": "intermedia",
+      "optionWords": [
+        {
+          "id": "a",
+          "correct": true,
+          "words": 10
+        },
+        {
+          "id": "b",
+          "correct": false,
+          "words": 11
+        },
+        {
+          "id": "c",
+          "correct": false,
+          "words": 10
+        },
+        {
+          "id": "d",
+          "correct": false,
+          "words": 10
+        }
+      ]
+    },
+    {
+      "id": "m3-pi-ampliacion-20261203-02",
+      "topicId": "especifico-28",
+      "decision": "rewritten",
+      "beforeSha256": "98979e4c55e9c5373f165c6e73219b2481558c67540d8a4f32f33ff6ff819f77",
+      "afterSha256": "2a971f2c2979d674c722fdfbcaa20cc500b45effd888328039687e4928949c66",
+      "source": {
+        "lawId": "rdleg-1-1996",
+        "anchorId": "rdleg-1-1996-a51",
+        "reference": "TRLPI · artículo 51",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-8930#a51"
+      },
+      "articleSha256": "a95948f7628d6ec14a5de41e64d91e273d26562905e60352cb3984dd93dd4feb",
+      "evidence": "an sido cedidos en exclusiva y con el alcance necesario para el ejercicio de la actividad habitual del empresario en el momento de la entrega de la obra realizada en virtud de dicha relación laboral. 3. En ningún caso podrá el empresario utilizar la obra o disponer de ella",
+      "testedPhrase": "actividad habitual del empresario",
+      "group": "contratos",
+      "difficultyIntent": "intermedia",
+      "optionWords": [
+        {
+          "id": "a",
+          "correct": false,
+          "words": 17
+        },
+        {
+          "id": "b",
+          "correct": true,
+          "words": 16
+        },
+        {
+          "id": "c",
+          "correct": false,
+          "words": 15
+        },
+        {
+          "id": "d",
+          "correct": false,
+          "words": 17
+        }
+      ]
+    },
+    {
+      "id": "m3-pi-ampliacion-20261203-03",
+      "topicId": "especifico-28",
+      "decision": "rewritten",
+      "beforeSha256": "3e52b1ca3b426f6b886da92635a2267afb921d22475a05f9c78da46c57a8dbca",
+      "afterSha256": "8a77ac960286b50474a6f5e36b08cb11e4e985db2167134bb75e7804e1dd9590",
+      "source": {
+        "lawId": "rdleg-1-1996",
+        "anchorId": "rdleg-1-1996-a50",
+        "reference": "TRLPI · artículo 50",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-8930#a50"
+      },
+      "articleSha256": "b4ed8926534f6a5c3469abfdbb426dbcff1c43ee7e9003580060bf509a14611e",
+      "evidence": "á facultado para utilizar la obra de acuerdo con los términos de la cesión y en concurrencia tanto con otros cesionarios como con el propio cedente. Su derecho será intransmisible, salvo en los supuestos previstos en el párrafo tercero del artículo anterior. 2. Las autorizaciones",
+      "testedPhrase": "concurrencia tanto con otros cesionarios",
+      "group": "contratos",
+      "difficultyIntent": "intermedia",
+      "optionWords": [
+        {
+          "id": "a",
+          "correct": false,
+          "words": 15
+        },
+        {
+          "id": "b",
+          "correct": false,
+          "words": 16
+        },
+        {
+          "id": "c",
+          "correct": true,
+          "words": 15
+        },
+        {
+          "id": "d",
+          "correct": false,
+          "words": 14
+        }
+      ]
+    },
+    {
+      "id": "m3-pi-ampliacion-20261203-04",
+      "topicId": "especifico-28",
+      "decision": "rewritten",
+      "beforeSha256": "725cd8bfe0f108fe670c0d6dc6e70faa8b78d59fd421fb6bf6d39b800e27bc8f",
+      "afterSha256": "724a6bf8b3d0536a644428deb6e8244209dc2f8a871505aa6aef460ef6bb86bf",
+      "source": {
+        "lawId": "rdleg-1-1996",
+        "anchorId": "rdleg-1-1996-a58",
+        "reference": "TRLPI · artículo 58",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-8930#a58"
+      },
+      "articleSha256": "be15e0dd7ffc19f7b453081fb6a580cbfbc7dc3fb8a89a806870e3c28e2ea8fe",
+      "evidence": "erechohabientes ceden al editor, mediante compensación económica, el derecho de reproducir su obra y el de distribuirla. El editor se obliga a realizar estas operaciones por su cuenta y riesgo en las condiciones pactadas y con sujeción a lo dispuesto en esta ley. 2. Esta cesión ",
+      "testedPhrase": "reproducir su obra y el de distribuirla",
+      "group": "contratos",
+      "difficultyIntent": "intermedia",
+      "optionWords": [
+        {
+          "id": "a",
+          "correct": false,
+          "words": 10
+        },
+        {
+          "id": "b",
+          "correct": false,
+          "words": 9
+        },
+        {
+          "id": "c",
+          "correct": false,
+          "words": 9
+        },
+        {
+          "id": "d",
+          "correct": true,
+          "words": 9
+        }
+      ]
+    },
+    {
+      "id": "m3-pi-ampliacion-20261203-05",
+      "topicId": "especifico-28",
+      "decision": "rewritten",
+      "beforeSha256": "2f129009f5cca1f821ec55eca567174e678fc54c625e6fe8f02f122341a0e8c7",
+      "afterSha256": "fff61657aaac4b7717d7388ffd61e2f6c1d524016efe4400f12e57dda2586357",
+      "source": {
+        "lawId": "rdleg-1-1996",
+        "anchorId": "rdleg-1-1996-a60",
+        "reference": "TRLPI · artículo 60",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-8930#a60"
+      },
+      "articleSha256": "0d7225f8ae507808e51499652d22f8d1c6693341b555b645031b3e08e4af6d32",
+      "evidence": "lación de los ejemplares de la única o primera edición, que no podrá exceder de dos años contados desde que el autor entregue al editor la obra en condiciones adecuadas para realizar la reproducción de la misma. 7.º El plazo en que el autor deberá ",
+      "testedPhrase": "dos años",
+      "group": "contratos",
+      "difficultyIntent": "intermedia",
+      "optionWords": [
+        {
+          "id": "a",
+          "correct": true,
+          "words": 13
+        },
+        {
+          "id": "b",
+          "correct": false,
+          "words": 14
+        },
+        {
+          "id": "c",
+          "correct": false,
+          "words": 13
+        },
+        {
+          "id": "d",
+          "correct": false,
+          "words": 14
+        }
+      ]
+    },
+    {
+      "id": "m3-pi-ampliacion-20261203-06",
+      "topicId": "especifico-28",
+      "decision": "rewritten",
+      "beforeSha256": "ea0eb27c62bfb473a7fd1b423c72124f958c0c1afcfe8d1e4322ccef837bb6d7",
+      "afterSha256": "ec8185bdfd6ca8a62fcd4d10955bf105452d47784fe41a01b22cffb1ffdbce0a",
+      "source": {
+        "lawId": "rdleg-1-1996",
+        "anchorId": "rdleg-1-1996-a74",
+        "reference": "TRLPI · artículo 74",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-8930#a74"
+      },
+      "articleSha256": "8e7e01312497a526de17ba5e32a48d27bb39c79cd5fa362e787e852f2e94a08b",
+      "evidence": "tor o sus derechohabientes ceden a una persona natural o jurídica el derecho de representar o ejecutar públicamente una obra literaria, dramática, musical, dramático-musical, pantomímica o coreográfica, mediante compensación económica. El cesionario se obliga a llevar a cabo la comun",
+      "testedPhrase": "representar o ejecutar públicamente una obra",
+      "group": "contratos",
+      "difficultyIntent": "intermedia",
+      "optionWords": [
+        {
+          "id": "a",
+          "correct": false,
+          "words": 11
+        },
+        {
+          "id": "b",
+          "correct": true,
+          "words": 10
+        },
+        {
+          "id": "c",
+          "correct": false,
+          "words": 12
+        },
+        {
+          "id": "d",
+          "correct": false,
+          "words": 11
+        }
+      ]
+    },
+    {
+      "id": "m3-pi-ampliacion-20261203-07",
+      "topicId": "especifico-28",
+      "decision": "rewritten",
+      "beforeSha256": "8f33de662951ed19d2a2269e12019c59700076bef22cda876a86ba4e64b60fd4",
+      "afterSha256": "b246c8813cf0ab77b493047b94e49c7c961408a65599d2f021a3973a47971306",
+      "source": {
+        "lawId": "rdleg-1-1996",
+        "anchorId": "rdleg-1-1996-a75",
+        "reference": "TRLPI · artículo 75",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-8930#a75"
+      },
+      "articleSha256": "2b662fd505d707bf20f68a923dfd9f548e2a13e3bd641f1ffc41bcf3ebd4a042",
+      "evidence": "úblico. En todo caso, la duración de la cesión en exclusiva no podrá exceder de cinco años. 2. En el contrato deberá estipularse el plazo dentro del cual debe llevarse a efecto la comunicación única o primera de la obra. Dicho plazo no podrá ser supe",
+      "testedPhrase": "cinco años",
+      "group": "contratos",
+      "difficultyIntent": "intermedia",
+      "optionWords": [
+        {
+          "id": "a",
+          "correct": false,
+          "words": 2
+        },
+        {
+          "id": "b",
+          "correct": false,
+          "words": 2
+        },
+        {
+          "id": "c",
+          "correct": true,
+          "words": 2
+        },
+        {
+          "id": "d",
+          "correct": false,
+          "words": 2
+        }
+      ]
+    },
+    {
+      "id": "m3-pi-ampliacion-20261203-08",
+      "topicId": "especifico-28",
+      "decision": "rewritten",
+      "beforeSha256": "3b7f28db281ee2ed0b92c20882fd469a7900ccd78c7f92ab0508807d88aafbe8",
+      "afterSha256": "502761bc4ca584e3741f513ff149a01255f1cabf995e0497c6ee2b2f07c22391",
+      "source": {
+        "lawId": "rdleg-1-1996",
+        "anchorId": "rdleg-1-1996-a76",
+        "reference": "TRLPI · artículo 76",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-8930#a76"
+      },
+      "articleSha256": "9710bf08816668ab1ba617b3cbc9bebec05a45203ac6fd641545c2b308ef7a88",
+      "evidence": "tas quedarán limitadas a las de recitación y representación en teatros, salas o recintos cuya entrada requiera el pago de una cantidad de dinero.",
+      "testedPhrase": "recintos cuya entrada requiera el pago",
+      "group": "contratos",
+      "difficultyIntent": "intermedia",
+      "optionWords": [
+        {
+          "id": "a",
+          "correct": false,
+          "words": 14
+        },
+        {
+          "id": "b",
+          "correct": false,
+          "words": 12
+        },
+        {
+          "id": "c",
+          "correct": false,
+          "words": 14
+        },
+        {
+          "id": "d",
+          "correct": true,
+          "words": 12
+        }
+      ]
+    },
+    {
+      "id": "m3-pi-ampliacion-20261203-09",
+      "topicId": "especifico-28",
+      "decision": "rewritten",
+      "beforeSha256": "cd5ca24a41ad0ddd89af55158d35818293a690e08eb274beb84ea94e05b9ca35",
+      "afterSha256": "46de12832b239f0bc5add412f317a280e57431ad696ae774c63d7b04b66f4911",
+      "source": {
+        "lawId": "rdleg-1-1996",
+        "anchorId": "rdleg-1-1996-a87",
+        "reference": "TRLPI · artículo 87",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-8930#a87"
+      },
+      "articleSha256": "be55d5635237c99e69097294d72c0035dfde6c5548debc5719c0d66f70ca794e",
+      "evidence": "o los diálogos. 3. Los autores de las composiciones musicales, con o sin letra, creadas especialmente para esta obra.",
+      "testedPhrase": "creadas especialmente para esta obra",
+      "group": "autoria",
+      "difficultyIntent": "alta",
+      "optionWords": [
+        {
+          "id": "a",
+          "correct": true,
+          "words": 11
+        },
+        {
+          "id": "b",
+          "correct": false,
+          "words": 11
+        },
+        {
+          "id": "c",
+          "correct": false,
+          "words": 12
+        },
+        {
+          "id": "d",
+          "correct": false,
+          "words": 12
+        }
+      ]
+    },
+    {
+      "id": "m3-pi-ampliacion-20261203-10",
+      "topicId": "especifico-28",
+      "decision": "rewritten",
+      "beforeSha256": "fe89380d864db9c0eddcccfab8c7449c7ac95e8ca110dbca5738334266c99e3f",
+      "afterSha256": "56f2336ad6bdf262b30dcba271110a0a4d999df0516c9351991a9ce0393f6f93",
+      "source": {
+        "lawId": "rdleg-1-1996",
+        "anchorId": "rdleg-1-1996-a88",
+        "reference": "TRLPI · artículo 88",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-8930#a88"
+      },
+      "articleSha256": "a715f8683df5786f727fca620bc9cd66072006a1e128c01d379c134d4f1ddd5f",
+      "evidence": "los autores, por el contrato de producción de la obra audiovisual se presumirán cedidos en exclusiva al productor, con las limitaciones establecidas en este Título, los derechos de reproducción, distribución y comunicación pública, así como los de doblaje o subtitulado de ",
+      "testedPhrase": "cedidos en exclusiva al productor",
+      "group": "contratos",
+      "difficultyIntent": "intermedia",
+      "optionWords": [
+        {
+          "id": "a",
+          "correct": false,
+          "words": 14
+        },
+        {
+          "id": "b",
+          "correct": true,
+          "words": 13
+        },
+        {
+          "id": "c",
+          "correct": false,
+          "words": 14
+        },
+        {
+          "id": "d",
+          "correct": false,
+          "words": 15
+        }
+      ]
+    },
+    {
+      "id": "m3-pi-ampliacion-20261203-11",
+      "topicId": "especifico-28",
+      "decision": "rewritten",
+      "beforeSha256": "08cce51e03fc48d9cbb5f19e37a992e9c68bb9923f244fffdf907bf7f11b7cd4",
+      "afterSha256": "0b3aaaa95026c6d823ca792dfc3c0ef65d69dfaf49a2c26a9ec317a45522ab70",
+      "source": {
+        "lawId": "rdleg-1-1996",
+        "anchorId": "rdleg-1-1996-a111",
+        "reference": "TRLPI · artículo 111",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-8930#a111"
+      },
+      "articleSha256": "0fd0623b9bb89c13c7f0a968e57fa7dd105b381c14eb6c1f78551ad2104da623",
+      "evidence": "te Título. Para tal designación, que deberá formalizarse por escrito, valdrá el acuerdo mayoritario de los intérpretes. Esta obligación no alcanza a los solistas ni a los directores de orquesta o de escena.",
+      "testedPhrase": "acuerdo mayoritario",
+      "group": "prestaciones",
+      "difficultyIntent": "alta",
+      "optionWords": [
+        {
+          "id": "a",
+          "correct": false,
+          "words": 18
+        },
+        {
+          "id": "b",
+          "correct": false,
+          "words": 16
+        },
+        {
+          "id": "c",
+          "correct": true,
+          "words": 18
+        },
+        {
+          "id": "d",
+          "correct": false,
+          "words": 18
+        }
+      ]
+    },
+    {
+      "id": "m3-pi-ampliacion-20261203-12",
+      "topicId": "especifico-28",
+      "decision": "rewritten",
+      "beforeSha256": "fc455b0f1a39c0b42e7d9749608e4b0716400ce64d384c7e51d4cdb8b56db518",
+      "afterSha256": "3253eb6fc15136628df04c6da5227a2a1aa2134645f2bd3c118a3f8ae75a19bf",
+      "source": {
+        "lawId": "rdleg-1-1996",
+        "anchorId": "rdleg-1-1996-a112",
+        "reference": "TRLPI · artículo 112",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-8930#a112"
+      },
+      "articleSha256": "58a86bee35aaa99a9b2bcc5bfb41badc00d2724b39b7920097768c1eed750688",
+      "evidence": "de explotación reconocidos a los artistas intérpretes o ejecutantes tendrán una duración de cincuenta años, computados desde el día 1 de enero del año siguiente al de la interpretación o ejecución. No obstante, si, dentro de dicho período, se publica o se comunica l",
+      "testedPhrase": "duración de cincuenta años",
+      "group": "duracion",
+      "difficultyIntent": "intermedia",
+      "optionWords": [
+        {
+          "id": "a",
+          "correct": false,
+          "words": 13
+        },
+        {
+          "id": "b",
+          "correct": false,
+          "words": 13
+        },
+        {
+          "id": "c",
+          "correct": false,
+          "words": 13
+        },
+        {
+          "id": "d",
+          "correct": true,
+          "words": 13
+        }
+      ]
+    },
+    {
+      "id": "m3-pi-ampliacion-20261203-13",
+      "topicId": "especifico-28",
+      "decision": "rewritten",
+      "beforeSha256": "79e2f9166578273c122ca0b24514ac8ffc49a93828be961ddad9b43ef9b2b3f5",
+      "afterSha256": "6b0d4b96d80c9763ffed25dbbc28ca3b9208476ef66e628803e6d36499b264d8",
+      "source": {
+        "lawId": "rdleg-1-1996",
+        "anchorId": "rdleg-1-1996-a112",
+        "reference": "TRLPI · artículo 112",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-8930#a112"
+      },
+      "articleSha256": "58a86bee35aaa99a9b2bcc5bfb41badc00d2724b39b7920097768c1eed750688",
+      "evidence": "esde el día 1 de enero del año siguiente a la fecha de la primera publicación o la primera comunicación pública, si ésta es anterior. Si la publicación o comunicación pública de la grabación de la interpretación o ejecución se produjera en un fonograma, los mencionados derechos expirarán a l",
+      "testedPhrase": "la primera comunicación pública, si ésta es anterior",
+      "group": "duracion",
+      "difficultyIntent": "alta",
+      "optionWords": [
+        {
+          "id": "a",
+          "correct": true,
+          "words": 7
+        },
+        {
+          "id": "b",
+          "correct": false,
+          "words": 7
+        },
+        {
+          "id": "c",
+          "correct": false,
+          "words": 7
+        },
+        {
+          "id": "d",
+          "correct": false,
+          "words": 7
+        }
+      ]
+    },
+    {
+      "id": "m3-pi-ampliacion-20261203-14",
+      "topicId": "especifico-28",
+      "decision": "rewritten",
+      "beforeSha256": "5a30162a47b1133928335d025a2d67461e599c7dc84438db37d162273b275300",
+      "afterSha256": "3ca06b5c34539330d6a31c91225a470a14dc5397981830302bbdd3829eeeca95",
+      "source": {
+        "lawId": "rdleg-1-1996",
+        "anchorId": "rdleg-1-1996-a113",
+        "reference": "TRLPI · artículo 113",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-8930#a113"
+      },
+      "articleSha256": "49e1e55fbef7501f9aaafb8c12ed953f2ad80034078f1920bdc71f381222d1d0",
+      "evidence": "modificación, mutilación o cualquier atentado sobre su actuación que lesione su prestigio o reputación. 2. Será necesaria la autorización expresa del artista, durante toda su vida, para el doblaje de su actuación en su propia lengua. 3. Fallecido el artista, el ",
+      "testedPhrase": "prestigio o reputación",
+      "group": "prestaciones",
+      "difficultyIntent": "intermedia",
+      "optionWords": [
+        {
+          "id": "a",
+          "correct": false,
+          "words": 11
+        },
+        {
+          "id": "b",
+          "correct": true,
+          "words": 11
+        },
+        {
+          "id": "c",
+          "correct": false,
+          "words": 10
+        },
+        {
+          "id": "d",
+          "correct": false,
+          "words": 12
+        }
+      ]
+    },
+    {
+      "id": "m3-pi-ampliacion-20261203-15",
+      "topicId": "especifico-28",
+      "decision": "rewritten",
+      "beforeSha256": "c5827f13277c5a8251ba90c2c23d8b743eaa1a042e01adcff34f025240cfa481",
+      "afterSha256": "5c4855eb20571153bcba592eba343d69d43ecf5a382da81f3ff5844e84088b2b",
+      "source": {
+        "lawId": "rdleg-1-1996",
+        "anchorId": "rdleg-1-1996-a119",
+        "reference": "TRLPI · artículo 119",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-8930#a119"
+      },
+      "articleSha256": "cf39ee6cbfee9b2641b1c40f854f498eaf61ec55bab939082b4ad22ac4a363a2",
+      "evidence": "ración de los derechos. Los derechos de los productores de fonogramas expirarán cincuenta años después de que se haya hecho la grabación. No obstante, si el fonograma se publica lícitamente durante dicho período, los derechos expirarán setenta años después de la fecha de la primera publicación l",
+      "testedPhrase": "cincuenta años después de que se haya hecho la grabación",
+      "group": "duracion",
+      "difficultyIntent": "intermedia",
+      "optionWords": [
+        {
+          "id": "a",
+          "correct": false,
+          "words": 12
+        },
+        {
+          "id": "b",
+          "correct": false,
+          "words": 12
+        },
+        {
+          "id": "c",
+          "correct": true,
+          "words": 12
+        },
+        {
+          "id": "d",
+          "correct": false,
+          "words": 12
+        }
+      ]
+    },
+    {
+      "id": "m3-pi-ampliacion-20261203-16",
+      "topicId": "especifico-28",
+      "decision": "rewritten",
+      "beforeSha256": "88b5e8a7bab5c4f77e3674bf9fa559f2fd9eacfb3cd101ae37656bce4a07ef7d",
+      "afterSha256": "506c8258d4353b5d27065808c151d3c5562a631edc78ea9cd7cdba955165fd81",
+      "source": {
+        "lawId": "rdleg-1-1996",
+        "anchorId": "rdleg-1-1996-a119",
+        "reference": "TRLPI · artículo 119",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-8930#a119"
+      },
+      "articleSha256": "cf39ee6cbfee9b2641b1c40f854f498eaf61ec55bab939082b4ad22ac4a363a2",
+      "evidence": "te dicho período, los derechos expirarán setenta años después de la fecha de la primera publicación lícita. Si durante el citado período no se efectúa publicación lícita alguna pero el fonograma se comunica lícitamente al público, los derechos expirarán setenta años",
+      "testedPhrase": "primera publicación lícita",
+      "group": "duracion",
+      "difficultyIntent": "alta",
+      "optionWords": [
+        {
+          "id": "a",
+          "correct": false,
+          "words": 7
+        },
+        {
+          "id": "b",
+          "correct": false,
+          "words": 7
+        },
+        {
+          "id": "c",
+          "correct": false,
+          "words": 7
+        },
+        {
+          "id": "d",
+          "correct": true,
+          "words": 7
+        }
+      ]
+    },
+    {
+      "id": "m3-pi-ampliacion-20261203-17",
+      "topicId": "especifico-28",
+      "decision": "rewritten",
+      "beforeSha256": "317b85aaa0abc00fa2e9b0e252f13730bc90f9f87ef93e9843228d64b3684372",
+      "afterSha256": "240e548e257c3125eca31a980d7fa82d6db3e850edc581fc5ddf9d3ce0ea7ae7",
+      "source": {
+        "lawId": "rdleg-1-1996",
+        "anchorId": "rdleg-1-1996-a125",
+        "reference": "TRLPI · artículo 125",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-8930#a125"
+      },
+      "articleSha256": "50828d9c5e02516b043d8d701df6bb680c4a6f3924eb240ebe8276c1559f1ca5",
+      "evidence": "íodo, la grabación se divulga lícitamente, los citados derechos expirarán a los cincuenta años desde la divulgación, computados desde el día 1 de enero del año siguiente a la fecha en que ésta se produzca.",
+      "testedPhrase": "cincuenta años desde la divulgación",
+      "group": "duracion",
+      "difficultyIntent": "alta",
+      "optionWords": [
+        {
+          "id": "a",
+          "correct": true,
+          "words": 7
+        },
+        {
+          "id": "b",
+          "correct": false,
+          "words": 7
+        },
+        {
+          "id": "c",
+          "correct": false,
+          "words": 7
+        },
+        {
+          "id": "d",
+          "correct": false,
+          "words": 7
+        }
+      ]
+    },
+    {
+      "id": "m3-pi-ampliacion-20261203-18",
+      "topicId": "especifico-28",
+      "decision": "rewritten",
+      "beforeSha256": "cc8005da0ce90d521d1988dd540d25ca04d8b283d2389b0125a68421da962057",
+      "afterSha256": "7f41760080a161d2d105940a4d87ebaee6bfc898fb399a5b18cb8fa8944caa28",
+      "source": {
+        "lawId": "rdleg-1-1996",
+        "anchorId": "rdleg-1-1996-a128",
+        "reference": "TRLPI · artículo 128",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-8930#a128"
+      },
+      "articleSha256": "fc631324a59a9a3fc7da116fe2889066eedcac56d15056fe10dbf3885e0ec0a3",
+      "evidence": "n de veinticinco años computados desde el día 1 de enero del año siguiente a la fecha de realización de la fotografía o reproducción.",
+      "testedPhrase": "fecha de realización de la fotografía",
+      "group": "duracion",
+      "difficultyIntent": "alta",
+      "optionWords": [
+        {
+          "id": "a",
+          "correct": false,
+          "words": 7
+        },
+        {
+          "id": "b",
+          "correct": true,
+          "words": 7
+        },
+        {
+          "id": "c",
+          "correct": false,
+          "words": 7
+        },
+        {
+          "id": "d",
+          "correct": false,
+          "words": 7
+        }
+      ]
+    },
+    {
+      "id": "m3-pi-ampliacion-20261203-19",
+      "topicId": "especifico-28",
+      "decision": "rewritten",
+      "beforeSha256": "7b99b25bcbbc02e3544bf6e77c9bce7c5d2576e2e23617515b8232ea0f99aa3f",
+      "afterSha256": "ccdf3a2133ba95d2a655d171840707364e730be54e533941d96f9f7a7410e65e",
+      "source": {
+        "lawId": "rdleg-1-1996",
+        "anchorId": "rdleg-1-1996-a130",
+        "reference": "TRLPI · artículo 130",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-8930#a130"
+      },
+      "articleSha256": "2f2fa613bdf9a2d943c3c175cd75d934aa9d1897d1d01cd4fc8e4b45ee471e34",
+      "evidence": "ación de los derechos. 1. Los derechos reconocidos en el artículo 129.1 durarán veinticinco años, computados desde el día 1 de enero del año siguiente al de la divulgación lícita de la obra. 2. Los derechos reconocidos en el artículo 129.2 durarán veintici",
+      "testedPhrase": "veinticinco años",
+      "group": "duracion",
+      "difficultyIntent": "intermedia",
+      "optionWords": [
+        {
+          "id": "a",
+          "correct": false,
+          "words": 12
+        },
+        {
+          "id": "b",
+          "correct": false,
+          "words": 12
+        },
+        {
+          "id": "c",
+          "correct": true,
+          "words": 12
+        },
+        {
+          "id": "d",
+          "correct": false,
+          "words": 12
+        }
+      ]
+    },
+    {
+      "id": "m3-pi-ampliacion-20261203-20",
+      "topicId": "especifico-28",
+      "decision": "rewritten",
+      "beforeSha256": "f4d226c88b3c825a7d3b55bba33c57f35149205952a0b44eba90210068b6d1ed",
+      "afterSha256": "ed4acb5e9cc20d98fc7133bd861b2824df75ba3a3f7d06bad9bec791c356824c",
+      "source": {
+        "lawId": "rdleg-1-1996",
+        "anchorId": "rdleg-1-1996-a145",
+        "reference": "TRLPI · artículo 145",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-8930#a145"
+      },
+      "articleSha256": "46fb8106d93c72e91e36634f5bce3ea11b1540fcb9b28a996549b0d8f4f568db",
+      "evidence": "tarse directamente ante la jurisdicción civil las acciones correspondientes. 3. Se presumirá, salvo prueba en contrario, que los derechos inscritos existen y pertenecen a su titular en la forma determinada en el asiento respectivo. 4. El Registro será público, sin perjuicio de l",
+      "testedPhrase": "Se presumirá, salvo prueba en contrario",
+      "group": "defensa",
+      "difficultyIntent": "intermedia",
+      "optionWords": [
+        {
+          "id": "a",
+          "correct": false,
+          "words": 15
+        },
+        {
+          "id": "b",
+          "correct": false,
+          "words": 14
+        },
+        {
+          "id": "c",
+          "correct": false,
+          "words": 14
+        },
+        {
+          "id": "d",
+          "correct": true,
+          "words": 14
+        }
+      ]
+    },
+    {
+      "id": "m3-pi-ampliacion-20261203-21",
+      "topicId": "especifico-28",
+      "decision": "rewritten",
+      "beforeSha256": "91c8518e54509b3e0429927176bd24777c7eee0c85b0cf87ff80de9f56188f93",
+      "afterSha256": "f4eef295f8a94e17a82d98b7677a49c93ddd2a688d1e2801de7cf1abc0313d1d",
+      "source": {
+        "lawId": "rdleg-1-1996",
+        "anchorId": "rdleg-1-1996-a140",
+        "reference": "TRLPI · artículo 140",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-8930#a140"
+      },
+      "articleSha256": "e76f892ae266deab370e700efd9e598e712c4aed91def87a5b9747cf5df9164c",
+      "evidence": "or la utilización ilícita. En el caso de daño moral procederá su indemnización, aun no probada la existencia de perjuicio económico. Para su valoración se atenderá a las circunstancias de la infracción, gravedad de la lesión y grado de difusión ilícita de la obra. b) La cantidad que como re",
+      "testedPhrase": "aun no probada la existencia de perjuicio económico",
+      "group": "defensa",
+      "difficultyIntent": "intermedia",
+      "optionWords": [
+        {
+          "id": "a",
+          "correct": true,
+          "words": 13
+        },
+        {
+          "id": "b",
+          "correct": false,
+          "words": 14
+        },
+        {
+          "id": "c",
+          "correct": false,
+          "words": 15
+        },
+        {
+          "id": "d",
+          "correct": false,
+          "words": 15
+        }
+      ]
+    },
+    {
+      "id": "m3-pi-ampliacion-20261203-22",
+      "topicId": "especifico-28",
+      "decision": "rewritten",
+      "beforeSha256": "cf2bd0b0fefada5671814b403d0019d94ea0fcfc5861eeac6111d74f7f9bd027",
+      "afterSha256": "9ffc200d7456ec2e4dd764ab866a9a602308614034f23833c8070c798ee6ab16",
+      "source": {
+        "lawId": "rdleg-1-1996",
+        "anchorId": "rdleg-1-1996-a148",
+        "reference": "TRLPI · artículo 148",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-8930#a148"
+      },
+      "articleSha256": "da50891fccf952c7a55a7c84ed23f22150ea5bd17007fde48659f11e161c9b9c",
+      "evidence": " entenderá concedida, si no se notifica resolución en contrario, en el plazo de tres meses desde la presentación de la solicitud.",
+      "testedPhrase": "tres meses desde la presentación de la solicitud",
+      "group": "gestion",
+      "difficultyIntent": "intermedia",
+      "optionWords": [
+        {
+          "id": "a",
+          "correct": false,
+          "words": 13
+        },
+        {
+          "id": "b",
+          "correct": true,
+          "words": 13
+        },
+        {
+          "id": "c",
+          "correct": false,
+          "words": 13
+        },
+        {
+          "id": "d",
+          "correct": false,
+          "words": 13
+        }
+      ]
+    },
+    {
+      "id": "m3-pi-ampliacion-20261203-23",
+      "topicId": "especifico-28",
+      "decision": "rewritten",
+      "beforeSha256": "510162893d5bf1ea59a7dde810c97e3cbbc94657007b29aa13eac8094453f086",
+      "afterSha256": "4664389656c32de5a8fb13d17bd55a6e1d9182546b7c902212b9ab3930fe44f5",
+      "source": {
+        "lawId": "rdleg-1-1996",
+        "anchorId": "rdleg-1-1996-a149",
+        "reference": "TRLPI · artículo 149",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-8930#a149"
+      },
+      "articleSha256": "f6de4aebddb570936e66af7ae49634db3d241da905d14a70b927f1362a952f18",
+      "evidence": "iar un previo apercibimiento del Ministerio de Cultura y Deporte, que fijará un plazo no inferior a tres meses para la subsanación o corrección de los hechos señalados. La revocación producirá sus efectos a los tres meses de su publicación en el «Boletín Oficial del Est",
+      "testedPhrase": "plazo no inferior a tres meses",
+      "group": "gestion",
+      "difficultyIntent": "intermedia",
+      "optionWords": [
+        {
+          "id": "a",
+          "correct": false,
+          "words": 2
+        },
+        {
+          "id": "b",
+          "correct": false,
+          "words": 2
+        },
+        {
+          "id": "c",
+          "correct": true,
+          "words": 2
+        },
+        {
+          "id": "d",
+          "correct": false,
+          "words": 2
+        }
+      ]
+    },
+    {
+      "id": "m3-pi-ampliacion-20261203-24",
+      "topicId": "especifico-28",
+      "decision": "rewritten",
+      "beforeSha256": "aea7d882527406a990dbbad203a1a19429dbe70a74d8c26eb5b27d5f5b7fa91b",
+      "afterSha256": "b33a26884ab59653aa9cf5014ceedd9d53182e87f44f3c74f204450dafeda24a",
+      "source": {
+        "lawId": "rdleg-1-1996",
+        "anchorId": "rdleg-1-1996-a153",
+        "reference": "TRLPI · artículo 153",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-8930#a153"
+      },
+      "articleSha256": "fe570c7c8eff05438a0884cb2126a4554f4032fa0d70b2870a28c8a63df21b32",
+      "evidence": "stente la propiedad o el control directo o indirecto, total o parcial. b) Tenga ánimo de lucro. En ningún caso podrán ser considerados como operador de gestión independiente los productores de grabaciones audiovisuales, los productores de fonogramas, las",
+      "testedPhrase": "ánimo de lucro",
+      "group": "gestion",
+      "difficultyIntent": "intermedia",
+      "optionWords": [
+        {
+          "id": "a",
+          "correct": false,
+          "words": 18
+        },
+        {
+          "id": "b",
+          "correct": false,
+          "words": 17
+        },
+        {
+          "id": "c",
+          "correct": false,
+          "words": 19
+        },
+        {
+          "id": "d",
+          "correct": true,
+          "words": 16
+        }
+      ]
+    },
+    {
+      "id": "m3-pi-ampliacion-20261203-25",
+      "topicId": "especifico-28",
+      "decision": "rewritten",
+      "beforeSha256": "e2e968438efe8e802edd41f6db3f17d9508f6f108b56fa0c6f9207a7dfbef2b9",
+      "afterSha256": "869d18b33c1dd66de9ddeb7a2e8011b36e9caa9462a5276d00b85740fc4fef7b",
+      "source": {
+        "lawId": "rdleg-1-1996",
+        "anchorId": "rdleg-1-1996-a160",
+        "reference": "TRLPI · artículo 160",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-8930#a160"
+      },
+      "articleSha256": "c5c07d9dc3436d7f11f83a60547926d8276139828679f35b5cfa6637b6abb9d9",
+      "evidence": " La asamblea general de los miembros de la entidad de gestión, que se convocará al menos una vez al año, tendrá como mínimo las siguientes competencias: a) Aprobar las modificaciones de los estatutos de la entidad. b) Ratificar el reglamento de reparto de los der",
+      "testedPhrase": "al menos una vez al año",
+      "group": "gestion",
+      "difficultyIntent": "intermedia",
+      "optionWords": [
+        {
+          "id": "a",
+          "correct": true,
+          "words": 7
+        },
+        {
+          "id": "b",
+          "correct": false,
+          "words": 8
+        },
+        {
+          "id": "c",
+          "correct": false,
+          "words": 8
+        },
+        {
+          "id": "d",
+          "correct": false,
+          "words": 8
+        }
+      ]
+    },
+    {
+      "id": "m3-pi-ampliacion-20261203-26",
+      "topicId": "especifico-28",
+      "decision": "rewritten",
+      "beforeSha256": "99d8243c0fdf1f66150c984d3f4e1f5b483d566e99c5b250516fd5cc4a094bc4",
+      "afterSha256": "0f41e15517451755ed7140015f0d731c4d4767bb9190f7a8b880c8993679f4ff",
+      "source": {
+        "lawId": "rdleg-1-1996",
+        "anchorId": "rdleg-1-1996-a162",
+        "reference": "TRLPI · artículo 162",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-8930#a162"
+      },
+      "articleSha256": "e82a4785373aa4e82aba6dd558c626ab377bae9cbad2ad4df429b119d913a44d",
+      "evidence": "omendada a los órganos de gobierno y representación de la entidad. Dicho órgano no podrá ejercer por sí mismo el poder de gestión o representación de la entidad sin perjuicio de lo previsto en este artículo y en el artículo 160.2. 2. Los estatutos de la entidad de gestión determinarán la ",
+      "testedPhrase": "no podrá ejercer por sí mismo el poder de gestión",
+      "group": "gestion",
+      "difficultyIntent": "intermedia",
+      "optionWords": [
+        {
+          "id": "a",
+          "correct": false,
+          "words": 15
+        },
+        {
+          "id": "b",
+          "correct": true,
+          "words": 16
+        },
+        {
+          "id": "c",
+          "correct": false,
+          "words": 15
+        },
+        {
+          "id": "d",
+          "correct": false,
+          "words": 16
+        }
+      ]
+    },
+    {
+      "id": "m3-pi-ampliacion-20261203-27",
+      "topicId": "especifico-28",
+      "decision": "rewritten",
+      "beforeSha256": "89742f086ff25090caf258f9ef24d74dde7da40b61df98607765e1b0759328c7",
+      "afterSha256": "a48c4e764c826c30983926694d4c21991c69589db238b16c3f08a537e85e4ccf",
+      "source": {
+        "lawId": "rdleg-1-1996",
+        "anchorId": "rdleg-1-1996-a167",
+        "reference": "TRLPI · artículo 167",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-8930#a167"
+      },
+      "articleSha256": "8cd1eafdbf7f575d1ba42aafbf0cb7cc40489c414442dbaff5ce838e96bead9f",
+      "evidence": "artes, los usuarios deberán proporcionar a la entidad de gestión, dentro de los noventa días siguientes a la utilización del derecho y en un formato acordado o establecido previamente, la información pormenorizada y pertinente que esté a su disposición",
+      "testedPhrase": "noventa días",
+      "group": "gestion",
+      "difficultyIntent": "intermedia",
+      "optionWords": [
+        {
+          "id": "a",
+          "correct": false,
+          "words": 6
+        },
+        {
+          "id": "b",
+          "correct": false,
+          "words": 6
+        },
+        {
+          "id": "c",
+          "correct": true,
+          "words": 6
+        },
+        {
+          "id": "d",
+          "correct": false,
+          "words": 6
+        }
+      ]
+    },
+    {
+      "id": "m3-pi-ampliacion-20261203-28",
+      "topicId": "especifico-28",
+      "decision": "rewritten",
+      "beforeSha256": "372a8730da1150eeabb5acf10f0c7386b29bcd3a27617d47e27ab972790337e2",
+      "afterSha256": "6768402b5198d41f9aef6ef082d734de1d1c4156a6f67b5f77d09a6fa0e8b854",
+      "source": {
+        "lawId": "rdleg-1-1996",
+        "anchorId": "rdleg-1-1996-a1-2",
+        "reference": "TRLPI · artículo 168",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-8930#a1-2"
+      },
+      "articleSha256": "e57d7b5228db78c82982a6f9e21bd5852856348eff21cbea074d77b446f936c1",
+      "evidence": "rios del repertorio gestionado por ellos puedan conocer de forma actualizada el coste individual y total a satisfacer al conjunto de dichas entidades y operadores, como resultado de la aplicación de las tarifas a su actividad, y realizar el pago correspondiente.",
+      "testedPhrase": "coste individual y total",
+      "group": "gestion",
+      "difficultyIntent": "intermedia",
+      "optionWords": [
+        {
+          "id": "a",
+          "correct": false,
+          "words": 13
+        },
+        {
+          "id": "b",
+          "correct": false,
+          "words": 14
+        },
+        {
+          "id": "c",
+          "correct": false,
+          "words": 16
+        },
+        {
+          "id": "d",
+          "correct": true,
+          "words": 12
+        }
+      ]
+    },
+    {
+      "id": "m3-pi-ampliacion-20261203-29",
+      "topicId": "especifico-28",
+      "decision": "rewritten",
+      "beforeSha256": "895f53ef968490831aac2d1848656648da8c33dae993259655077d2c375c2e66",
+      "afterSha256": "67a79b5749f1f217fd945843b213bdc1dc9a3f460e2bac1774ad1aed9784171e",
+      "source": {
+        "lawId": "rdleg-1-1996",
+        "anchorId": "rdleg-1-1996-a1-3",
+        "reference": "TRLPI · artículo 169",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-8930#a1-3"
+      },
+      "articleSha256": "22d73a0d85d58ecfb40bc8b3173a927192d0144bc3e479060c0c5a90f2639c07",
+      "evidence": "derechos encomendada a una entidad de gestión no impedirá a su titular conceder autorizaciones no exclusivas para el ejercicio no comercial de los mismos en los términos previstos en los estatutos de la entidad.",
+      "testedPhrase": "autorizaciones no exclusivas",
+      "group": "gestion",
+      "difficultyIntent": "intermedia",
+      "optionWords": [
+        {
+          "id": "a",
+          "correct": true,
+          "words": 15
+        },
+        {
+          "id": "b",
+          "correct": false,
+          "words": 15
+        },
+        {
+          "id": "c",
+          "correct": false,
+          "words": 13
+        },
+        {
+          "id": "d",
+          "correct": false,
+          "words": 15
+        }
+      ]
+    },
+    {
+      "id": "m3-pi-ampliacion-20261203-30",
+      "topicId": "especifico-28",
+      "decision": "rewritten",
+      "beforeSha256": "144657f4cba5c7038680cb864e9b3aa83536dba03b983f61b5e1ad169cc0b6b9",
+      "afterSha256": "13afd3e41cec3f680ac335a2d013d87baa413bb922a68c8a9002fc120c8fa6e9",
+      "source": {
+        "lawId": "rdleg-1-1996",
+        "anchorId": "rdleg-1-1996-a1-11",
+        "reference": "TRLPI · artículo 177",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-8930#a1-11"
+      },
+      "articleSha256": "ee49321809d03cbe7888d043eb0270f3bc7ccb5167a31f8bcca975b6fd60ae9f",
+      "evidence": "encia y exactitud, lo antes posible y, en cualquier caso, en un plazo máximo de nueve meses desde el 1 de enero del año siguiente al de su recaudación. No obstante, dicho plazo podrá incumplirse cuando existan razones objetivas que lo justifiquen y relacionadas, en particular, con los sig",
+      "testedPhrase": "nueve meses desde el 1 de enero del año siguiente",
+      "group": "gestion",
+      "difficultyIntent": "alta",
+      "optionWords": [
+        {
+          "id": "a",
+          "correct": false,
+          "words": 13
+        },
+        {
+          "id": "b",
+          "correct": true,
+          "words": 13
+        },
+        {
+          "id": "c",
+          "correct": false,
+          "words": 13
+        },
+        {
+          "id": "d",
+          "correct": false,
+          "words": 13
+        }
+      ]
+    },
+    {
+      "id": "m3-pi-ampliacion-20261203-31",
+      "topicId": "especifico-28",
+      "decision": "rewritten",
+      "beforeSha256": "0f6d1574ba4eb3eeef5618ac952668490bd3fe6bce14678535f029468de6574c",
+      "afterSha256": "ccbb7bdb4e2e24f36e9c613afe1631b275b1c8cb21d8f496d10d3b67ff51561b",
+      "source": {
+        "lawId": "rdleg-1-1996",
+        "anchorId": "rdleg-1-1996-a1-23",
+        "reference": "TRLPI · artículo 189",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-8930#a1-23"
+      },
+      "articleSha256": "e14e14068453114061d60abd468ea724d048d7b6cdd5d6a1084a242b8a0f3c4f",
+      "evidence": " de las entidades de gestión deberán elaborar un informe anual de transparencia dentro de los tres meses siguientes al cierre del ejercicio anterior. El informe anual de transparencia tendrá, como mínimo, el contenido especificado en el anexo. Asimismo, incluirá un informe e",
+      "testedPhrase": "dentro de los tres meses siguientes",
+      "group": "gestion",
+      "difficultyIntent": "intermedia",
+      "optionWords": [
+        {
+          "id": "a",
+          "correct": false,
+          "words": 10
+        },
+        {
+          "id": "b",
+          "correct": false,
+          "words": 13
+        },
+        {
+          "id": "c",
+          "correct": true,
+          "words": 13
+        },
+        {
+          "id": "d",
+          "correct": false,
+          "words": 10
+        }
+      ]
+    },
+    {
+      "id": "m3-pi-ampliacion-20261203-32",
+      "topicId": "especifico-28",
+      "decision": "rewritten",
+      "beforeSha256": "834475bd24ecc2647e4f88a23b7eeaa5198481f858df47150a4456721a6f25d8",
+      "afterSha256": "db14a793217b092def8276965a1dc153d9a510535a05323b3be5bbd163d67230",
+      "source": {
+        "lawId": "rdleg-1-1996",
+        "anchorId": "rdleg-1-1996-a1-23",
+        "reference": "TRLPI · artículo 189",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-8930#a1-23"
+      },
+      "articleSha256": "e14e14068453114061d60abd468ea724d048d7b6cdd5d6a1084a242b8a0f3c4f",
+      "evidence": "evisión se reproducirá íntegramente en el informe anual de transparencia. 3. La asamblea general deberá aprobar el informe anual de transparencia dentro de los seis meses siguientes al cierre del ejercicio anterior.",
+      "testedPhrase": "asamblea general deberá aprobar",
+      "group": "gestion",
+      "difficultyIntent": "intermedia",
+      "optionWords": [
+        {
+          "id": "a",
+          "correct": false,
+          "words": 14
+        },
+        {
+          "id": "b",
+          "correct": false,
+          "words": 15
+        },
+        {
+          "id": "c",
+          "correct": false,
+          "words": 15
+        },
+        {
+          "id": "d",
+          "correct": true,
+          "words": 14
+        }
+      ]
+    },
+    {
+      "id": "m3-pi-ampliacion-20261203-33",
+      "topicId": "especifico-28",
+      "decision": "rewritten",
+      "beforeSha256": "0f9b6417cf515fd271c579d01eee882a3b7d8fb0b5fa5517b32163b81b35fe4b",
+      "afterSha256": "d13c9bba70a98afde34efe8daaffc5100e8dc5c9e6069143adcbe37773ac0c66",
+      "source": {
+        "lawId": "rdleg-1-1996",
+        "anchorId": "rdleg-1-1996-a1-19",
+        "reference": "TRLPI · artículo 185",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-8930#a1-19"
+      },
+      "articleSha256": "27f0ea0c4a74e2edaecd0664c8374dad3374471d5822edb6d1c987cacf803b4a",
+      "evidence": "rcunstancias en que deben aplicarse. Todo ello deberá publicarse en el plazo de diez días desde su establecimiento o última modificación. f) Un listado de las entidades de gestión con las que se haya suscrito acuerdos de representación. Para cada ac",
+      "testedPhrase": "diez días",
+      "group": "gestion",
+      "difficultyIntent": "intermedia",
+      "optionWords": [
+        {
+          "id": "a",
+          "correct": true,
+          "words": 4
+        },
+        {
+          "id": "b",
+          "correct": false,
+          "words": 4
+        },
+        {
+          "id": "c",
+          "correct": false,
+          "words": 4
+        },
+        {
+          "id": "d",
+          "correct": false,
+          "words": 4
+        }
+      ]
+    },
+    {
+      "id": "m3-pi-ampliacion-20261203-34",
+      "topicId": "especifico-28",
+      "decision": "rewritten",
+      "beforeSha256": "915a4923bbe271f98097581e331f496ff0254fdba7e5c3d01abf1c3712d6ae6e",
+      "afterSha256": "3bc68e446001f7ab9cd56e22ce2658e3ef779ba47e6abd2a7147c8e5ef2d01aa",
+      "source": {
+        "lawId": "rdleg-1-1996",
+        "anchorId": "rdleg-1-1996-a1-27",
+        "reference": "TRLPI · artículo 193",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-8930#a1-27"
+      },
+      "articleSha256": "422af170251bc1fca04fc8a3913b34578832936b73bb62c5ffd76bd7f6bcd6ec",
+      "evidence": "dos por el Ministerio de Cultura y Deporte. 2. La Comisión actuará por medio de dos Secciones: a) La Sección Primera ejercerá las funciones de mediación, arbitraje, determinación de tarifas y control en los términos previstos en el presente título. b) L",
+      "testedPhrase": "dos Secciones",
+      "group": "defensa",
+      "difficultyIntent": "intermedia",
+      "optionWords": [
+        {
+          "id": "a",
+          "correct": false,
+          "words": 12
+        },
+        {
+          "id": "b",
+          "correct": true,
+          "words": 12
+        },
+        {
+          "id": "c",
+          "correct": false,
+          "words": 12
+        },
+        {
+          "id": "d",
+          "correct": false,
+          "words": 11
+        }
+      ]
+    },
+    {
+      "id": "m3-pi-ampliacion-20261203-35",
+      "topicId": "especifico-28",
+      "decision": "rewritten",
+      "beforeSha256": "d3c09be058b90b8f05fc823720d6dcd17e78e64ebcc8eb699e2acd305c31dbf2",
+      "afterSha256": "32fb4c7d54ae8c03fe4b9583aa3e50b5a2e34dc568c07de03ff4e0e5955103dd",
+      "source": {
+        "lawId": "rdleg-1-1996",
+        "anchorId": "rdleg-1-1996-a1-29",
+        "reference": "TRLPI · artículo 195",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-8930#a1-29"
+      },
+      "articleSha256": "066a641791b3421c9448eeef545ab787432ec2df590d0b8b0ad6b1c2b968c82e",
+      "evidence": " de la sociedad de información a través de un procedimiento cuyo objeto será el restablecimiento de la legalidad. 2. El procedimiento de restablecimiento de la legalidad se dirigirá contra: a) Los prestadores de servicios de la sociedad de la información que vulneren dere",
+      "testedPhrase": "restablecimiento de la legalidad",
+      "group": "defensa",
+      "difficultyIntent": "intermedia",
+      "optionWords": [
+        {
+          "id": "a",
+          "correct": false,
+          "words": 15
+        },
+        {
+          "id": "b",
+          "correct": false,
+          "words": 16
+        },
+        {
+          "id": "c",
+          "correct": true,
+          "words": 16
+        },
+        {
+          "id": "d",
+          "correct": false,
+          "words": 15
+        }
+      ]
+    },
+    {
+      "id": "m3-pi-ampliacion-20261203-36",
+      "topicId": "especifico-28",
+      "decision": "rewritten",
+      "beforeSha256": "c97e9005d2184df4bfe1dffc5e7a5fbf9542ae2bcefb77b0523c4cf97dcc6ef0",
+      "afterSha256": "4da8c9d6b5205d634491237ed51f392cf49d905de324b54f183374120b712ef9",
+      "source": {
+        "lawId": "rdleg-1-1996",
+        "anchorId": "rdleg-1-1996-a37bis",
+        "reference": "TRLPI · artículo 37 bis",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-8930#a37bis"
+      },
+      "articleSha256": "a9504d50d04187163d5ebe2e46b81ab72af5839b5f392376525e31d7cd4e1a05",
+      "evidence": "e los titulares que hayan sido identificados y localizados y, en su caso, de la necesidad de la correspondiente autorización. 3. Toda utilización de una obra huérfana requerirá la mención de los nombres de los autores y titulares de derechos de propiedad intelectual identificados, si",
+      "testedPhrase": "necesidad de la correspondiente autorización",
+      "group": "limites",
+      "difficultyIntent": "alta",
+      "optionWords": [
+        {
+          "id": "a",
+          "correct": false,
+          "words": 15
+        },
+        {
+          "id": "b",
+          "correct": false,
+          "words": 14
+        },
+        {
+          "id": "c",
+          "correct": false,
+          "words": 15
+        },
+        {
+          "id": "d",
+          "correct": true,
+          "words": 14
+        }
+      ]
+    },
+    {
+      "id": "m3-pi-ampliacion-20261203-37",
+      "topicId": "especifico-28",
+      "decision": "rewritten",
+      "beforeSha256": "9d3316471964741cffbd6af0e1e86d674bfec9417d7eb43f4f48a925a088eb58",
+      "afterSha256": "a60b100e583f49e7af0cccdbe163956ca4fd665e0b8ef0e3d069f3c4488d39c1",
+      "source": {
+        "lawId": "rdleg-1-1996",
+        "anchorId": "rdleg-1-1996-a35",
+        "reference": "TRLPI · artículo 35",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-8930#a35"
+      },
+      "articleSha256": "6b0a01be2e556bda4c1fbdbca352aaeb19a1b8bc2ccfd5da82613c22af072fe7",
+      "evidence": "n sólo en la medida que lo justifique dicha finalidad informativa. 2. Las obras situadas permanentemente en parques, calles, plazas u otras vías públicas pueden ser reproducidas, distribuidas y comunicadas libremente por medio de pinturas, dibujos, fotografías y p",
+      "testedPhrase": "situadas permanentemente",
+      "group": "limites",
+      "difficultyIntent": "intermedia",
+      "optionWords": [
+        {
+          "id": "a",
+          "correct": true,
+          "words": 8
+        },
+        {
+          "id": "b",
+          "correct": false,
+          "words": 11
+        },
+        {
+          "id": "c",
+          "correct": false,
+          "words": 12
+        },
+        {
+          "id": "d",
+          "correct": false,
+          "words": 11
+        }
+      ]
+    },
+    {
+      "id": "m3-pi-ampliacion-20261203-38",
+      "topicId": "especifico-28",
+      "decision": "rewritten",
+      "beforeSha256": "2df9d7f6e896a4a68423d0178f52b77059993637c7f34fcf806724adef84a069",
+      "afterSha256": "ed9614b94dfabe85fe7addab919bcaeb8cc419cec683f176e552452023cc5743",
+      "source": {
+        "lawId": "rdleg-1-1996",
+        "anchorId": "rdleg-1-1996-a38",
+        "reference": "TRLPI · artículo 38",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-8930#a38"
+      },
+      "articleSha256": "a4b2f4599a2f9ddcec05098c0f3f2d8cabea7c3b700f18c64db2eee89d14fe04",
+      "evidence": " a ellas gratuitamente y los artistas que en las mismas intervengan no perciban remuneración específica por su interpretación o ejecución en dichos actos.",
+      "testedPhrase": "remuneración específica",
+      "group": "limites",
+      "difficultyIntent": "intermedia",
+      "optionWords": [
+        {
+          "id": "a",
+          "correct": false,
+          "words": 13
+        },
+        {
+          "id": "b",
+          "correct": true,
+          "words": 13
+        },
+        {
+          "id": "c",
+          "correct": false,
+          "words": 14
+        },
+        {
+          "id": "d",
+          "correct": false,
+          "words": 15
+        }
+      ]
+    },
+    {
+      "id": "m3-pi-ampliacion-20261203-39",
+      "topicId": "especifico-28",
+      "decision": "rewritten",
+      "beforeSha256": "c454deb12cc9c1b145fc7ab7066466a62aea7fb52c614b948e035710dc6082e0",
+      "afterSha256": "57e11b483b662ff33d1f639a39651c806de6fa77f354128482d9e3776d18cc56",
+      "source": {
+        "lawId": "rdleg-1-1996",
+        "anchorId": "rdleg-1-1996-a39",
+        "reference": "TRLPI · artículo 39",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-8930#a39"
+      },
+      "articleSha256": "71307d3cf04c5738166c9c986a8ca933563ad8238fd0d7c4af9a83a09088eb58",
+      "evidence": "ón que exija consentimiento del autor la parodia de la obra divulgada, mientras no implique riesgo de confusión con la misma ni se infiera un daño a la obra original o a su autor.",
+      "testedPhrase": "no implique riesgo de confusión",
+      "group": "limites",
+      "difficultyIntent": "intermedia",
+      "optionWords": [
+        {
+          "id": "a",
+          "correct": false,
+          "words": 18
+        },
+        {
+          "id": "b",
+          "correct": false,
+          "words": 17
+        },
+        {
+          "id": "c",
+          "correct": true,
+          "words": 18
+        },
+        {
+          "id": "d",
+          "correct": false,
+          "words": 14
+        }
+      ]
+    },
+    {
+      "id": "m3-pi-ampliacion-20261203-40",
+      "topicId": "especifico-28",
+      "decision": "rewritten",
+      "beforeSha256": "6dbd22d0b9d672575e88d4bea5e7e88db41c1138dc9fc1505cf9920e7990a35a",
+      "afterSha256": "9af3dd8555a74a272cda6dd474260edc65898c795db8cd68e64a4f3687acf3fe",
+      "source": {
+        "lawId": "rdleg-1-1996",
+        "anchorId": "rdleg-1-1996-a3-2",
+        "reference": "TRLPI · artículo 31 ter",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-8930#a3-2"
+      },
+      "articleSha256": "839d04d5aeafce50585568ccbba4a2673c3ef256ce52a522c14cf3b91e171423",
+      "evidence": "se lleven a cabo mediante un procedimiento o medio adaptado a la discapacidad y se limiten a lo que esta exige. 2. En aquellos supuestos especiales que no entren en conflicto con la explotación normal de la obra, y que no perjudiquen en exceso los intereses legítimos de",
+      "testedPhrase": "se limiten a lo que esta exige",
+      "group": "limites",
+      "difficultyIntent": "intermedia",
+      "optionWords": [
+        {
+          "id": "a",
+          "correct": false,
+          "words": 13
+        },
+        {
+          "id": "b",
+          "correct": false,
+          "words": 15
+        },
+        {
+          "id": "c",
+          "correct": false,
+          "words": 16
+        },
+        {
+          "id": "d",
+          "correct": true,
+          "words": 15
+        }
+      ]
+    },
+    {
+      "id": "m3-pi-ampliacion-20261203-41",
+      "topicId": "especifico-28",
+      "decision": "rewritten",
+      "beforeSha256": "c71f97dea87e9e966a59e5e1183d606e4d5871d00964cc282765b9e961352717",
+      "afterSha256": "0c27db7f23f63c0f9e195933fcb824ff9362ed060948db6069bb54bc61af18ae",
+      "source": {
+        "lawId": "rdleg-1-1996",
+        "anchorId": "rdleg-1-1996-a46",
+        "reference": "TRLPI · artículo 46",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-8930#a46"
+      },
+      "articleSha256": "3f720aeab668a8aae9a4ce1486c0b5a3688026ab7eec4477e05d2eb8644e7ecc",
+      "evidence": "por el autor a título oneroso le confiere una participación proporcional en los ingresos de la explotación, en la cuantía convenida con el cesionario. 2. Podrá estipularse, no obstante, una remuneración a tanto alzado para el autor en los siguientes casos: a) Cuando",
+      "testedPhrase": "ingresos de la explotación",
+      "group": "contratos",
+      "difficultyIntent": "intermedia",
+      "optionWords": [
+        {
+          "id": "a",
+          "correct": true,
+          "words": 11
+        },
+        {
+          "id": "b",
+          "correct": false,
+          "words": 14
+        },
+        {
+          "id": "c",
+          "correct": false,
+          "words": 13
+        },
+        {
+          "id": "d",
+          "correct": false,
+          "words": 13
+        }
+      ]
+    },
+    {
+      "id": "m3-pi-ampliacion-20261203-42",
+      "topicId": "especifico-28",
+      "decision": "rewritten",
+      "beforeSha256": "5733dd6859b01e35ff66e220c0c3e8494a50203dde9ac7afa6da53e6ab674b8d",
+      "afterSha256": "ea8460d4eaa677866f0eb1534f5736c01a9e84271b7308635fcb4cb9b3c1897e",
+      "source": {
+        "lawId": "rdleg-1-1996",
+        "anchorId": "rdleg-1-1996-a47",
+        "reference": "TRLPI · artículo 47",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-8930#a47"
+      },
+      "articleSha256": "7627a0e335aeb7bd82fbe2212acb4f037b345154c056a02e64c58d3c8c6ecadb",
+      "evidence": "s las circunstancias del caso. 2. Esta facultad podrá ejercitarse dentro de los diez años siguientes al de la cesión, siempre que no exista pacto expreso acordado al efecto, convenio colectivo o acuerdo sectorial entre los representantes de los autores y los cesionarios que p",
+      "testedPhrase": "diez años siguientes al de la cesión",
+      "group": "contratos",
+      "difficultyIntent": "intermedia",
+      "optionWords": [
+        {
+          "id": "a",
+          "correct": false,
+          "words": 10
+        },
+        {
+          "id": "b",
+          "correct": true,
+          "words": 10
+        },
+        {
+          "id": "c",
+          "correct": false,
+          "words": 10
+        },
+        {
+          "id": "d",
+          "correct": false,
+          "words": 10
+        }
+      ]
+    },
+    {
+      "id": "m3-pi-ampliacion-20261203-43",
+      "topicId": "especifico-28",
+      "decision": "rewritten",
+      "beforeSha256": "e2a1f8bf9d9a3432fc8018707c99a3a85a10caeb57a16b85a5b1cc752e1b7250",
+      "afterSha256": "74e2a8c58c0bf2a3cad889a687ed5285a8af1e0a12f7bcf743aa0ba2e15cf71b",
+      "source": {
+        "lawId": "rdleg-1-1996",
+        "anchorId": "rdleg-1-1996-a4-2",
+        "reference": "TRLPI · artículo 48 bis",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-8930#a4-2"
+      },
+      "articleSha256": "13c8d328faa9775855b4c76e7ee30bd9f2ec151e34e2776c1965ddc6bbd0a068",
+      "evidence": "que se regule el ejercicio de este derecho. La comunicación del autor fijará un plazo no inferior a un año vencido el cual podrá decidir poner fin a la autorización, a la cesión o a la exclusividad del contrato. 4. El derecho regulado en este artículo será irrenunci",
+      "testedPhrase": "plazo no inferior a un año",
+      "group": "contratos",
+      "difficultyIntent": "alta",
+      "optionWords": [
+        {
+          "id": "a",
+          "correct": false,
+          "words": 17
+        },
+        {
+          "id": "b",
+          "correct": false,
+          "words": 17
+        },
+        {
+          "id": "c",
+          "correct": true,
+          "words": 17
+        },
+        {
+          "id": "d",
+          "correct": false,
+          "words": 17
+        }
+      ]
+    },
+    {
+      "id": "m3-pi-ampliacion-20261203-44",
+      "topicId": "especifico-28",
+      "decision": "rewritten",
+      "beforeSha256": "e35bb25bd5721a3f870b96bb266971e1117c35fbb9944c6a29bde5281ffdea3e",
+      "afterSha256": "e10355f37ce03629122f650a7168a80fd2c25b013daef5638e8830b960182247",
+      "source": {
+        "lawId": "rdleg-1-1996",
+        "anchorId": "rdleg-1-1996-a64",
+        "reference": "TRLPI · artículo 64",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-8930#a64"
+      },
+      "articleSha256": "1813b96ba9cec126db623ae45c3307656c7c5b9b209538fb3288129f00c86d05",
+      "evidence": "r al autor la remuneración estipulada y, cuando ésta sea proporcional, al menos una vez cada año, la oportuna liquidación, de cuyo contenido le rendirá cuentas. Deberá, asimismo, poner anualmente a disposición de autor un certificado en el que se determine",
+      "testedPhrase": "una vez cada año",
+      "group": "contratos",
+      "difficultyIntent": "intermedia",
+      "optionWords": [
+        {
+          "id": "a",
+          "correct": false,
+          "words": 5
+        },
+        {
+          "id": "b",
+          "correct": false,
+          "words": 5
+        },
+        {
+          "id": "c",
+          "correct": false,
+          "words": 5
+        },
+        {
+          "id": "d",
+          "correct": true,
+          "words": 4
+        }
+      ]
+    }
+  ]
+}

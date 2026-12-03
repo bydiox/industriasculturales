@@ -53,16 +53,26 @@ console.log('Muestreo real: OK (50/50 y rotación de empates entre simulacros).'
 
 let historyCommon = 0;
 let historySpecific = 0;
+// Los refuerzos expresos de estudio no alteran las cuotas del examen ni la
+// comprobación de equilibrio del recorrido base ponderado.
+const basePlan = structuredClone(studyPlan);
+delete basePlan.historyRules.topicQuestionLimits;
+delete basePlan.historyRules.unitQuestionLimits;
+const baseContent = { ...realContent, studyPlan: basePlan };
 for (const topic of syllabus.topics) {
-  const sample = sampleQuestions(realContent, 'historia-tema', topic.id).questions;
+  const sample = sampleQuestions(baseContent, 'historia-tema', topic.id).questions;
   if (topic.id.startsWith('comun-')) historyCommon += sample.length;
   else historySpecific += sample.length;
 }
 for (const unit of studyPlan.units) {
-  const sample = sampleQuestions(realContent, 'historia-unidad', unit.id).questions;
+  const sample = sampleQuestions(baseContent, 'historia-unidad', unit.id).questions;
   historyCommon += sample.filter(question => question.topicId.startsWith('comun-')).length;
   historySpecific += sample.filter(question => question.topicId.startsWith('especifico-')).length;
 }
 const historyCommonRatio = historyCommon / (historyCommon + historySpecific);
 assert.ok(historyCommonRatio >= 0.45 && historyCommonRatio <= 0.55, `Historia desequilibrada: ${historyCommonRatio}`);
-console.log(`Historia ponderada: OK (${historyCommon}/${historySpecific}, común/específica).`);
+console.log(`Historia base ponderada: OK (${historyCommon}/${historySpecific}, común/específica).`);
+for (const topic of syllabus.topics.filter(t => !['especifico-11', 'especifico-28'].includes(t.id))) {
+  assert.equal(sampleQuestions(realContent, 'historia-tema', topic.id).questions.length, sampleQuestions(baseContent, 'historia-tema', topic.id).questions.length);
+}
+console.log('Refuerzo de estudio limitado a los dos temas revisados; longitudes de los demás temas intactas.');

@@ -171,6 +171,8 @@ function boundedHistoryLimit(value, minimum, maximum) {
 
 function topicHistoryLimit(content, topicId) {
   const rules = content.studyPlan?.historyRules || {};
+  const override = Number(rules.topicQuestionLimits?.[topicId]);
+  if (Number.isInteger(override) && override > 0) return override;
   if (!rules.weightedQuestionLimits) return rules.topicQuestionLimit || 5;
   const weight = Number(content.poolTarget?.byTopic?.[topicId]?.perExam || 0);
   const commonBoost = topicId.startsWith('comun-') ? Number(rules.commonTopicWeightBoost || 1) : 1;
@@ -179,12 +181,33 @@ function topicHistoryLimit(content, topicId) {
 
 function unitHistoryLimit(content, unit) {
   const rules = content.studyPlan?.historyRules || {};
+  const override = Number(rules.unitQuestionLimits?.[unit.id]);
+  if (Number.isInteger(override) && override > 0) return override;
   if (!rules.weightedQuestionLimits) return rules.unitQuestionLimit || 10;
   const commonTopics = unit.topicIds.filter(topicId => topicId.startsWith('comun-')).length;
   const maximum = commonTopics >= unit.topicIds.length / 2
     ? Number(rules.commonUnitQuestionMaximum || rules.unitQuestionMaximum || 12)
     : Number(rules.unitQuestionMaximum || 12);
   return boundedHistoryLimit(Number(unit.weight || 0) * Number(rules.unitWeightFactor || 1.5), Number(rules.unitQuestionMinimum || 3), maximum);
+}
+
+function sampleHistoryTopic(content, topicId, candidates, limit, excluded = [], stats = {}) {
+  if (!content.studyPlan?.historyRules?.balancedStudyTopics?.includes(topicId)) return sampleAvoidingPrevious(candidates, limit, excluded, stats);
+  const groups = new Map();
+  for (const q of candidates) {
+    const key = q.studyGroup || 'otros';
+    if (!groups.has(key)) groups.set(key, []);
+    groups.get(key).push(q);
+  }
+  const quotas = allocateWeightedQuotas([...groups].map(([key]) => [key, { perExam: 1 }]), Math.min(limit, candidates.length));
+  const selected = [];
+  const previous = new Set(excluded);
+  for (const { topicId: key, quota } of quotas) selected.push(...sampleAvoidingPrevious(groups.get(key).filter(q => !previous.has(q.id)), quota, [], stats));
+  // Primero agotar preguntas distintas del intento previo, incluso si un bloque
+  // necesita ceder parte de su cuota; solo después repetir como refuerzo.
+  const used = new Set(selected.map(q => q.id));
+  if (selected.length < limit) selected.push(...sampleAvoidingPrevious(candidates.filter(q => !used.has(q.id)), limit - selected.length, excluded, stats));
+  return shuffled(selected);
 }
 
 function sampleUnitQuestions(content, unitId, excludeQuestionIds = [], stats = {}) {
@@ -200,7 +223,7 @@ function sampleUnitQuestions(content, unitId, excludeQuestionIds = [], stats = {
   const selected = [];
   for (const { topicId, quota } of quotas) {
     const candidates = currentQuestions(content.byTopic[topicId] || [], expectedOptions);
-    selected.push(...sampleAvoidingPrevious(candidates, Math.min(quota, candidates.length), excludeQuestionIds, stats));
+    selected.push(...sampleHistoryTopic(content, topicId, candidates, Math.min(quota, candidates.length), excludeQuestionIds, stats));
   }
   if (selected.length < limit) {
     const used = new Set(selected.map(question => question.id));
@@ -229,7 +252,7 @@ export function sampleQuestions(content, mode, targetId = null, examType = 'alea
   if (mode === 'historia-tema') {
     const limit = topicHistoryLimit(content, targetId);
     const expectedOptions = content.examConfig?.firstExercise?.optionsPerQuestion || 4;
-    const questions = sampleAvoidingPrevious(currentQuestions(content.byTopic[targetId] || [], expectedOptions), limit, excludeQuestionIds, stats);
+    const questions = sampleHistoryTopic(content, targetId, currentQuestions(content.byTopic[targetId] || [], expectedOptions), limit, excludeQuestionIds, stats);
     return { questions, notice: historyRetryNotice(questions, excludeQuestionIds) };
   }
   if (mode === 'historia-unidad') {
