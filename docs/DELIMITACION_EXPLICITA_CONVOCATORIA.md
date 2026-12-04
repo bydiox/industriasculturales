@@ -88,7 +88,7 @@ Regla principal: entra lo que dice el epígrafe de la convocatoria. Una ley, un 
 | específico 42 | Carga mental, estrés y riesgos psicosociales en industrias creativas. | Ley 31/1995 e INSST/NTP. | La ley da marco; el contenido técnico viene de INSST. |
 | específico 43 | Ley 40/2015 y Ley 39/2015: organización pública, sector institucional, organismos autónomos e INAEM. | Ley 39/2015, Ley 40/2015 y normativa INAEM. | Aplicarlo al INAEM, no estudiar todo el sector público al detalle. |
 | específico 44 | Gestión económica y colaboración institucional: presupuesto, gasto, ingresos y convenios. | Ley 47/2003, Ley 38/2003 y Ley 40/2015. | No estudiar contabilidad pública completa. |
-| específico 45 | LCSP integrada con Estatuto del Artista en materia laboral y contractual. | Ley 9/2017, RD 1435/1985, RDL 1/2023 y reformas. | RD 607/2026 como contexto temporal si no es régimen aplicable. |
+| específico 45 | LCSP integrada con Estatuto del Artista en materia laboral y contractual. | Ley 9/2017, RD 1435/1985 reformado en 2022, RDL 1/2023 y reformas vigentes al corte. | RD 607/2026: NO ENTRA en el primer ejercicio. |
 
 ## Fuentes que no amplían el temario
 
@@ -96,7 +96,7 @@ Estas fuentes pueden aparecer en la app, pero no deben arrastrar todo su conteni
 
 - **Exámenes M1 técnicos**: sirven para calibrar vocabulario técnico básico. No convierten M3 en una oposición de sastrería, peluquería, maquinaria o sonido profesional.
 - **Examen M3 2021**: sirve como examen histórico y calibrador. Las preguntas que ya no encajan con el temario vigente no deben entrar en simulacro aleatorio.
-- **RD 607/2026**: reforma futura del régimen artístico. Se estudia como contexto temporal, no como derecho aplicable principal si el examen exige régimen vigente.
+- **RD 607/2026 — NO ENTRA en el primer ejercicio**: la nota del tribunal de 3 de diciembre de 2026 fija el corte en la normativa publicada y en vigor el 6 de agosto de 2026. Se conserva para consulta, sin exigencia de lectura ni preguntas activas. Se estudia el **RD 1435/1985 con la reforma de 2022**, no su versión original ni la reforma futura. Esta exclusión se refiere expresamente al primer ejercicio; no se presume aquí un régimen diferente para el supuesto práctico.
 - **RD 2084/1978 OCNE**: contexto histórico. La organización vigente debe contrastarse con RD 1245/2002 y estructura actual INAEM.
 - **Fuentes institucionales sin articulado**: Magalia, centros INAEM y documentos web sirven como fuente oficial, pero no se tratan como leyes.
 

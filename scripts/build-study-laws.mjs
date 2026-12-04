@@ -101,7 +101,9 @@ function buildStudyHtml({ sourceHtml, law, scope, blocks }) {
   const title = `${law.title} — versión de estudio`;
   const header = extractHeader(sourceHtml, law);
   const mainAttrs = extractMainAttrs(sourceHtml, law);
-  const note = `<section class="study-cut-notice" data-ref="Delimitación de estudio">
+  const note = scope.scopeStatus === 'excluded-by-tribunal-cutoff'
+    ? `<section class="study-cut-notice" data-ref="Fuera del primer ejercicio"><h2>Archivo conservado para consulta</h2><p>No es lectura obligatoria ni contenido evaluable del primer ejercicio. Las anclas se mantienen para que sigan funcionando los enlaces anteriores.</p></section>`
+    : `<section class="study-cut-notice" data-ref="Delimitación de estudio">
 <h2>Versión de estudio</h2>
 <p>Este archivo recorta la fuente original para mostrar solo los apartados marcados como estudiables en esta app.</p>
 ${scope.note ? `<p>${htmlEscape(scope.note)}</p>` : ''}

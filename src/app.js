@@ -4,6 +4,7 @@ import { examScore, penaltyFraction } from './scoring.js';
 import { progressStore } from './progress-store.js';
 import { allowedEmail, getInitialSession, loadCloudProgress, onAuthStateChange, saveCloudProgress, sendMagicLink, signOut, offlineUser, rememberOfflineUser } from './supabase-client.js';
 import { initOffline } from './offline-client.js';
+import { lawExcludedFromTest, requiredReadingItems } from './legal-scope.js';
 import { canDefer, deferStoryTest, recordStoryResult, storyKey, topicCleared, unitCleared, priorityTopics, sequenceUnlocked, unitAccessible, readingAccessOpen } from './story-progress.js';
 
 const state = {
@@ -433,11 +434,7 @@ function unitReading(unit) {
 }
 
 function unitReadingItems(unit) {
-  const reading = unitReading(unit);
-  return [
-    ...(reading.lawIds || []).map(id => ({ id: `law:${id}`, kind: 'law', ref: id })),
-    ...(reading.documentIds || []).map(id => ({ id: `doc:${id}`, kind: 'doc', ref: id }))
-  ];
+  return requiredReadingItems(unitReading(unit), state.content.studyScope);
 }
 
 function unitHasIndividualReadingProgress(unit) {
@@ -738,7 +735,7 @@ function studyScopeBadge(scope) {
 
 function lawNeedsDefaultStudyCut(lawId) {
   const scope = lawStudyScope(lawId);
-  return ['partial', 'support', 'context', 'low'].includes(scope.status);
+  return ['partial', 'support', 'context', 'low', 'excluded'].includes(scope.status);
 }
 
 function renderHomeMenu() {
@@ -1421,6 +1418,11 @@ function lawImportanceTopics(lawId) {
 function renderLawContext(law, compact = false) {
   const simpleSummary = state.content.simpleExplanations?.[law.lawId] || lawSimpleNotes[law.lawId] || `Explica las reglas principales de ${law.title}.`;
   const scope = lawStudyScope(law.lawId);
+  if (lawExcludedFromTest(state.content.studyScope, law.lawId)) {
+    if (compact) return `<span class="law-context law-context-compact"><span class="law-context-text">${escapeHtml(scope.study)}</span></span>`;
+    const applicable = state.content.studyScope.laws[law.lawId].applicableLawId;
+    return `<aside class="law-context is-excluded" role="note"><div><strong>NO ENTRA en el primer ejercicio</strong><p>${escapeHtml(scope.study)}</p><p>No necesitas marcar esta norma como leída ni memorizar sus reglas. Se conserva para consulta sin romper enlaces anteriores.</p>${applicable ? `<a href="#" data-law-id="${escapeHtml(applicable)}">Abrir el régimen que sí debes estudiar →</a>` : ''}</div></aside>`;
+  }
   const weight = lawExamWeight(law.lawId);
   const weightText = weight > 0
     ? `Aporta a temas que suman aprox. ${formatExamWeight(weight)} del examen.`
@@ -1454,6 +1456,7 @@ function renderLawContext(law, compact = false) {
 }
 
 function renderLawEditorialEnd(law) {
+  if (lawExcludedFromTest(state.content.studyScope, law.lawId)) return '';
   const editorial = state.content.studyEditorial?.laws?.[law.lawId];
   if (!editorial) return '';
   const list = items => items.map(item => `<li>${escapeHtml(item)}</li>`).join('');
@@ -1919,7 +1922,8 @@ function renderStory() {
               const canToggleReading = canMarkReading || read;
               const explanation = state.content.simpleExplanations?.[law.lawId] || '';
               const lawScope = lawStudyScope(law.lawId);
-              const lawWeight = lawExamWeight(law.lawId);
+              const excluded = lawExcludedFromTest(state.content.studyScope, law.lawId);
+              const lawWeight = excluded ? 0 : lawExamWeight(law.lawId);
               return `<article class="unit-law-link is-law ${read ? 'is-read' : ''}">
                 <span class="reading-type">Legislación</span>${studyScopeBadge(lawStudyScope(law.lawId))}
                 <strong>${escapeHtml(law.title)}</strong>
@@ -1927,12 +1931,12 @@ function renderStory() {
                 <details class="unit-law-intro">
                   <summary>Antes de leer</summary>
                   <div><strong>Qué regula</strong><p>${escapeHtml(explanation || law.title)}</p></div>
-                  <div><strong>Por qué entra</strong><p>Esta norma forma parte del material asociado a este mundo y sus preguntas.</p></div>
+                  <div><strong>${excluded ? 'Por qué no entra' : 'Por qué entra'}</strong><p>${excluded ? escapeHtml(lawScope.study) : 'Esta norma forma parte del material asociado a este mundo y sus preguntas.'}</p></div>
                   <div><strong>En qué fijarte</strong><p>${escapeHtml(lawScope.study)}${lawWeight ? ` Aporta aproximadamente un ${formatExamWeight(lawWeight)} del examen.` : ''}</p></div>
                 </details>
                 <div class="unit-reading-actions">
                   <button class="secondary compact-action" type="button" data-story-law-open="${escapeHtml(law.lawId)}">Abrir</button>
-                  <button class="secondary compact-action mark-read-action" type="button" data-mark-reading-item="${escapeHtml(itemId)}" data-reading-unit="${escapeHtml(unit.id)}" aria-pressed="${read ? 'true' : 'false'}" ${canToggleReading ? '' : 'disabled'}>${read ? 'Quitar leído' : canMarkReading ? 'Marcar leído' : 'Bloqueado'}</button>
+                  ${excluded ? '<span class="excluded-reading-note">Fuera del test · no es lectura obligatoria</span>' : `<button class="secondary compact-action mark-read-action" type="button" data-mark-reading-item="${escapeHtml(itemId)}" data-reading-unit="${escapeHtml(unit.id)}" aria-pressed="${read ? 'true' : 'false'}" ${canToggleReading ? '' : 'disabled'}>${read ? 'Quitar leído' : canMarkReading ? 'Marcar leído' : 'Bloqueado'}</button>`}
                 </div>
               </article>`;
             }).join('')}

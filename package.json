@@ -1,6 +1,6 @@
 {
   "name": "m3-gestion-industrias-culturales-creativas",
-  "version": "0.1.105",
+  "version": "0.1.106",
   "private": true,
   "type": "module",
   "scripts": {
@@ -10,7 +10,7 @@
     "offline:test:browser": "node scripts/test-offline-browser.mjs",
     "version:bump": "node scripts/bump-version.mjs && npm run offline:build",
     "check": "node --check src/app.js && node --check src/questions.js && node --check src/scoring.js && node --check src/option-quality.js && node --check src/progress-store.js && node --check src/supabase-client.js && node --check src/offline-client.js && node --check src/offline-pack.js && node --check src/story-progress.js && node --check sw.js && node --check scripts/serve.mjs && node --check scripts/validate-content.mjs && node --check scripts/validate-convocation-scope.mjs && npm run offline:test && node scripts/build-offline-manifest.mjs --check",
-    "content:validate": "node scripts/validate-content.mjs && node scripts/validate-convocation-scope.mjs && node scripts/validate-reference-questions.mjs && node scripts/validate-inaem-reference.mjs && node scripts/audit-option-quality.mjs && node scripts/test-pci-pi-editorial.mjs",
+    "content:validate": "node scripts/validate-content.mjs && node scripts/validate-convocation-scope.mjs && node scripts/validate-reference-questions.mjs && node scripts/validate-inaem-reference.mjs && node scripts/audit-option-quality.mjs && node scripts/test-pci-pi-editorial.mjs && node scripts/test-artistas-cutoff.mjs",
     "content:test:priority-editorial": "node scripts/test-pci-pi-editorial.mjs",
     "content:questions:corpus": "node scripts/add-corpus-questions.mjs",
     "content:questions:missing-topics": "node scripts/add-missing-topic-questions.mjs",

@@ -26,6 +26,11 @@
       "label": "No prioritario",
       "tone": "low",
       "description": "Material marginal o histórico. Consultar solo si una pregunta o guía lo pide."
+    },
+    "excluded": {
+      "label": "NO ENTRA · primer ejercicio",
+      "tone": "excluded",
+      "description": "NO ENTRA en el primer ejercicio. La nota del tribunal de 3 de diciembre de 2026 exige normativa publicada y en vigor el 6 de agosto de 2026. Esta reforma no estaba en vigor. Estudia el RD 1435/1985 con la reforma de 2022."
     }
   },
   "defaultLawStatus": "study",
@@ -61,7 +66,7 @@
     },
     "U04": {
       "status": "partial",
-      "study": "LCSP como núcleo. Estatuto del Artista: régimen aplicable y reforma reciente como contexto."
+      "study": "LCSP y régimen laboral artístico vigente el 6 de agosto de 2026. El RD 607/2026 no entra en el primer ejercicio."
     },
     "U08": {
       "status": "support",
@@ -109,8 +114,14 @@
     }
   },
   "laws": {
-    "ley-10-2015": { "status": "study", "study": "Prioridad especial: definición, manifestaciones, salvaguardia y transmisión; competencias, declaración, Plan e Inventario. Lectura ampliada de artículos 1 a 14 y régimen transitorio del Plan." },
-    "rdleg-1-1996": { "status": "partial", "study": "Prioridad especial: lectura ampliada por bloques de autoría, derechos, duración, límites, cesiones, contratos culturales, intérpretes, productores, gestión colectiva y salvaguarda digital. La guía incluye fichas de plazos y permisos. La selección orienta el estudio, pero no es una exclusión oficial del resto del texto refundido citado en el tema 28." },
+    "ley-10-2015": {
+      "status": "study",
+      "study": "Prioridad especial: definición, manifestaciones, salvaguardia y transmisión; competencias, declaración, Plan e Inventario. Lectura ampliada de artículos 1 a 14 y régimen transitorio del Plan."
+    },
+    "rdleg-1-1996": {
+      "status": "partial",
+      "study": "Prioridad especial: lectura ampliada por bloques de autoría, derechos, duración, límites, cesiones, contratos culturales, intérpretes, productores, gestión colectiva y salvaguarda digital. La guía incluye fichas de plazos y permisos. La selección orienta el estudio, pero no es una exclusión oficial del resto del texto refundido citado en el tema 28."
+    },
     "rd-314-2006": {
       "status": "partial",
       "study": "Interesa por edificios, seguridad y adecuación funcional, no como Código Técnico completo."
@@ -185,11 +196,13 @@
     },
     "rd-1435-1985": {
       "status": "study",
-      "study": "Régimen laboral especial artístico aplicable como base de estudio del test."
+      "study": "SÍ ENTRA: régimen laboral artístico vigente el 6 de agosto de 2026, con las modificaciones de 2022. Ámbito, contrato, duración, derechos, jornada, extinción y excepciones para personal técnico y auxiliar."
     },
     "rd-607-2026": {
-      "status": "context",
-      "study": "Reforma futura del régimen artístico: saber que existe y qué cambia, no estudiarla como régimen principal aplicable."
+      "status": "excluded",
+      "study": "NO ENTRA en el primer ejercicio. La nota del tribunal de 3 de diciembre de 2026 exige normativa publicada y en vigor el 6 de agosto de 2026. Esta reforma no estaba en vigor. Estudia el RD 1435/1985 con la reforma de 2022.",
+      "examCutoffDate": "2026-08-06",
+      "applicableLawId": "rd-1435-1985"
     },
     "rdl-5-2022": {
       "status": "partial",
@@ -237,7 +250,10 @@
     }
   },
   "documents": {
-    "practico-patrimonio-derechos": { "status": "study", "study": "Supuesto original de entrenamiento prioritario: ocho tareas, resolución razonada y ocho variantes. No es un examen oficial." },
+    "practico-patrimonio-derechos": {
+      "status": "study",
+      "study": "Supuesto original de entrenamiento prioritario: ocho tareas, resolución razonada y ocho variantes. No es un examen oficial."
+    },
     "guia-maria": {
       "status": "study",
       "study": "Guía de orientación general para preparar esta oposición."

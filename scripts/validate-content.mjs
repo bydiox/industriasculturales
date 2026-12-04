@@ -32,7 +32,7 @@ const readSourceHtml = async (file, context) => {
   }
 };
 
-const [questions, manifest, syllabus, studyPlan, editorialRules, sourcePolicy, examConfig, lawScopes, historyReading, studyEditorial] = await Promise.all([
+const [questions, manifest, syllabus, studyPlan, editorialRules, sourcePolicy, examConfig, lawScopes, historyReading, studyEditorial, studyScope] = await Promise.all([
   readJson('data/questions.json'),
   readJson('data/laws/laws-manifest.json'),
   readJson('data/syllabus.json'),
@@ -42,7 +42,8 @@ const [questions, manifest, syllabus, studyPlan, editorialRules, sourcePolicy, e
   readJson('data/exam-config.json'),
   readJson('data/law-scopes.json').catch(() => ({ laws: {}, default: { mode: 'full' } })),
   readJson('data/history-reading.json'),
-  readJson('data/laws/study-editorial.json')
+  readJson('data/laws/study-editorial.json'),
+  readJson('data/study-scope.json')
 ]);
 const lawMap = new Map(manifest.laws.map(law => [law.lawId, law]));
 const officialTopicIds = new Set(syllabus.topics.map(topic => topic.id));
@@ -59,6 +60,8 @@ const scopeByLaw = new Map(Object.entries(lawScopes.laws || {}));
 if (!Number.isFinite(studyEditorial.schemaVersion)) fail('La capa editorial de las lecturas no declara schemaVersion.');
 const historyLawIds = new Set(Object.values(historyReading.units || {}).flatMap(unit => unit.lawIds || []));
 for (const lawId of historyLawIds) {
+  // Las fuentes excluidas se conservan para enlaces antiguos, no se estudian.
+  if (studyScope.laws?.[lawId]?.status === 'excluded') continue;
   const editorial = studyEditorial.laws?.[lawId];
   if (!editorial) {
     fail(`Lectura de Historia sin apoyo editorial: ${lawId}`);
@@ -144,6 +147,9 @@ for (const question of questions) {
     fail(`Pregunta del RD 607/2026 sin contexto temporal correcto: ${question.id}`);
   }
   const activeInCurrentBank = question.active === true || (question.active !== false && question.origin?.historical !== true);
+  if (activeInCurrentBank && studyScope.laws?.[question.source?.lawId]?.status === 'excluded') {
+    fail(`Norma excluida por el corte del tribunal en pregunta activa: ${question.id}`);
+  }
   if (activeInCurrentBank && question.source?.lawId && question.source?.kind !== 'official_exam' && !question.source.anchorId) {
     fail(`Pregunta activa con norma pero sin ancla exacta: ${question.id}`);
   }

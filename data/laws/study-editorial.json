@@ -300,23 +300,70 @@
     },
     "rd-1435-1985": {
       "profile": "laboral",
-      "bridge": "Regula la relación laboral especial de artistas en espectáculos públicos dentro de su marco temporal. Debe leerse con la advertencia de vigencia que muestra la app.",
-      "focus": ["Identifica ámbito subjetivo, forma del contrato, duración y derechos u obligaciones.", "Distingue régimen vigente y reforma posterior."],
+      "bridge": "Una compañía que contrata a una intérprete está celebrando una relación laboral especial, no comprando sin más un servicio mercantil. Este es el régimen vigente al corte del tribunal: 6 de agosto de 2026. Incorpora la reforma de 2022; el RD 607/2026 queda fuera del primer ejercicio.",
+      "focus": [
+        "Artículo 1: quién está incluido y cuándo el personal técnico o auxiliar queda fuera por realizar tareas estructurales o permanentes.",
+        "Artículo 3: contrato e información por escrito, cualquiera que sea su duración. Artículo 5: duración y justificación de la temporalidad.",
+        "Artículos 4 y 6 a 10: prueba, derechos, retribución, jornada, descansos y extinción. Lee también la disposición adicional: no todas las reglas artísticas se aplican al personal técnico.",
+        "Artículos 11 y 12: jurisdicción social y aplicación supletoria del Estatuto de los Trabajadores."
+      ],
       "example": "La contratación de una intérprete para una producción escénica puede quedar dentro de la relación laboral especial, no como una prestación mercantil elegida libremente por las partes.",
-      "keys": ["Es una relación laboral especial, no una exclusión del Derecho del Trabajo.", "El ámbito depende de la actividad y de las funciones realizadas.", "Forma, duración y extinción tienen especialidades.", "La respuesta debe respetar el contexto temporal indicado."],
-      "terms": [{"term": "Relación laboral especial", "meaning": "Relación laboral sometida a regulación específica por las características de la actividad."}, {"term": "Actividad artística", "meaning": "Prestación vinculada a la creación o ejecución artística dentro del ámbito definido por la norma."}],
-      "traps": ["Confundir contrato artístico con contrato mercantil.", "Aplicar una reforma futura como si ya rigiera el supuesto preguntado."],
-      "review": ["¿Por qué esta relación es laboral y especial?", "¿Qué dato temporal debe comprobarse antes de responder?"]
+      "keys": [
+        "Contrato escrito cualquiera que sea su modalidad y duración.",
+        "Puede ser indefinido o temporal; la temporalidad necesita una causa concreta vinculada a la duración prevista.",
+        "En la jornada artística se incluyen ensayos y grabaciones; no son obligatorios los ensayos gratuitos.",
+        "Al finalizar el contrato artístico: indemnización de 12 días por año, o la superior pactada; si supera 18 meses con prórrogas, mínimo 20 días por año.",
+        "La disposición adicional exceptúa para personal técnico y auxiliar los artículos 2, 6, 7, 8, 9 y 10.4."
+      ],
+      "terms": [
+        {
+          "term": "Relación laboral especial",
+          "meaning": "Relación laboral sometida a regulación específica por las características de la actividad."
+        },
+        {
+          "term": "Actividad artística",
+          "meaning": "Prestación vinculada a la creación o ejecución artística dentro del ámbito definido por la norma."
+        }
+      ],
+      "traps": [
+        "Confundir el artículo 3 (forma) con el 5 (duración).",
+        "Creer que todo empleo de una institución cultural pertenece a esta relación especial.",
+        "Aplicar automáticamente al personal técnico todas las reglas previstas para artistas.",
+        "Volver al texto original de 1985 o aplicar el RD 607/2026: se estudia el régimen reformado en 2022."
+      ],
+      "review": [
+        "¿Qué exige por escrito el artículo 3?",
+        "¿Qué debe especificar el contrato para justificar la temporalidad?",
+        "¿Qué ocurre con la indemnización cuando el contrato supera 18 meses?",
+        "¿Qué artículos exceptúa la disposición adicional para técnicos y auxiliares?"
+      ]
     },
     "rd-607-2026": {
       "profile": "laboral",
-      "bridge": "Introduce un nuevo marco artístico cuya aplicación debe situarse temporalmente. En Historia sirve para reconocer el cambio sin desplazar automáticamente el régimen aplicable al test.",
-      "focus": ["Compara el régimen nuevo con el anterior solo en los puntos señalados.", "Comprueba entrada en vigor y contexto temporal antes de elegir respuesta."],
+      "bridge": "NO ENTRA en el primer ejercicio. La nota del tribunal de 3 de diciembre de 2026 exige normativa publicada y en vigor el 6 de agosto de 2026. Esta reforma no estaba en vigor. Estudia el RD 1435/1985 con la reforma de 2022.",
+      "focus": [
+        "No memorices esta reforma para el primer ejercicio.",
+        "Abre el RD 1435/1985: esa es la norma aplicable al corte del tribunal."
+      ],
       "example": "Una regla anunciada para el nuevo régimen no puede usarse para resolver un supuesto sometido todavía al marco anterior.",
-      "keys": ["La norma representa una reforma del régimen laboral artístico.", "Conocer una reforma no significa aplicarla antes de su vigencia.", "Las preguntas deben indicar o permitir deducir el marco temporal."],
-      "terms": [{"term": "Entrada en vigor", "meaning": "Momento desde el que una norma comienza a producir efectos jurídicos."}, {"term": "Régimen transitorio", "meaning": "Reglas que ordenan el paso entre una regulación anterior y otra nueva."}],
-      "traps": ["Aplicar automáticamente el texto más reciente.", "Confundir publicación con plena aplicabilidad."],
-      "review": ["¿Qué debe comprobarse antes de aplicar esta reforma?", "¿Por qué publicación y vigencia pueden no coincidir?"]
+      "keys": [
+        "RD 607/2026: fuera del primer ejercicio.",
+        "La publicación anterior al corte no basta si la entrada en vigor es posterior."
+      ],
+      "terms": [
+        {
+          "term": "Entrada en vigor",
+          "meaning": "Momento desde el que una norma comienza a producir efectos jurídicos."
+        },
+        {
+          "term": "Régimen transitorio",
+          "meaning": "Reglas que ordenan el paso entre una regulación anterior y otra nueva."
+        }
+      ],
+      "traps": [
+        "Estudiar una reforma futura como contenido evaluable del primer ejercicio."
+      ],
+      "review": []
     },
     "rdl-5-2022": {
       "profile": "laboral",

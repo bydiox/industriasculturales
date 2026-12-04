@@ -11346,187 +11346,192 @@
   {
     "id": "m3-contract-011",
     "topicId": "especifico-45",
-    "prompt": "Según el Real Decreto 1435/1985, de 1 de agosto, relación laboral especial artística, ¿Qué actividades cubre la relación laboral especial del RD 1435/1985 en su redacción de 2022?",
+    "prompt": "¿Qué supuesto queda comprendido en el ámbito del RD 1435/1985 vigente el 6 de agosto de 2026? (Redacción aplicable al primer ejercicio.)",
     "options": [
       {
         "id": "a",
-        "text": "Artes escénicas, audiovisuales, musicales y tareas auxiliares."
+        "text": "La actividad artística y las tareas técnicas o auxiliares no estructurales directamente vinculadas a ella."
       },
       {
         "id": "b",
-        "text": "Solo actuaciones teatrales de intérpretes, sin personal técnico."
+        "text": "Todo empleo de una institución cultural, incluidas las tareas administrativas estructurales de su plantilla permanente."
       },
       {
         "id": "c",
-        "text": "Cualquier trabajo cultural, aunque no sea artístico ni auxiliar."
+        "text": "Solo la interpretación artística ante público presencial, excluidas las grabaciones y las producciones audiovisuales."
       },
       {
         "id": "d",
-        "text": "Solo actuaciones teatrales de intérpretes, sin incluir personal técnico o auxiliar."
+        "text": "Únicamente la actividad artística de entidades privadas, excluidas las contrataciones realizadas por el sector público."
       }
     ],
     "correctOptionId": "a",
-    "explanation": "El artículo 1, tras la reforma de 2022, amplió expresamente el ámbito a personas artistas de artes escénicas, audiovisuales y musicales y a actividades técnicas o auxiliares necesarias.",
+    "explanation": "El artículo 1 incluye la actividad artística y determinadas tareas técnicas o auxiliares directamente vinculadas e imprescindibles, siempre que estas no sean estructurales o permanentes. También contempla empleadores del sector público, grabaciones y difusión digital: no se limita a empresas privadas ni al público presencial.",
     "temporalContext": "vigente-hasta-2027-05-24",
     "source": {
       "lawId": "rd-1435-1985",
       "anchorId": "rd-1435-1985-a1",
       "reference": "Real Decreto 1435/1985, artículo 1; vigente hasta el 24/05/2027",
-      "url": "https://www.boe.es/eli/es/rd/1985/08/01/1435/con"
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-17303&p=20220323&tn=1#a1"
     },
     "optionMigration": {
       "version": 1,
       "migratedAt": "2026-07-31",
       "source": "specific-legal-batch"
-    }
+    },
+    "examCutoffDate": "2026-08-06"
   },
   {
     "id": "m3-contract-012",
     "topicId": "especifico-45",
-    "prompt": "Según el Real Decreto 1435/1985, de 1 de agosto, relación laboral especial artística, ¿Cómo debe formalizarse el contrato de trabajo artístico?",
+    "prompt": "Según el artículo 3 del RD 1435/1985, ¿qué regla rige la forma del contrato artístico? (Redacción aplicable al primer ejercicio.)",
     "options": [
       {
         "id": "a",
-        "text": "Por escrito, para actuaciones, temporadas o fases de producción."
+        "text": "Debe constar por escrito cualquiera que sea su modalidad y duración."
       },
       {
         "id": "b",
-        "text": "Siempre verbalmente y por tiempo indefinido."
+        "text": "Puede celebrarse verbalmente si su duración no supera una sola actuación."
       },
       {
         "id": "c",
-        "text": "Solo mediante escritura pública ante notario."
+        "text": "Solo exige forma escrita cuando se concierta una relación de duración indefinida."
       },
       {
         "id": "d",
-        "text": "Debe formalizarse siempre mediante escritura pública ante notario."
+        "text": "Exige forma escrita únicamente cuando la persona trabajadora lo solicita expresamente."
       }
     ],
     "correctOptionId": "a",
-    "explanation": "El artículo 3 exige forma escrita y permite adaptar la duración al proyecto artístico: una o varias actuaciones, temporada, permanencia en cartel o fases de producción.",
+    "explanation": "El artículo 3 exige contrato escrito en todas las modalidades y duraciones. Además, deben comunicarse por escrito los elementos esenciales y condiciones que no figuren ya en él. La duración por actuaciones o temporadas se regula en el artículo 5, no es una excepción a la forma escrita.",
     "temporalContext": "vigente-hasta-2027-05-24",
     "source": {
       "lawId": "rd-1435-1985",
       "anchorId": "rd-1435-1985-a3",
       "reference": "Real Decreto 1435/1985, artículo 3; vigente hasta el 24/05/2027",
-      "url": "https://www.boe.es/eli/es/rd/1985/08/01/1435/con"
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-17303&p=20220323&tn=1#a3"
     },
     "optionMigration": {
       "version": 1,
       "migratedAt": "2026-07-31",
       "source": "specific-legal-batch"
-    }
+    },
+    "examCutoffDate": "2026-08-06"
   },
   {
     "id": "m3-contract-013",
     "topicId": "especifico-45",
-    "prompt": "Según el Real Decreto 1435/1985, de 1 de agosto, relación laboral especial artística, ¿Qué modalidades de duración contempla el RD 1435/1985?",
+    "prompt": "¿Qué modalidades de duración admite el artículo 5 del RD 1435/1985? (Redacción aplicable al primer ejercicio.)",
     "options": [
       {
         "id": "a",
-        "text": "Indefinida o determinada, según necesidades artísticas."
+        "text": "Duración indefinida o determinada; la temporal exige justificar la necesidad concreta."
       },
       {
         "id": "b",
-        "text": "Solo temporal, sin posibilidad de contrato indefinido."
+        "text": "Duración exclusivamente temporal, aunque las necesidades de la empresa sean permanentes."
       },
       {
         "id": "c",
-        "text": "Solo indefinida, salvo autorización judicial."
+        "text": "Duración exclusivamente indefinida, salvo autorización previa de la autoridad laboral."
       },
       {
         "id": "d",
-        "text": "Solo puede celebrarse por tiempo determinado, sin excepciones."
+        "text": "Duración temporal por decisión empresarial, sin identificar circunstancias concretas del proyecto."
       }
     ],
     "correctOptionId": "a",
-    "explanation": "El artículo 5 admite contratos indefinidos o de duración determinada; la modalidad temporal debe estar justificada por las necesidades de la actividad artística.",
+    "explanation": "El artículo 5 admite duración indefinida o determinada. La temporal solo puede cubrir necesidades temporales y exige precisar causa habilitante, circunstancias y conexión con la duración prevista. No basta con denominar artístico al trabajo ni con la mera voluntad empresarial.",
     "temporalContext": "vigente-hasta-2027-05-24",
     "source": {
       "lawId": "rd-1435-1985",
       "anchorId": "rd-1435-1985-a5",
       "reference": "Real Decreto 1435/1985, artículo 5; vigente hasta el 24/05/2027",
-      "url": "https://www.boe.es/eli/es/rd/1985/08/01/1435/con"
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-17303&p=20220323&tn=1#a5"
     },
     "optionMigration": {
       "version": 1,
       "migratedAt": "2026-07-31",
       "source": "specific-legal-batch"
-    }
+    },
+    "examCutoffDate": "2026-08-06"
   },
   {
     "id": "m3-contract-014",
     "topicId": "especifico-45",
-    "prompt": "Según el Real Decreto 1435/1985, de 1 de agosto, relación laboral especial artística, ¿Qué jurisdicción conoce de los conflictos derivados del contrato artístico?",
+    "prompt": "¿Qué orden jurisdiccional conoce los conflictos derivados del contrato laboral artístico regulado en el RD 1435/1985? (Redacción aplicable al primer ejercicio.)",
     "options": [
       {
         "id": "a",
-        "text": "El orden jurisdiccional social, según el artículo 11."
+        "text": "El social, por tratarse de conflictos derivados del contrato de trabajo."
       },
       {
         "id": "b",
-        "text": "El orden contencioso-administrativo en todo caso."
+        "text": "El contencioso-administrativo, siempre que el espectáculo reciba una subvención pública."
       },
       {
         "id": "c",
-        "text": "El orden civil por tratarse de una actividad creativa."
+        "text": "El civil, porque la prestación tiene un contenido artístico o creativo."
       },
       {
         "id": "d",
-        "text": "El orden civil, por tratarse de una actividad artística y no laboral."
+        "text": "El mercantil, porque la actividad se desarrolla dentro de una producción cultural."
       }
     ],
     "correctOptionId": "a",
-    "explanation": "El artículo 11 atribuye al orden jurisdiccional social los conflictos entre personas trabajadoras y empresas derivados del contrato.",
+    "explanation": "El artículo 11 atribuye estos conflictos a jueces y tribunales del orden social. El carácter creativo de la prestación no convierte el contrato de trabajo en un negocio civil o mercantil, y recibir financiación pública no altera por sí solo esa competencia.",
     "temporalContext": "vigente-hasta-2027-05-24",
     "source": {
       "lawId": "rd-1435-1985",
       "anchorId": "rd-1435-1985-a11",
       "reference": "Real Decreto 1435/1985, artículo 11; vigente hasta el 24/05/2027",
-      "url": "https://www.boe.es/eli/es/rd/1985/08/01/1435/con"
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-17303&p=20220323&tn=1#a11"
     },
     "optionMigration": {
       "version": 1,
       "migratedAt": "2026-07-31",
       "source": "specific-legal-batch"
-    }
+    },
+    "examCutoffDate": "2026-08-06"
   },
   {
     "id": "m3-contract-015",
     "topicId": "especifico-45",
-    "prompt": "Según el Real Decreto 1435/1985, de 1 de agosto, relación laboral especial artística, ¿Qué norma se aplica supletoriamente al régimen artístico vigente?",
+    "prompt": "Si el RD 1435/1985 no regula una cuestión de la relación laboral artística, ¿qué regla de supletoriedad establece el artículo 12? (Redacción aplicable al primer ejercicio.)",
     "options": [
       {
         "id": "a",
-        "text": "El Estatuto de los Trabajadores y normas laborales compatibles."
+        "text": "Se aplica el Estatuto de los Trabajadores y la normativa laboral compatible."
       },
       {
         "id": "b",
-        "text": "Solo la Ley de Contratos del Sector Público."
+        "text": "Se aplica exclusivamente el Código Civil por el carácter creativo del trabajo."
       },
       {
         "id": "c",
-        "text": "Únicamente los usos profesionales del sector artístico."
+        "text": "Se aplica únicamente la LCSP por la finalidad pública de la actividad cultural."
       },
       {
         "id": "d",
-        "text": "Únicamente los usos profesionales del sector, aunque contradigan la legislación laboral."
+        "text": "Se aplican solo los usos profesionales, incluso cuando contradigan las normas laborales."
       }
     ],
     "correctOptionId": "a",
-    "explanation": "El artículo 12 aplica supletoriamente el Estatuto de los Trabajadores y demás normas laborales generales en lo no regulado y siempre que sean compatibles con la naturaleza especial.",
+    "explanation": "El artículo 12 remite al Estatuto de los Trabajadores y a las demás normas laborales generales cuando sean compatibles con la naturaleza especial de la relación. Especial no significa ajena al Derecho laboral. La contratación pública de servicios es una cuestión distinta de este contrato de trabajo.",
     "temporalContext": "vigente-hasta-2027-05-24",
     "source": {
       "lawId": "rd-1435-1985",
       "anchorId": "rd-1435-1985-a12",
       "reference": "Real Decreto 1435/1985, artículo 12; vigente hasta el 24/05/2027",
-      "url": "https://www.boe.es/eli/es/rd/1985/08/01/1435/con"
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-17303&p=20220323&tn=1#a12"
     },
     "optionMigration": {
       "version": 1,
       "migratedAt": "2026-07-31",
       "source": "specific-legal-batch"
-    }
+    },
+    "examCutoffDate": "2026-08-06"
   },
   {
     "id": "m3-contract-016",
@@ -11563,7 +11568,10 @@
       "version": 1,
       "migratedAt": "2026-07-31",
       "source": "specific-legal-batch"
-    }
+    },
+    "active": false,
+    "editorialStatus": "excluded-by-tribunal-cutoff",
+    "retirementReason": "NO ENTRA en el primer ejercicio. La nota del tribunal de 3 de diciembre de 2026 exige normativa publicada y en vigor el 6 de agosto de 2026. Esta reforma no estaba en vigor. Estudia el RD 1435/1985 con la reforma de 2022."
   },
   {
     "id": "m3-law-001",
@@ -15126,32 +15134,32 @@
   {
     "id": "m3-corpus-039",
     "topicId": "especifico-12",
-    "prompt": "Según el Real Decreto 1435/1985, de 1 de agosto, relación laboral especial artística, El ámbito del Real Decreto 1435/1985 comprende:",
+    "prompt": "Una productora contrata personal auxiliar para la ejecución de una producción concreta. Según el artículo 1 del RD 1435/1985, ¿qué condición delimita su inclusión en la relación especial? (Redacción aplicable al primer ejercicio.)",
     "options": [
       {
         "id": "a",
-        "text": "La actividad artística y las actividades técnicas o auxiliares necesarias para ella"
+        "text": "Prestar servicios directamente vinculados e imprescindibles, sin desarrollar una actividad estructural o permanente."
       },
       {
         "id": "b",
-        "text": "Solo la actividad de artistas intérpretes con contrato indefinido"
+        "text": "Estar adscrito a una entidad cultural, aunque realice tareas administrativas permanentes sin vinculación artística."
       },
       {
         "id": "c",
-        "text": "Cualquier trabajo administrativo de una empresa cultural, aunque no guarde relación con la producción"
+        "text": "Disponer de un título artístico superior, aunque no participe directamente en la actividad contratada."
       },
       {
         "id": "d",
-        "text": "Solo actuaciones teatrales de intérpretes, sin incluir personal técnico o auxiliar."
+        "text": "Trabajar siempre ante público presencial, sin intervenir en grabaciones ni en producciones audiovisuales."
       }
     ],
     "correctOptionId": "a",
-    "explanation": "El artículo 1 incluye la actividad artística y las actividades técnicas o auxiliares necesarias para su desarrollo.",
+    "explanation": "La inclusión del personal técnico y auxiliar exige vinculación directa con la actividad artística y servicios imprescindibles para ejecutarla, sin tratarse de actividades estructurales o permanentes de la empresa, aunque sean cíclicas. No basta con pertenecer al sector cultural ni se exige actuar ante público presencial.",
     "source": {
       "lawId": "rd-1435-1985",
       "anchorId": "rd-1435-1985-a1",
       "reference": "Real Decreto 1435/1985, artículo 1",
-      "url": "https://www.boe.es/eli/es/rd/1985/08/01/1435/con"
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-17303&p=20220323&tn=1#a1"
     },
     "temporalContext": "vigente-hasta-2027-05-24",
     "optionMigration": {
@@ -15161,37 +15169,38 @@
       "addedOptionSource": "law-html",
       "addedOptionReference": "Real Decreto 1435/1985, artículo 1",
       "addedOptionAnchorId": "rd-1435-1985-a1"
-    }
+    },
+    "examCutoffDate": "2026-08-06"
   },
   {
     "id": "m3-corpus-040",
     "topicId": "especifico-12",
-    "prompt": "Según el Real Decreto 1435/1985, de 1 de agosto, relación laboral especial artística, ¿Cómo debe formalizarse el contrato de trabajo artístico conforme al Real Decreto 1435/1985?",
+    "prompt": "Se contrata a una intérprete para una única actuación. ¿Qué exige el artículo 3 del RD 1435/1985? (Redacción aplicable al primer ejercicio.)",
     "options": [
       {
         "id": "a",
-        "text": "Verbalmente, salvo que la actuación se prolongue más de una temporada"
+        "text": "Permite un acuerdo verbal porque la contratación comprende una sola actuación."
       },
       {
         "id": "b",
-        "text": "Por escrito, para una o varias actuaciones, temporada o fase de producción"
+        "text": "Exige contrato escrito aunque la prestación se limite a una actuación."
       },
       {
         "id": "c",
-        "text": "Solo mediante escritura pública autorizada por la autoridad laboral"
+        "text": "Exige escritura notarial porque el contrato tiene una duración muy breve."
       },
       {
         "id": "d",
-        "text": "Debe formalizarse siempre mediante escritura pública ante notario."
+        "text": "Permite sustituir el contrato por la factura emitida tras la actuación."
       }
     ],
     "correctOptionId": "b",
-    "explanation": "El artículo 3 exige forma escrita y permite vincular el contrato a actuaciones, temporadas, permanencia en cartel o fases de producción.",
+    "explanation": "Una sola actuación no dispensa de forma escrita: el artículo 3 la exige cualquiera que sea la modalidad y duración. Una factura no sustituye al contrato de trabajo ni convierte automáticamente la relación laboral en mercantil. No se requiere escritura notarial.",
     "source": {
       "lawId": "rd-1435-1985",
       "anchorId": "rd-1435-1985-a3",
       "reference": "Real Decreto 1435/1985, artículo 3",
-      "url": "https://www.boe.es/eli/es/rd/1985/08/01/1435/con"
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-17303&p=20220323&tn=1#a3"
     },
     "temporalContext": "vigente-hasta-2027-05-24",
     "optionMigration": {
@@ -15201,37 +15210,38 @@
       "addedOptionSource": "law-html",
       "addedOptionReference": "Real Decreto 1435/1985, artículo 3",
       "addedOptionAnchorId": "rd-1435-1985-a3"
-    }
+    },
+    "examCutoffDate": "2026-08-06"
   },
   {
     "id": "m3-corpus-041",
     "topicId": "especifico-12",
-    "prompt": "Según el Real Decreto 1435/1985, de 1 de agosto, relación laboral especial artística, La duración determinada del contrato artístico debe:",
+    "prompt": "Al formalizar un contrato artístico temporal, ¿cómo debe justificarse la temporalidad según el artículo 5 del RD 1435/1985? (Redacción aplicable al primer ejercicio.)",
     "options": [
       {
         "id": "a",
-        "text": "Responder a un plazo fijo de quince días, aunque cambien las necesidades de la producción"
+        "text": "Indicando un plazo genérico que la empresa pueda variar sin causa concreta."
       },
       {
         "id": "b",
-        "text": "Quedar excluida cuando intervengan actividades técnicas o auxiliares de la producción artística"
+        "text": "Invocando la pertenencia al sector cultural, sin describir la necesidad temporal."
       },
       {
         "id": "c",
-        "text": "Estar justificada por la actividad artística y vincularse a obra, actuación, temporada o fase de producción"
+        "text": "Precisando causa, circunstancias y conexión de estas con la duración prevista."
       },
       {
         "id": "d",
-        "text": "La actividad artística y las actividades técnicas o auxiliares necesarias para ella"
+        "text": "Identificando solo la fecha de estreno, sin explicar la necesidad de contratación."
       }
     ],
     "correctOptionId": "c",
-    "explanation": "El artículo 5 admite duración indefinida o determinada; la temporal debe justificarse por las necesidades de la actividad artística.",
+    "explanation": "La ley exige concretar la causa habilitante, las circunstancias que justifican la temporalidad y su conexión con la duración prevista. Una fecha o la etiqueta de producción cultural no bastan. El incumplimiento del artículo 5 puede determinar la adquisición de la condición de fija.",
     "source": {
       "lawId": "rd-1435-1985",
       "anchorId": "rd-1435-1985-a5",
       "reference": "Real Decreto 1435/1985, artículo 5",
-      "url": "https://www.boe.es/eli/es/rd/1985/08/01/1435/con"
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-17303&p=20220323&tn=1#a5"
     },
     "temporalContext": "vigente-hasta-2027-05-24",
     "optionMigration": {
@@ -15241,7 +15251,8 @@
       "addedOptionSource": "law-html",
       "addedOptionReference": "Real Decreto 1435/1985, artículo 5",
       "addedOptionAnchorId": "rd-1435-1985-a5"
-    }
+    },
+    "examCutoffDate": "2026-08-06"
   },
   {
     "id": "m3-corpus-042",
@@ -77771,16 +77782,16 @@
       },
       {
         "id": "D",
-        "text": "Real Decreto 607/2026, de 22 de julio, como régimen vigente antes de mayo de 2027."
+        "text": "Estatuto de los Trabajadores, sin regulación especial propia."
       }
     ],
     "correctOptionId": "B",
-    "explanation": "Correcta: «Real Decreto 1435/1985, de 1 de agosto» Motivo: es la formulación que recoge la fuente de estudio (Real Decreto 1435/1985, artículo 1). Las demás opciones («Real Decreto 1436/1985, de 1 de agosto.», «Real Decreto 1435/1986, de 1 de agosto.», «Real Decreto 607/2026, de 22 de julio y como régimen vigente antes de mayo de 2027.») cambian algún elemento esencial del enunciado.",
+    "explanation": "La norma específica es el RD 1435/1985, con la reforma de 2022 ya en vigor al corte del 6 de agosto de 2026. El Estatuto de los Trabajadores actúa supletoriamente en lo compatible; no sustituye la regulación de esta relación laboral especial. La pregunta oficial original se conserva sin alterar y esta es su variante editorial de cuatro opciones.",
     "source": {
       "lawId": "rd-1435-1985",
       "anchorId": "rd-1435-1985-a1",
       "reference": "Real Decreto 1435/1985, artículo 1",
-      "url": "https://www.boe.es/eli/es/rd/1985/08/01/1435/con"
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-17303&p=20220323&tn=1#a1"
     },
     "origin": {
       "type": "own_variant",
@@ -77804,7 +77815,8 @@
     "variantPolicy": {
       "createdAt": "2026-08-01",
       "rule": "Variante propia con cuarta opción; la pregunta oficial original conserva sus tres opciones."
-    }
+    },
+    "examCutoffDate": "2026-08-06"
   },
   {
     "id": "m1-cultura-produccion-2023-56-B",
@@ -91570,5 +91582,45 @@
       "evidenceNeedle": "una vez cada año"
     },
     "studyGroup": "contratos"
+  },
+  {
+    "id": "m3-artistas-corte-20260806-001",
+    "topicId": "especifico-45",
+    "prompt": "Un técnico no estructural queda incluido en la relación laboral especial artística. ¿Se le aplica automáticamente la regla del artículo 8 del RD 1435/1985 sobre jornada artística y ensayos?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Sí; la inclusión en el artículo 1 extiende sin excepciones todas las reglas artísticas."
+      },
+      {
+        "id": "b",
+        "text": "Sí; únicamente están exceptuadas para técnicos las reglas relativas a duración del contrato."
+      },
+      {
+        "id": "c",
+        "text": "No; la disposición adicional exceptúa el artículo 8 para el personal técnico y auxiliar."
+      },
+      {
+        "id": "d",
+        "text": "No; el personal técnico queda excluido por completo de esta relación laboral especial."
+      }
+    ],
+    "correctOptionId": "c",
+    "active": true,
+    "optionCount": 4,
+    "explanation": "La disposición adicional única extiende el régimen al personal técnico y auxiliar del artículo 1, pero exceptúa los artículos 2, 6, 7, 8, 9 y 10.4, exclusivos de artistas. Por eso la inclusión en la relación especial no implica aplicarles automáticamente todas sus reglas. Esto no significa que queden sin normas de jornada: hay que atender a su marco laboral y convencional aplicable.",
+    "temporalContext": "vigente-hasta-2027-05-24",
+    "examCutoffDate": "2026-08-06",
+    "source": {
+      "lawId": "rd-1435-1985",
+      "anchorId": "rd-1435-1985-da",
+      "reference": "Real Decreto 1435/1985, disposición adicional única, redacción de 2022",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-17303&p=20220323&tn=1#da"
+    },
+    "origin": {
+      "type": "editorial",
+      "historical": false
+    },
+    "editorialStatus": "reviewed-tribunal-cutoff"
   }
 ]

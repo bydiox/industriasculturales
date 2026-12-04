@@ -69,6 +69,6 @@
     "especifico-42": { "status": "core", "sourceMode": "mixed", "mustCover": ["carga mental", "estrés laboral", "riesgos psicosociales", "industrias creativas", "prevención", "gestión de equipos"], "doNotExpandTo": ["psicología laboral general no aplicada"] },
     "especifico-43": { "status": "core", "sourceMode": "legislation", "mustCover": ["Ley 40/2015", "Ley 39/2015", "organización pública", "sector público institucional", "organismos autónomos", "actividad del INAEM"], "doNotExpandTo": ["sector público completo sin conexión con INAEM"] },
     "especifico-44": { "status": "core", "sourceMode": "legislation", "mustCover": ["gestión económica", "colaboración institucional", "presupuesto de organismos autónomos", "gasto", "ingresos", "convenios"], "doNotExpandTo": ["contabilidad pública completa"] },
-    "especifico-45": { "status": "core", "sourceMode": "mixed", "mustCover": ["Ley 9/2017", "Estatuto del Artista", "materia laboral", "materia contractual"], "doNotExpandTo": ["RD 607/2026 como régimen principal si no está vigente/aplicable"] }
+    "especifico-45": { "status": "core", "sourceMode": "mixed", "mustCover": ["Ley 9/2017", "Estatuto del Artista", "materia laboral", "materia contractual"], "doNotExpandTo": ["RD 607/2026: NO ENTRA en el primer ejercicio por el corte del 6 de agosto de 2026"] }
   }
 }

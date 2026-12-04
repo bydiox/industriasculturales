@@ -202,6 +202,11 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .scope-badge.is-support { border-color: #5d91c0; color: #c7e6ff; background: #152f47; }
 .scope-badge.is-context { border-color: #a58ee8; color: #ddd2ff; background: #29213f; }
 .scope-badge.is-low { border-color: #6d7684; color: #c9d1db; background: #222932; }
+.scope-badge.is-excluded { border-color: #e58b83; color: #ffe0dc; background: #48201c; }
+.excluded-reading-note { color: #e8bbb5; font-size: .76rem; }
+.law-context.is-excluded { display: block; border-color: #c77870; }
+html[data-color-theme="light"] .scope-badge.is-excluded { color: #8d2923; background: #fff0ed; border-color: #bd6d63; }
+html[data-color-theme="light"] .excluded-reading-note { color: #8d2923; }
 .story-topics { display: grid; gap: 9px; margin: 0; padding: 0; list-style: none; }
 .story-topic { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 14px; padding: 13px; border: 1px solid #303d4c; border-radius: 12px; background: #18212a; }
 .story-topic > div { display: grid; gap: 4px; }

@@ -711,20 +711,29 @@
       "mode": "selected",
       "scopeStatus": "verified-from-question-anchors",
       "label": "Solo lo que entra",
-      "note": "Régimen laboral especial artístico aplicable como base de estudio del test.",
+      "note": "SÍ ENTRA: régimen laboral artístico vigente el 6 de agosto de 2026, con las modificaciones de 2022. Ámbito, contrato, duración, derechos, jornada, extinción y excepciones para personal técnico y auxiliar.",
       "anchorIds": [
         "rd-1435-1985-a1",
+        "rd-1435-1985-a2",
+        "rd-1435-1985-a3",
+        "rd-1435-1985-a4",
+        "rd-1435-1985-a5",
+        "rd-1435-1985-a6",
+        "rd-1435-1985-a7",
+        "rd-1435-1985-a8",
+        "rd-1435-1985-a9",
+        "rd-1435-1985-a10",
         "rd-1435-1985-a11",
         "rd-1435-1985-a12",
-        "rd-1435-1985-a3",
-        "rd-1435-1985-a5"
+        "rd-1435-1985-da",
+        "rd-1435-1985-df"
       ]
     },
     "rd-607-2026": {
       "mode": "selected",
-      "scopeStatus": "verified-from-question-anchors",
-      "label": "Solo lo que entra",
-      "note": "Reforma futura del régimen artístico: saber que existe y qué cambia, no estudiarla como régimen principal aplicable.",
+      "scopeStatus": "excluded-by-tribunal-cutoff",
+      "label": "NO ENTRA · primer ejercicio",
+      "note": "NO ENTRA en el primer ejercicio. La nota del tribunal de 3 de diciembre de 2026 exige normativa publicada y en vigor el 6 de agosto de 2026. Esta reforma no estaba en vigor. Estudia el RD 1435/1985 con la reforma de 2022.",
       "anchorIds": [
         "rd-607-2026-df-2"
       ]

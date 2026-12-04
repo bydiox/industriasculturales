@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-04",
+  "examCutoffDate": "2026-08-06",
+  "tribunalNoteDate": "2026-12-03",
+  "excludedLawId": "rd-607-2026",
+  "applicableLawId": "rd-1435-1985",
+  "retiredQuestionIds": [
+    "m3-contract-016"
+  ],
+  "revisedQuestionIds": [
+    "m3-contract-011",
+    "m3-contract-012",
+    "m3-contract-013",
+    "m3-contract-014",
+    "m3-contract-015",
+    "m3-corpus-039",
+    "m3-corpus-040",
+    "m3-corpus-041",
+    "m1-cultura-produccion-2023-51-B"
+  ],
+  "addedQuestionIds": [
+    "m3-artistas-corte-20260806-001"
+  ],
+  "progressPolicy": "Sin borrar IDs, anclas, lecturas ni aprobados. El material excluido deja de ser requisito de lectura, sin mutar el progreso guardado."
+}

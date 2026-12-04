@@ -80,6 +80,22 @@ try {
   assert.equal(await page.locator('#unit-list .story-unit').count(), 19);
   assert.equal(await page.locator('#unit-list .story-unit.is-locked').count(), 0);
   assert.equal(await page.locator('#unit-list [data-mark-reading-item]:disabled').count(), 0);
+  // Corte del tribunal: visible como excluido, no lectura obligatoria ni examen.
+  await page.locator('[data-toggle-unit="U04"]').click();
+  const excludedCard = page.locator('[data-story-unit="U04"] .unit-law-link').filter({ has: page.locator('[data-story-law-open="rd-607-2026"]') });
+  assert.ok((await excludedCard.innerText()).includes('NO ENTRA'));
+  assert.equal(await excludedCard.locator('[data-mark-reading-item]').count(), 0);
+  await excludedCard.locator('[data-story-law-open]').click();
+  await page.locator('#law-page-content').getByText('Cargando texto jurídico…', { exact: true }).waitFor({ state: 'hidden' });
+  assert.ok((await page.locator('#law-page-content').innerText()).includes('NO ENTRA'));
+  await mkdir(path.join(root, 'tmp/offline-qa'), { recursive: true });
+  await page.screenshot({ path: path.join(root, 'tmp/offline-qa/artistas-no-entra.png'), fullPage: false });
+  await page.locator('#law-page-content [data-law-id="rd-1435-1985"]').click();
+  await page.locator('#law-reference-modal').waitFor({ state: 'visible' });
+  await page.waitForFunction(() => document.getElementById('law-reference-body')?.innerText.includes('cualquiera que sea su modalidad y duración'));
+  assert.equal(await page.locator('#law-reference-body #rd-1435-1985-da').count(), 1);
+  await page.locator('#law-reference-close').click();
+  await page.locator('#law-back-catalog').click();
   assert.equal(await page.locator('[data-story-topic="especifico-11"]').isEnabled(), true);
   await page.locator('[data-story-unit="U09"] [data-story-law-open="ley-10-2015"]').click();
   await page.locator('#law-page-content').getByText('Cargando texto jurídico…', { exact: true }).waitFor({ state: 'hidden' });
